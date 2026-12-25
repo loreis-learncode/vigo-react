@@ -31,6 +31,20 @@ export default function NutNoi() {
   }, [])
 
   const batTat = () => { setMo(!mo); setChao(false) }
+  // Bấm ra ngoài khung (hoặc nhấn Esc) thì đóng
+  useEffect(() => {
+    if (!mo) return
+    const bamNgoai = e => {
+      if (!e.target.closest('.ht-khung, .ht-nut')) setMo(false)
+    }
+    const nhanEsc = e => { if (e.key === 'Escape') setMo(false) }
+    document.addEventListener('pointerdown', bamNgoai)
+    document.addEventListener('keydown', nhanEsc)
+    return () => {
+      document.removeEventListener('pointerdown', bamNgoai)
+      document.removeEventListener('keydown', nhanEsc)
+    }
+  }, [mo])
 
   return (<>
     {chao && !mo && (
