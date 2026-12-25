@@ -970,3 +970,11 @@ footer .ban {
 }
 /* Viền trắng để nút tròn không chìm vào dải cam */
 .nut-tron, .nut-cuon { border:2px solid #fff; }
+
+/* Chân trang luôn sát đáy khi nội dung ngắn */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+#root > main { flex: 1; }
