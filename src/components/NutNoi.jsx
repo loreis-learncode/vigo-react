@@ -12,15 +12,31 @@ export default function NutNoi() {
   const [xuong, setXuong] = useState(true)
   const [tat, setTat] = useState(false)
 
-  // Lời chào: hiện 10 giây, ẩn 5 giây, rồi lặp lại
+  // Lời chào: thời gian hiện và ẩn (mili giây, 1000 = 1 giây)
   useEffect(() => {
     if (mo || tat) return
-    const hen = setTimeout(() => setChao(!chao), chao ? 2000 : 2000)
+    const hen = setTimeout(() => setChao(!chao), chao ? 2000 :2000)
     return () => clearTimeout(hen)
   }, [chao, mo, tat])
 
+  // Bấm ra ngoài, nhấn Esc hoặc chuyển trang thì đóng khung
   useEffect(() => {
+    const dong = () => setMo(false)
+    const bamNgoai = e => { if (!e.target.closest('.ht-khung, .ht-nut, .ht-chao')) dong() }
+    const nhanEsc = e => { if (e.key === 'Escape') dong() }
+    window.addEventListener('pointerdown', bamNgoai, true)
+    window.addEventListener('click', bamNgoai, true)
+    window.addEventListener('keydown', nhanEsc)
+    window.addEventListener('hashchange', dong)
+    return () => {
+      window.removeEventListener('pointerdown', bamNgoai, true)
+      window.removeEventListener('click', bamNgoai, true)
+      window.removeEventListener('keydown', nhanEsc)
+      window.removeEventListener('hashchange', dong)
+    }
+  }, [])
 
+  useEffect(() => {
     const capNhat = () => {
       const toiDa = document.documentElement.scrollHeight - window.innerHeight
       if (window.scrollY < 100) setXuong(true)
@@ -31,20 +47,6 @@ export default function NutNoi() {
   }, [])
 
   const batTat = () => { setMo(!mo); setChao(false) }
-  // Bấm ra ngoài khung (hoặc nhấn Esc) thì đóng
-  useEffect(() => {
-    if (!mo) return
-    const bamNgoai = e => {
-      if (!e.target.closest('.ht-khung, .ht-nut')) setMo(false)
-    }
-    const nhanEsc = e => { if (e.key === 'Escape') setMo(false) }
-    document.addEventListener('pointerdown', bamNgoai)
-    document.addEventListener('keydown', nhanEsc)
-    return () => {
-      document.removeEventListener('pointerdown', bamNgoai)
-      document.removeEventListener('keydown', nhanEsc)
-    }
-  }, [mo])
 
   return (<>
     {chao && !mo && (
@@ -78,7 +80,7 @@ export default function NutNoi() {
 
     <button className="ht-nut" onClick={batTat} aria-label="Hỗ trợ" aria-expanded={mo}>{mo ? '✕' : '🎧'}</button>
 
-    <button className="nut-cuon" aria-label={xuong ? 'Xuống cuối trang' : 'Lên đầu trang'}
+    <button className="nut-cuon" aria-label={xuong ? 'Xuqqống cuối trang' : 'Lên đầu trang'}
       onClick={() => window.scrollTo({ top: xuong ? document.documentElement.scrollHeight : 0, behavior: 'smooth' })}>
       {xuong ? '↓' : '↑'}
     </button>
