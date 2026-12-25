@@ -978,3 +978,29 @@ footer .ban {
   flex-direction: column;
 }
 #root > main { flex: 1; }
+/* ===== KHUNG HỖ TRỢ ===== */
+.ht-nut, .ht-khung, .ht-chao { position:fixed; right:16px; z-index:30; }
+.ht-nut { bottom:16px; width:62px; height:62px; border-radius:50%; border:2px solid #fff; cursor:pointer;
+  background:var(--cam); color:#fff; font-size:28px; animation:ht-song 2s infinite; }
+@keyframes ht-song { 0% { box-shadow:0 0 0 0 rgba(249,115,22,.6); } 100% { box-shadow:0 0 0 16px rgba(249,115,22,0); } }
+
+.ht-chao { bottom:22px; right:92px; display:flex; background:#fff; border-radius:14px; padding:10px 12px; box-shadow:0 8px 26px rgba(6,38,90,.2); }
+.ht-chao button { border:0; background:none; cursor:pointer; font:inherit; color:#1b2a41; }
+.ht-chao-chu { text-align:left; } .ht-chao-chu span { display:block; }
+
+.ht-khung { bottom:90px; width:340px; max-width:calc(100vw - 32px); max-height:calc(100vh - 110px); overflow:auto;
+  background:var(--nen); border-radius:20px; box-shadow:0 18px 50px rgba(6,38,90,.3); }
+.ht-dau { display:flex; align-items:center; gap:12px; padding:18px; color:#fff; background:linear-gradient(120deg,var(--dam),var(--xanh)); }
+.ht-dau div { flex:1; } .ht-dau small { display:block; color:#fff; font-weight:400; text-transform:none; letter-spacing:0; }
+.ht-dau button, .ht-logo { width:42px; height:42px; display:grid; place-items:center; border:0; border-radius:12px; background:rgba(255,255,255,.2); color:#fff; }
+.ht-than { padding:14px; }
+.ht-gio { margin:0; padding:10px 14px; background:#fff7ed; border:1px solid #fed7aa; border-radius:12px; }
+.ht-tieude { margin:14px 0 8px; font-size:13px; font-weight:700; color:#64748b; }
+.ht-kenh { display:flex; align-items:center; gap:12px; padding:12px; margin-bottom:10px; background:#fff; border:1px solid #dbe5f3; border-radius:14px; text-decoration:none; color:#1b2a41; }
+.ht-kenh:hover { border-color:var(--cam); }
+.ht-kenh span:nth-child(2) { flex:1; } .ht-kenh small { display:block; color:#64748b; font-weight:400; text-transform:none; letter-spacing:0; }
+.ht-icon { width:46px; height:46px; display:grid; place-items:center; border-radius:12px; color:#fff; font-weight:700; font-size:15px; }
+
+
+
+
