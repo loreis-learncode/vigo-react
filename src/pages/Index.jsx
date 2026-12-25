@@ -1,7 +1,7 @@
 import Banner from '../components/Banner.jsx'
 import TraCuu from '../components/TraCuu.jsx'
 export default function Index() {
-  return (<>
+    return (<>
         <div className='hero'><Banner />
             <div className='khung'>
                 <div className='chu'>
@@ -37,12 +37,12 @@ export default function Index() {
                     <p>Từ một bưu kiện đến chuyến hàng quốc tế.</p>
                 </div>
                 <div className='luoi bon'><a className='the' href='#/duong-bo'><img src='img/duong-bo.webp' alt=''
-                            loading='lazy' />
-                        <div>
-                            <h3>Vận tải đường bộ</h3>
-                            <p>Giao hàng bằng xe tải trên toàn quốc.</p><span>Tìm hiểu thêm →</span>
-                        </div>
-                    </a><a className='the' href='#/hang-khong'><img src='img/hang-khong.webp' alt='' loading='lazy' />
+                    loading='lazy' />
+                    <div>
+                        <h3>Vận tải đường bộ</h3>
+                        <p>Giao hàng bằng xe tải trên toàn quốc.</p><span>Tìm hiểu thêm →</span>
+                    </div>
+                </a><a className='the' href='#/hang-khong'><img src='img/hang-khong.webp' alt='' loading='lazy' />
                         <div>
                             <h3>Vận tải hàng không</h3>
                             <p>Gửi hàng nhanh đi quốc tế.</p><span>Tìm hiểu thêm →</span>
@@ -65,28 +65,21 @@ export default function Index() {
                 <div className='dau'><small>Đội xe</small>
                     <h2>Phương tiện của VIGO</h2>
                 </div>
-                <div className='luoi hai'>
-                    <div className='xe'><img src='img/duong-bo.webp' alt='' loading='lazy' />
-                        <h3>Xe đầu kéo container</h3>
-                        <dl>
-                            <dt>Tải trọng</dt>
-                            <dd>10 tấn</dd>
-                            <dt>Thể tích thùng</dt>
-                            <dd>50 x 42 x 32m</dd>
-                            <dt>Phù hợp</dt>
-                            <dd>Hàng số lượng lớn, đường dài</dd>
-                        </dl>
-                    </div>
-                    <div className='xe'><img src='img/xe-van.webp' alt='' loading='lazy' />
+                <div className='luoi ba'>
+                    <div className='xe'><img src='img/xevan.webp' alt='Xe van' loading='lazy' />
                         <h3>Xe van</h3>
-                        <dl>
-                            <dt>Tải trọng</dt>
-                            <dd>650 - 950KG</dd>
-                            <dt>Thể tích thùng</dt>
-                            <dd>1,55 x 1,45 x 1,15m - 2,93 x 1,55 x 1,33m</dd>
-                            <dt>Phù hợp</dt>
-                            <dd>Giao hàng nội thành</dd>
-                        </dl>
+                        <dl><dt>Tải trọng</dt><dd>500 - 950kg</dd></dl>
+                        <p>Giao hàng nhanh chóng. Phù hợp cho hàng hóa nhỏ, linh hoạt trong đô thị.</p>
+                    </div>
+                    <div className='xe'><img src='img/xetaithungkin.webp' alt='Xe tải thùng kín' loading='lazy' />
+                        <h3>Xe tải thùng kín</h3>
+                        <dl><dt>Tải trọng</dt><dd>2,5 - 20 tấn</dd></dl>
+                        <p>Đa dạng tải trọng. Đáp ứng mọi nhu cầu vận chuyển, vận tải hàng ghép liên tỉnh.</p>
+                    </div>
+                    <div className='xe'><img src='img/xecontainer.webp' alt='Xe container' loading='lazy' />
+                        <h3>Xe container</h3>
+                        <dl><dt>Tải trọng</dt><dd>20'/40' và cont lạnh</dd></dl>
+                        <p>Đa dạng tải trọng. Đáp ứng mọi nhu cầu vận chuyển, vận tải hàng ghép liên tỉnh.</p>
                     </div>
                 </div>
             </div>
@@ -120,12 +113,12 @@ export default function Index() {
                     <p></p>
                 </div>
                 <div className='luoi hai'><a className='the' href='#/ca-nhan'><img src='img/xe-van.webp' alt=''
-                            loading='lazy' />
-                        <div>
-                            <h3>Cá nhân & Shop online</h3>
-                            <p>Gửi hàng, chuyển nhà, giao đơn bán online.</p><span>Tìm hiểu thêm →</span>
-                        </div>
-                    </a><a className='the' href='#/doanh-nghiep'><img src='img/kho.webp' alt='' loading='lazy' />
+                    loading='lazy' />
+                    <div>
+                        <h3>Cá nhân & Shop online</h3>
+                        <p>Gửi hàng, chuyển nhà, giao đơn bán online.</p><span>Tìm hiểu thêm →</span>
+                    </div>
+                </a><a className='the' href='#/doanh-nghiep'><img src='img/kho.webp' alt='' loading='lazy' />
                         <div>
                             <h3>Doanh nghiệp</h3>
                             <p>Vận chuyển định kỳ, kho và phân phối.</p><span>Tìm hiểu thêm →</span>
@@ -141,19 +134,19 @@ export default function Index() {
                     <p></p>
                 </div>
                 <div className='luoi ba'><a className='the' href='#/tin-dong-goi'>
-    <img src='img/kho.webp' alt='Kho đóng gói hàng' loading='lazy' />
-                        <div>
-                            <h3>Đóng gói hàng an toàn</h3>
-                            <p>Chọn thùng vừa kích thước và chèn kín khoảng trống.</p><span>Tìm hiểu thêm →</span>
-                        </div>
-                    </a><a className='the' href='#/tin-bien-hay-bay'>
-    <img src='img/duong-bien.webp' alt='Tàu chở container' loading='lazy' />
+                    <img src='img/kho.webp' alt='Kho đóng gói hàng' loading='lazy' />
+                    <div>
+                        <h3>Đóng gói hàng an toàn</h3>
+                        <p>Chọn thùng vừa kích thước và chèn kín khoảng trống.</p><span>Tìm hiểu thêm →</span>
+                    </div>
+                </a><a className='the' href='#/tin-bien-hay-bay'>
+                        <img src='img/duong-bien.webp' alt='Tàu chở container' loading='lazy' />
                         <div>
                             <h3>Đường biển hay hàng không?</h3>
                             <p>Chọn theo khối lượng, thời gian và ngân sách.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a><a className='the' href='#/tin-quoc-te'>
-    <img src='img/hang-khong.webp' alt='Máy bay chở hàng' loading='lazy' />
+                        <img src='img/hang-khong.webp' alt='Máy bay chở hàng' loading='lazy' />
                         <div>
                             <h3>Gửi hàng quốc tế</h3>
                             <p>Hỏi trước về giấy tờ và mặt hàng bị cấm.</p><span>Tìm hiểu thêm →</span>

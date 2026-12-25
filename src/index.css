@@ -945,7 +945,9 @@ footer .ban {
 .ht-kenh:hover { border-color:var(--cam); }
 .ht-kenh span:nth-child(2) { flex:1; } .ht-kenh small { display:block; color:#64748b; font-weight:400; text-transform:none; letter-spacing:0; }
 .ht-icon { width:46px; height:46px; display:grid; place-items:center; border-radius:12px; color:#fff; font-weight:700; font-size:15px; }
-
+/* 3 loại xe */
+.xe p { margin:0 20px; text-align:left; }
+.xe img { height:220px; }
 
 
 
