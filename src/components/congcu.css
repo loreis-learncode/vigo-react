@@ -1,0 +1,23 @@
+.cong-cu { display:flex; align-items:center; gap:4px; margin-left:auto; order:1; }
+.cong-cu button { display:flex; align-items:center; gap:6px; padding:8px; border:0; border-radius:10px; background:none; cursor:pointer; font:600 16px inherit; color:inherit; }
+.cong-cu button:hover { background:rgba(100,116,139,.15); }
+.co { width:26px; height:18px; display:grid; place-items:center; border-radius:3px; font-size:11px; }
+.co.vi { background:#da251d; color:#ff0; } .co.en { background:#012169; color:#fff; }
+header .thanh > .cong-cu + .nut { margin-left:12px; }
+@media (min-width:1151px) { header .thanh > .cong-cu { margin-left:16px; } }
+@media (max-width:420px) { .co { display:none; } header .thanh { gap:0; } }
+
+/* ===== CHẾ ĐỘ TỐI ===== */
+[data-theme="toi"] body { background:#0f172a; color:#e2e8f0; }
+[data-theme="toi"] header, [data-theme="toi"] nav, [data-theme="toi"] #menu .con { background:#111c33; }
+[data-theme="toi"] nav a, [data-theme="toi"] #nutmenu, [data-theme="toi"] h1, [data-theme="toi"] h2, [data-theme="toi"] h3, [data-theme="toi"] main a:not(.nut):not(.the) { color:#93c5fd; }
+[data-theme="toi"] .bia h1, [data-theme="toi"] .bia a, [data-theme="toi"] .cta h2 { color:#fff; }
+[data-theme="toi"] .logo { background:#fff; border-radius:8px; padding:2px 6px; }
+[data-theme="toi"] .nen, [data-theme="toi"] .ht-khung { background:#152238; }
+[data-theme="toi"] .the, [data-theme="toi"] .xe, [data-theme="toi"] .loi, [data-theme="toi"] .buoc li, [data-theme="toi"] details, [data-theme="toi"] .solieu,
+[data-theme="toi"] .chu, [data-theme="toi"] .hero .chu, [data-theme="toi"] .ht-kenh, [data-theme="toi"] .ht-chao { background:#1e293b; color:#e2e8f0; border-color:#334155; }
+[data-theme="toi"] .ht-chao button { color:#e2e8f0; }
+[data-theme="toi"] .solieu b { color:var(--cam); }
+[data-theme="toi"] .nut.vien { color:#fff; }
+[data-theme="toi"] .ht-gio { background:#3b2a14; border-color:#7c4a10; }
+[data-theme="toi"] input, [data-theme="toi"] textarea { background:#0f172a; color:#e2e8f0; border-color:#475569; }

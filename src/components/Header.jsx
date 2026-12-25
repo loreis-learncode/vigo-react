@@ -1,3 +1,4 @@
+import CongCu from './CongCu.jsx'
 import { useState } from 'react'
 export default function Header() {
   const [menu, setMenu] = useState(false)
@@ -10,7 +11,8 @@ export default function Header() {
     <header>
       <div className="khung thanh">
         <a href="#/" onClick={logo}><img className="logo" src="img/logo.webp" alt="VIGO Logistics" /></a>
-        <a className="nut" href="#/lien-he">Nhận báo giá</a>
+        <CongCu />
+<a className="nut" href="#/lien-he">Nhận báo giá</a>
         <button id="nutmenu" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)}>{menu ? '✕' : '☰'}</button>
         <nav id="menu" className={menu ? 'mo' : ''}><a href='#/gioi-thieu'>Về VIGO</a>
                 <div className={mo === 'dv' ? 'muc mo' : 'muc'}><a href='#' onClick={e => bam(e, 'dv')}>Dịch vụ {mo === 'dv' ? '▴' : '▾'}</a>

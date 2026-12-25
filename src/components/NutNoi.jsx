@@ -40,7 +40,7 @@ export default function NutNoi() {
           <button onClick={batTat} aria-label="Đóng">✕</button>
         </div>
         <div className="ht-than">
-          <p className="ht-gio">🕒 Thời gian hỗ trợ: <b>8:00 – 17:30</b></p>
+          <p className="ht-gio">🕒 Thời gian hỗ trợ: <b>8:00 – 17:00</b></p>
           <p className="ht-tieude">CHỌN KÊNH LIÊN HỆ</p>
           {kenh.map(k => (
             <a key={k.ten} className="ht-kenh" href={k.link} onClick={() => setMo(false)}
