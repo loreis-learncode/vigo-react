@@ -2,7 +2,7 @@ export default function Footer() {
   return (<footer>
         <div className='khung cot'>
             <div><img src='img/logo.webp' alt='VIGO Logistics' className='logo-chan' />
-                <p>Hotline: 0367 959 616<br />Email: Vigo.logistics2027@gmail.com<br />Địa chỉ: Phường Tân Sơn Nhì, Thành phố Hồ Chí
+                <p>Hotline: 0367 959 616<br />Email: Vigo.logistics2027@gmail.com<br />Địa chỉ: Phường Tân Sơn, Thành phố Hồ Chí
                     Minh</p>
             </div>
             <div>
