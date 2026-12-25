@@ -22,7 +22,7 @@ export default function Index() {
             <div className='khung'>
                 <div className='solieu'>
                     <div><b>4</b>Loại hình dịch vụ</div>
-                    <div><b>2028</b>Năm thành lập</div>
+                    <div><b>2027</b>Năm thành lập</div>
                     <div><b>📦</b>Trọn gói từ kho đến tay</div>
                     <div><b>🌏</b>Trong nước và quốc tế</div>
                 </div>
