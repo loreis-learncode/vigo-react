@@ -1,10 +1,10 @@
-.cong-cu { display:flex; align-items:center; gap:4px; margin-left:auto; order:1; }
+.cong-cu { display:flex; align-items:center; gap:4px; margin-left:auto; }
 .cong-cu button { display:flex; align-items:center; gap:6px; padding:8px; border:0; border-radius:10px; background:none; cursor:pointer; font:600 16px inherit; color:inherit; }
 .cong-cu button:hover { background:rgba(100,116,139,.15); }
 .co { width:26px; height:18px; display:grid; place-items:center; border-radius:3px; font-size:11px; }
 .co.vi { background:#da251d; color:#ff0; } .co.en { background:#012169; color:#fff; }
 header .thanh > .cong-cu + .nut { margin-left:12px; }
-@media (min-width:1151px) { header .thanh > .cong-cu { margin-left:16px; } }
+
 @media (max-width:420px) { .co { display:none; } header .thanh { gap:0; } }
 
 /* ===== CHẾ ĐỘ TỐI ===== */

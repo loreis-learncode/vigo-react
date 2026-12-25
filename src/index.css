@@ -906,61 +906,6 @@ header .thanh {
   }
 }
 
-/* ===== MÀN HÌNH RỘNG: hiện menu ngang, ẩn ☰ ===== */
-@media (min-width:1151px) {
-  header #nutmenu {
-    display: none;
-  }
-
-  header #menu {
-    display: flex;
-    position: static;
-    flex-direction: row;
-    align-items: center;
-    width: auto;
-    max-height: none;
-    overflow: visible;
-    margin-left: auto;
-    padding: 0;
-    gap: 22px;
-    box-shadow: none;
-  }
-
-  header .thanh>.nut {
-    order: 1;
-    margin: 0 0 0 22px;
-  }
-
-  /* Mục con xổ xuống */
-  #menu .muc {
-    position: relative;
-  }
-
-  #menu .con {
-    position: absolute;
-    top: 100%;
-    left: -14px;
-    min-width: 230px;
-    background: #fff;
-    padding: 8px 0;
-    border-radius: 10px;
-    box-shadow: 0 10px 28px rgba(6, 38, 90, .18);
-  }
-
-  #menu .con a {
-    display: block;
-    padding: 8px 16px;
-  }
-
-  #menu .muc:hover .con,
-  #menu .muc:focus-within .con {
-    display: block;
-  }
-
-  #menu a:not(.nut):hover {
-    transform: none;
-  }
-}
 /* Dải bản quyền màu cam */
 footer { padding-bottom:0; }
 footer .ban {
