@@ -948,6 +948,7 @@ footer .ban {
 /* 3 loại xe */
 .xe p { margin:0 20px; text-align:left; }
 .xe img { height:220px; }
-
-
-
+/* Đưa nút "Tìm hiểu thêm" thẳng hàng ở đáy thẻ */
+.the { display:flex; flex-direction:column; }
+.the > div { flex:1; display:flex; flex-direction:column; }
+.the > div > span { margin-top:auto; }

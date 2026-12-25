@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 
 const kenh = [
   { ten: 'Zalo', mota: 'Nhắn tin trực tiếp qua Zalo', icon: 'Zalo', mau: '#0068ff', link: 'https://zalo.me/0367959616', tabMoi: true },
-  { ten: 'Gọi điện', mota: '0367 959 616', icon: '📞', mau: '#16a34a', link: 'tel:0367959616' },
+  { ten: 'Gọi điện', mota: 'Liên hệ trực tiếp', icon: '📞', mau: '#16a34a', link: 'tel:0367959616' },
   { ten: 'Gửi yêu cầu', mota: 'Để lại thông tin, VIGO liên hệ lại', icon: '📝', mau: '#f97316', link: '#/lien-he' },
 ]
 

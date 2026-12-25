@@ -68,17 +68,17 @@ export default function Index() {
                 <div className='luoi ba'>
                     <div className='xe'><img src='img/xevan.webp' alt='Xe van' loading='lazy' />
                         <h3>Xe van</h3>
-                        <dl><dt>Tải trọng</dt><dd>500 - 950kg</dd></dl>
+                        <dl><dt>Tải trọng:</dt><dd>500 - 950kg</dd></dl>
                         <p>Giao hàng nhanh chóng. Phù hợp cho hàng hóa nhỏ, linh hoạt trong đô thị.</p>
                     </div>
                     <div className='xe'><img src='img/xetaithungkin.webp' alt='Xe tải thùng kín' loading='lazy' />
                         <h3>Xe tải thùng kín</h3>
-                        <dl><dt>Tải trọng</dt><dd>2,5 - 20 tấn</dd></dl>
+                        <dl><dt>Tải trọng:</dt><dd>2,5 - 20 tấn</dd></dl>
                         <p>Đa dạng tải trọng. Đáp ứng mọi nhu cầu vận chuyển, vận tải hàng ghép liên tỉnh.</p>
                     </div>
                     <div className='xe'><img src='img/xecontainer.webp' alt='Xe container' loading='lazy' />
                         <h3>Xe container</h3>
-                        <dl><dt>Tải trọng</dt><dd>20'/40' và cont lạnh</dd></dl>
+                        <dl><dt>Tải trọng:</dt><dd>20'/40' và cont lạnh</dd></dl>
                         <p>Đa dạng tải trọng. Đáp ứng mọi nhu cầu vận chuyển, vận tải hàng ghép liên tỉnh.</p>
                     </div>
                 </div>
