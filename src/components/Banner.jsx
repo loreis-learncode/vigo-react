@@ -1,23 +1,44 @@
 import { useEffect, useRef, useState } from 'react'
-const anh = ['banner2', 'banner', 'banner3']
+// Thêm, bớt, đổi thứ tự ảnh ở đây
+const anh = ['img/banner2.webp', 'img/banner.webp', 'img/banner3.webp']
+
 export default function Banner() {
+  const day = useRef(null)
   const [i, setI] = useState(0)
-  const x = useRef(null)
-  const chuyen = n => setI((n + anh.length) % anh.length)
-  useEffect(() => { const t = setTimeout(() => chuyen(i + 1), 4000); return () => clearTimeout(t) }, [i])
+  const viTri = () => Math.round(day.current.scrollLeft / day.current.clientWidth)
+  const chuyen = n => day.current.scrollTo({ left: n * day.current.clientWidth, behavior: 'smooth' })
+
+  useEffect(() => {
+    let hen, batDau = null
+    const dung = () => clearInterval(hen)
+    const chay = () => { dung(); hen = setInterval(() => chuyen((viTri() + 1) % anh.length), 3000) }
+    const nhan = e => { dung(); if (e.pointerType === 'mouse') batDau = e.clientX }
+    const tha = e => {
+      if (batDau !== null && Math.abs(e.clientX - batDau) > 50) chuyen(viTri() + (e.clientX < batDau ? 1 : -1))
+      batDau = null
+      chay()
+    }
+    const el = day.current
+    el.addEventListener('pointerdown', nhan)
+    window.addEventListener('pointerup', tha)
+    window.addEventListener('pointercancel', chay)
+    chay()
+    return () => {
+      dung()
+      el.removeEventListener('pointerdown', nhan)
+      window.removeEventListener('pointerup', tha)
+      window.removeEventListener('pointercancel', chay)
+    }
+  }, [])
+
   return (
-    <div className="banner"
-      onPointerDown={e => { x.current = e.clientX }}
-      onPointerUp={e => { const l = e.clientX - x.current; if (Math.abs(l) > 50) chuyen(i + (l < 0 ? 1 : -1)) }}>
-      <div className="day" style={{ transform: `translateX(-${i * 100}%)` }}>
-        {anh.map(a => <img key={a} src={`img/${a}.webp`} alt="VIGO Logistics" draggable="false" />)}
+    <div className="bao-anh">
+      <div className="day-anh" ref={day} onScroll={() => setI(viTri())}>
+        {anh.map(a => <img key={a} src={a} alt="VIGO Logistics" draggable="false" />)}
       </div>
-      <div className="chu">
-        <h1>Kết nối <em>mọi hành trình</em></h1>
-        <p>Đường bộ, hàng không, đường biển và logistics.</p>
-        <a className="nut" href="#/lien-he">Nhận báo giá</a>
+      <div className="cham">
+        {anh.map((a, n) => <button key={a} className={n === i ? 'chon' : ''} onClick={() => chuyen(n)} aria-label={'Ảnh ' + (n + 1)} />)}
       </div>
-      <div className="cham">{anh.map((a, n) => <button key={a} className={n === i ? 'chon' : ''} onClick={() => chuyen(n)} aria-label={'Ảnh ' + (n + 1)} />)}</div>
     </div>
   )
 }

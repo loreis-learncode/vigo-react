@@ -1,29 +1,30 @@
 import { useState } from 'react'
-import { dichVu, khachHang } from '../data.js'
-
-function Muc({ ten, ds }) {
-  const [mo, setMo] = useState(false)
-  return (
-    <div className={mo ? 'muc mo' : 'muc'}>
-      <button onClick={() => setMo(!mo)} aria-expanded={mo}>{ten} ▾</button>
-      <div className="con">{ds.map(m => <a key={m.id} href={'#/' + m.id}>{m.ten}</a>)}</div>
-    </div>
-  )
-}
 export default function Header() {
-  const [mo, setMo] = useState(false)
+  const [menu, setMenu] = useState(false)
+  const [mo, setMo] = useState('')
+  const bam = (e, k) => { e.preventDefault(); setMo(mo === k ? '' : k) }
+  const logo = e => {
+    if (location.hash === '' || location.hash === '#/') { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) }
+  }
   return (
     <header>
-      <a href="#/"><img className="logo" src="img/logo.webp" alt="VIGO Logistics" /></a>
-      <nav className={mo ? 'mo' : ''}>
-        <a href="#/gioi-thieu">Về VIGO</a>
-        <Muc ten="Dịch vụ" ds={dichVu} />
-        <Muc ten="Khách hàng" ds={khachHang} />
-        <a href="#/tin-tuc">Tin tức</a>
-        <a href="#/lien-he">Liên hệ</a>
-      </nav>
-      <a className="nut" href="#/lien-he">Nhận báo giá</a>
-      <button className="ba-gach" onClick={() => setMo(!mo)} aria-label="Menu">{mo ? '✕' : '☰'}</button>
+      <div className="khung thanh">
+        <a href="#/" onClick={logo}><img className="logo" src="img/logo.webp" alt="VIGO Logistics" /></a>
+        <a className="nut" href="#/lien-he">Nhận báo giá</a>
+        <button id="nutmenu" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)}>{menu ? '✕' : '☰'}</button>
+        <nav id="menu" className={menu ? 'mo' : ''}><a href='#/gioi-thieu'>Về VIGO</a>
+                <div className={mo === 'dv' ? 'muc mo' : 'muc'}><a href='#' onClick={e => bam(e, 'dv')}>Dịch vụ {mo === 'dv' ? '▴' : '▾'}</a>
+                    <div className='con'><a href='#/duong-bo'>Vận tải đường bộ</a><a href='#/hang-khong'>Vận tải hàng
+                            không</a><a href='#/duong-bien'>Vận tải đường biển</a><a href='#/logistics'>Dịch vụ
+                            Logistics</a></div>
+                </div>
+                <div className={mo === 'kh' ? 'muc mo' : 'muc'}><a href='#' onClick={e => bam(e, 'kh')}>Khách hàng {mo === 'kh' ? '▴' : '▾'}</a>
+                    <div className='con'><a href='#/ca-nhan'>Cá nhân & Shop online</a><a href='#/doanh-nghiep'>Doanh
+                            nghiệp</a></div>
+                </div><a href='#/tin-tuc'>Tin
+                    tức</a><a href='#/lien-he'>Liên hệ</a>
+            </nav>
+      </div>
     </header>
   )
 }

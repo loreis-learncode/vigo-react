@@ -1,0 +1,165 @@
+import Banner from '../components/Banner.jsx'
+import TraCuu from '../components/TraCuu.jsx'
+export default function Index() {
+  return (<>
+        <div className='hero'><Banner />
+            <div className='khung'>
+                <div className='chu'>
+                    <small>VIGO Logistics</small>
+                    <h1>Kết nối <em>mọi hành trình</em></h1>
+                    <p>Đường bộ, hàng không, đường biển và logistics cho cá nhân lẫn doanh nghiệp.</p>
+                    <ul className='tick'>
+                        <li>Vận chuyển trong nước và quốc tế</li>
+                        <li>Lưu kho, đóng gói, phân phối</li>
+                        <li>Tra cứu vận đơn trực tuyến</li>
+                    </ul>
+                    <a className='nut' href='#/lien-he'>Nhận báo giá</a> <a className='nut vien' href='#/index/dichvu'>Xem dịch
+                        vụ</a>
+                </div>
+            </div>
+        </div>
+        <section className='noibat'>
+            <div className='khung'>
+                <div className='solieu'>
+                    <div><b>4</b>Loại hình dịch vụ</div>
+                    <div><b>2027</b>Năm thành lập</div>
+                    <div><b>📦</b>Trọn gói từ kho đến tay</div>
+                    <div><b>🌏</b>Trong nước và quốc tế</div>
+                </div>
+            </div>
+
+        </section>
+        <TraCuu />
+        <section className='nen' id='dichvu'>
+            <div className='khung'>
+                <div className='dau'><small>Dịch vụ</small>
+                    <h2>Giải pháp vận tải cho mọi nhu cầu</h2>
+                    <p>Từ một bưu kiện đến chuyến hàng quốc tế.</p>
+                </div>
+                <div className='luoi bon'><a className='the' href='#/duong-bo'><img src='img/duong-bo.webp' alt=''
+                            loading='lazy' />
+                        <div>
+                            <h3>Vận tải đường bộ</h3>
+                            <p>Giao hàng bằng xe tải trên toàn quốc.</p><span>Tìm hiểu thêm →</span>
+                        </div>
+                    </a><a className='the' href='#/hang-khong'><img src='img/hang-khong.webp' alt='' loading='lazy' />
+                        <div>
+                            <h3>Vận tải hàng không</h3>
+                            <p>Gửi hàng nhanh đi quốc tế.</p><span>Tìm hiểu thêm →</span>
+                        </div>
+                    </a><a className='the' href='#/duong-bien'><img src='img/duong-bien.webp' alt='' loading='lazy' />
+                        <div>
+                            <h3>Vận tải đường biển</h3>
+                            <p>Vận chuyển container, hàng số lượng lớn.</p><span>Tìm hiểu thêm →</span>
+                        </div>
+                    </a><a className='the' href='#/logistics'><img src='img/logistics.webp' alt='' loading='lazy' />
+                        <div>
+                            <h3>Dịch vụ Logistics</h3>
+                            <p>Lưu kho, đóng gói và phân phối.</p><span>Tìm hiểu thêm →</span>
+                        </div>
+                    </a></div>
+            </div>
+        </section>
+        <section>
+            <div className='khung'>
+                <div className='dau'><small>Đội xe</small>
+                    <h2>Phương tiện của VIGO</h2>
+                </div>
+                <div className='luoi hai'>
+                    <div className='xe'><img src='img/duong-bo.webp' alt='' loading='lazy' />
+                        <h3>Xe đầu kéo container</h3>
+                        <dl>
+                            <dt>Tải trọng</dt>
+                            <dd>10 tấn</dd>
+                            <dt>Thể tích thùng</dt>
+                            <dd>50 x 42 x 32m</dd>
+                            <dt>Phù hợp</dt>
+                            <dd>Hàng số lượng lớn, đường dài</dd>
+                        </dl>
+                    </div>
+                    <div className='xe'><img src='img/xe-van.webp' alt='' loading='lazy' />
+                        <h3>Xe van</h3>
+                        <dl>
+                            <dt>Tải trọng</dt>
+                            <dd>650 - 950KG</dd>
+                            <dt>Thể tích thùng</dt>
+                            <dd>1,55 x 1,45 x 1,15m - 2,93 x 1,55 x 1,33m</dd>
+                            <dt>Phù hợp</dt>
+                            <dd>Giao hàng nội thành</dd>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section className='nen'>
+            <div className='khung'>
+                <div className='dau'><small>Vì sao chọn VIGO</small>
+                    <h2>Một đầu mối cho cả hành trình</h2>
+                    <p></p>
+                </div>
+                <div className='luoi ba'>
+                    <div className='loi'><b>🧭</b>
+                        <h3>Đủ loại hình</h3>
+                        <p>Kết hợp bộ, biển, hàng không theo nhu cầu.</p>
+                    </div>
+                    <div className='loi'><b>📦</b>
+                        <h3>Trọn gói</h3>
+                        <p>Từ đóng gói, lưu kho đến giao hàng.</p>
+                    </div>
+                    <div className='loi'><b>🔎</b>
+                        <h3>Dễ theo dõi</h3>
+                        <p>Tra cứu tình trạng đơn bằng mã vận đơn.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id='khachhang'>
+            <div className='khung'>
+                <div className='dau'><small>Khách hàng</small>
+                    <h2>Đồng hành cùng cá nhân và doanh nghiệp</h2>
+                    <p></p>
+                </div>
+                <div className='luoi hai'><a className='the' href='#/ca-nhan'><img src='img/xe-van.webp' alt=''
+                            loading='lazy' />
+                        <div>
+                            <h3>Cá nhân & Shop online</h3>
+                            <p>Gửi hàng, chuyển nhà, giao đơn bán online.</p><span>Tìm hiểu thêm →</span>
+                        </div>
+                    </a><a className='the' href='#/doanh-nghiep'><img src='img/kho.webp' alt='' loading='lazy' />
+                        <div>
+                            <h3>Doanh nghiệp</h3>
+                            <p>Vận chuyển định kỳ, kho và phân phối.</p><span>Tìm hiểu thêm →</span>
+                        </div>
+                    </a></div>
+            </div>
+        </section>
+
+        <section className='nen'>
+            <div className='khung'>
+                <div className='dau'><small>Tin tức</small>
+                    <h2>Kinh nghiệm gửi hàng</h2>
+                    <p></p>
+                </div>
+                <div className='luoi ba'><a className='the' href='#/tin-dong-goi'>
+    <img src='img/kho.webp' alt='Kho đóng gói hàng' loading='lazy' />
+                        <div>
+                            <h3>Đóng gói hàng an toàn</h3>
+                            <p>Chọn thùng vừa kích thước và chèn kín khoảng trống.</p><span>Tìm hiểu thêm →</span>
+                        </div>
+                    </a><a className='the' href='#/tin-bien-hay-bay'>
+    <img src='img/duong-bien.webp' alt='Tàu chở container' loading='lazy' />
+                        <div>
+                            <h3>Đường biển hay hàng không?</h3>
+                            <p>Chọn theo khối lượng, thời gian và ngân sách.</p><span>Tìm hiểu thêm →</span>
+                        </div>
+                    </a><a className='the' href='#/tin-quoc-te'>
+    <img src='img/hang-khong.webp' alt='Máy bay chở hàng' loading='lazy' />
+                        <div>
+                            <h3>Gửi hàng quốc tế</h3>
+                            <p>Hỏi trước về giấy tờ và mặt hàng bị cấm.</p><span>Tìm hiểu thêm →</span>
+                        </div>
+                    </a></div>
+            </div>
+        </section>
+    </>)
+}
