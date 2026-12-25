@@ -10,16 +10,24 @@ export default function NutNoi() {
   const [mo, setMo] = useState(false)
   const [chao, setChao] = useState(false)
   const [xuong, setXuong] = useState(true)
+  const [tat, setTat] = useState(false)
+
+  // Lời chào: hiện 10 giây, ẩn 5 giây, rồi lặp lại
+  useEffect(() => {
+    if (mo || tat) return
+    const hen = setTimeout(() => setChao(!chao), chao ? 2000 : 2000)
+    return () => clearTimeout(hen)
+  }, [chao, mo, tat])
 
   useEffect(() => {
-    const hen = setTimeout(() => setChao(true), 2000) // lời chào hiện sau 2 giây
+
     const capNhat = () => {
       const toiDa = document.documentElement.scrollHeight - window.innerHeight
       if (window.scrollY < 100) setXuong(true)
       else if (window.scrollY > toiDa - 100) setXuong(false)
     }
     window.addEventListener('scroll', capNhat)
-    return () => { clearTimeout(hen); window.removeEventListener('scroll', capNhat) }
+    return () => window.removeEventListener('scroll', capNhat)
   }, [])
 
   const batTat = () => { setMo(!mo); setChao(false) }
@@ -28,7 +36,7 @@ export default function NutNoi() {
     {chao && !mo && (
       <div className="ht-chao">
         <button className="ht-chao-chu" onClick={batTat}><b>Xin chào! 👋</b><span>Bạn cần hỗ trợ gì không?</span></button>
-        <button className="ht-x" onClick={() => setChao(false)} aria-label="Đóng lời chào">✕</button>
+        <button className="ht-x" onClick={() => { setChao(false); setTat(true) }} aria-label="Đóng lời chào">✕</button>
       </div>
     )}
 
