@@ -1,31 +1,30 @@
 export default function GioiThieu() {
-  return (<>
+    return (<>
         <div className='bia'
-            style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')"}}>
+            style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')" }}>
             <div className='khung'><a href='#/'>Trang chủ</a>
                 <h1>Về VIGO Logistics</h1>
                 <p>Kết nối mọi hành trình</p>
             </div>
         </div>
         <section>
-            <div className='khung'>
-                <h2>Câu chuyện của VIGO</h2>
-                <p>VIGO Logistics thành lập năm 2027 với mong muốn giúp việc gửi hàng trở nên đơn giản hơn. Chúng tôi
-                    cung cấp dịch vụ vận tải đường bộ, hàng không, đường biển và logistics cho cá nhân, shop online và
-                    doanh nghiệp.</p>
-
-                <h2>Sứ mệnh</h2>
-                <p>Kết nối mọi hành trình: đưa hàng hoá đến đúng nơi, đúng hẹn và an toàn, với chi phí rõ ràng.</p>
-
-                <h2>Tầm nhìn</h2>
-                <p>Trở thành đối tác vận chuyển được khách hàng Việt Nam tin chọn, trong nước và quốc tế.</p>
-
-                <h2>Giá trị cốt lõi</h2>
-                <p><b>Đúng hẹn:</b> tôn trọng thời gian của khách hàng.<br />
-                    <b>An toàn:</b> giữ gìn từng kiện hàng.<br />
-                    <b>Minh bạch:</b> báo giá và tình trạng đơn hàng rõ ràng.<br />
-                    <b>Tận tâm:</b> lắng nghe và hỗ trợ đến khi giao xong.
-                </p><img className='hinh' src='img/banner.webp' alt='VIGO Logistics' />
+            <div className='khung gt'>
+                <div className='gt-cot'>
+                    <p>Công ty TNHH VIGO Logistics hoạt động chuyên sâu trong lĩnh vực logistics tích hợp, vận tải hàng hóa
+                        nội địa, dịch vụ và kho bãi lưu trữ. Được xây dựng trên nền tảng tinh gọn nhưng bài bản, VIGO Logistics
+                        đáp ứng linh hoạt nhu cầu vận chuyển từ khách hàng doanh nghiệp (B2B) - đến khách hàng cá nhân và hộ
+                        kinh doanh (B2C).</p>
+                    <img src='img/gioithieu2.png' alt='Đoàn xe tải VIGO trên cầu' />
+                    <p><b>KIM CHỈ NAM HOẠT ĐỘNG:</b> Đặt “Khách hàng làm trọng tâm”, VIGO luôn nỗ lực nâng cao dịch vụ để
+                        đảm bảo sự hài lòng nhất cho khách hàng.</p>
+                </div>
+                <div className='gt-cot'>
+                    <img src='img/gioithieu1.png' alt='Kho hàng VIGO Logistics' />
+                    <p>Với lợi thế am hiểu địa bàn trọng điểm TP. Hồ Chí Minh và các khu vực lân cận cùng mạng lưới kết nối
+                        các cảng biển, sân bay và tuyến vận tải Bắc - Trung - Nam, chúng tôi giúp rút ngắn thời gian luân chuyển
+                        hàng hóa, minh bạch toàn bộ chi phí phụ phí và kiểm soát chặt chẽ rủi ro trên từng chuyến hàng.</p>
+                    <img src='img/gioithieu3.png' alt='Cảng container' />
+                </div>
             </div>
         </section>
         <section className='cta'>

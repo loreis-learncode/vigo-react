@@ -1023,5 +1023,13 @@ footer .lienhe-chan a:hover { color:var(--cam); text-decoration:underline; }
 .doitac-bang img:hover { transform:translateY(-6px); }
 @keyframes chay { to { transform:translateX(-50%); } }
 @media (max-width:700px) { .doitac-bang img { width:130px; height:64px; } }
-
+/* ===== GIỚI THIỆU ===== */
+.gt { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start; }
+.gt-cot { display:flex; flex-direction:column; gap:24px; }
+.gt p { margin:0; text-align:justify; text-indent:2em; }
+.gt img { width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; }
+@media (max-width:700px) {
+  .gt { grid-template-columns:1fr; gap:24px; }
+  .gt p { text-align:left; }
+}
 
