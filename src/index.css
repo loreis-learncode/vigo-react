@@ -1139,3 +1139,6 @@ header #menu a:not(.nut):hover { color:var(--xanh); }
   header .khung.thanh { padding-left:28px; padding-right:28px; }
 }
 
+/* Footer nền sáng */
+
+.logo-chan { height:90px; background:none; padding:0; border-radius:0; }
