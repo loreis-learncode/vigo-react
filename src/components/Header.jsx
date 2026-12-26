@@ -3,7 +3,12 @@ import { useEffect, useState } from 'react'
 export default function Header() {
   const [menu, setMenu] = useState(false)
   const [mo, setMo] = useState('')
-  const bam = (e, k) => { e.preventDefault(); setMo(mo === k ? '' : k) }
+  // Máy có chuột: bấm không đóng menu đang rê. Điện thoại: bấm để mở/đóng
+  const bam = (e, k) => {
+    e.preventDefault()
+    setMo(mo === k && !window.matchMedia('(hover: hover)').matches ? '' : k)
+  }
+  const re = (e, k) => { if (e.pointerType === 'mouse') setMo(k) }
   const logo = e => {
     if (location.hash === '' || location.hash === '#/') { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) }
   }
@@ -26,21 +31,18 @@ export default function Header() {
   }
   // Đánh dấu mục menu của trang đang xem
   useEffect(() => {
-
     const danhDau = () => {
       const trang = location.hash.split('/')[1] || 'index'
       const href = trang === 'index' ? '#/' : '#/' + trang
       document.querySelectorAll('#menu a:not(.nut)').forEach(a => a.classList.toggle('dang', a.getAttribute('href') === href))
       // Đang ở trang con thì tô cả mục cha (Dịch vụ, Khách hàng)
       document.querySelectorAll('#menu .muc').forEach(m => m.firstElementChild.classList.toggle('dang', !!m.querySelector('.con a.dang')))
-
     }
-    // Đang ở trang con thì tô cả mục cha (Dịch vụ, Khách hàng)
-    document.querySelectorAll('#menu .muc').forEach(m => m.firstElementChild.classList.toggle('dang', !!m.querySelector('.con a.dang')))
     danhDau()
     window.addEventListener('hashchange', danhDau)
     return () => window.removeEventListener('hashchange', danhDau)
   }, [])
+
   const moMenu = () => {
     if (!menu) {
       const i = [...document.querySelectorAll('#menu .muc')].findIndex(m => m.querySelector('.con a.dang'))
@@ -48,6 +50,7 @@ export default function Header() {
     }
     setMenu(!menu)
   }
+
   return (
     <header>
       <div className="khung thanh">
@@ -55,7 +58,7 @@ export default function Header() {
         <nav id="menu" className={menu ? 'mo' : ''} onClick={chonMuc}>
           <a href="#/" onClick={logo}>Trang chủ</a>
           <a href="#/gioi-thieu">Giới thiệu</a>
-          <div className={mo === 'dv' ? 'muc mo' : 'muc'} onPointerLeave={e => e.pointerType === 'mouse' && setMo('')}>
+          <div className={mo === 'dv' ? 'muc mo' : 'muc'} onPointerEnter={e => re(e, 'dv')} onPointerLeave={e => re(e, '')}>
             <a href="#" onClick={e => bam(e, 'dv')}>Dịch vụ {mo === 'dv' ? '▴' : '▾'}</a>
             <div className="con">
               <a href="#/noi-dia">Vận tải nội địa</a>
@@ -65,7 +68,7 @@ export default function Header() {
               <a href="#/kho-bai">Dịch vụ kho bãi</a>
             </div>
           </div>
-          <div className={mo === 'kh' ? 'muc mo' : 'muc'} onPointerLeave={e => e.pointerType === 'mouse' && setMo('')}>
+          <div className={mo === 'kh' ? 'muc mo' : 'muc'} onPointerEnter={e => re(e, 'kh')} onPointerLeave={e => re(e, '')}>
             <a href="#" onClick={e => bam(e, 'kh')}>Khách hàng {mo === 'kh' ? '▴' : '▾'}</a>
             <div className="con">
               <a href="#/ca-nhan">Cá nhân & Shop online</a>
