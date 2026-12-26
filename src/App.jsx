@@ -19,7 +19,7 @@ import TinTuc from './pages/TinTuc.jsx'
 import KhoBai from './pages/KhoBai.jsx'
 const trang = {
   'kho-bai': [KhoBai, 'Dịch vụ kho bãi | VIGO Logistics'],
-  'index': [Index, '| VIGO Logistics | Kết nối mọi hành trình'],
+  'index': [Index, 'VIGO Logistics | Kết nối mọi hành trình'],
   'noi-dia': [VanTaiNoiDia, 'Vận tải nội địa | VIGO Logistics'],
   'duong-bo': [DuongBo, 'Vận tải đường bộ | VIGO Logistics'],
   'giao-nhan': [GiaoNhan, 'Giao nhận hàng hóa | VIGO Logistics'],
