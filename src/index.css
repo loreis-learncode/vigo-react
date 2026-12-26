@@ -980,3 +980,5 @@ footer .ban {
 /* Kéo quá cuối trang không lộ nền trắng */
 html { background: var(--cam); overscroll-behavior-y: none; }
 body { background: #fff; }
+/*ẩn lời chào trên điện thoại */
+@media (max-width:700px) { .ht-chao { display:none; } }

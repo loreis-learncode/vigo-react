@@ -15,7 +15,7 @@ export default function NutNoi() {
   // Lời chào: thời gian hiện và ẩn (mili giây, 1000 = 1 giây)
   useEffect(() => {
     if (mo || tat) return
-    const hen = setTimeout(() => setChao(!chao), chao ? 2000 :2000)
+    const hen = setTimeout(() => setChao(!chao), chao ? 2000 :10000)
     return () => clearTimeout(hen)
   }, [chao, mo, tat])
 
