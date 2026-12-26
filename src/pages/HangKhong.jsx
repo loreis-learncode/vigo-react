@@ -3,7 +3,7 @@ export default function HangKhong() {
         <div className='bia'
             style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/hang-khong.webp')"}}>
             <div className='khung'><a href='#/'>Trang chủ</a>
-                <h1>Vận tải hàng không</h1>
+                <h1>Vận tải đường bộ</h1>
                 <p>Gửi hàng nhanh đi quốc tế.</p>
             </div>
         </div>
@@ -23,7 +23,7 @@ export default function HangKhong() {
                             <li>Nước đến</li>
                             <li>Kích thước và khối lượng từng kiện</li>
                         </ul>
-                    </div><img className='hinh' src='img/hang-khong.webp' alt='Vận tải hàng không' />
+                    </div><img className='hinh' src='img/hang-khong.webp' alt='Vận tải đường bộ' />
                 </div>
             </div>
         </section>

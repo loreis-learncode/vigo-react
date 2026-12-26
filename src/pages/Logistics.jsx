@@ -3,7 +3,7 @@ export default function Logistics() {
         <div className='bia'
             style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/logistics.webp')"}}>
             <div className='khung'><a href='#/'>Trang chủ</a>
-                <h1>Dịch vụ Logistics</h1>
+                <h1>Giải pháp logistics</h1>
                 <p>Lưu kho, đóng gói và phân phối.</p>
             </div>
         </div>
@@ -23,7 +23,7 @@ export default function Logistics() {
                             <li>Số lượng và thời gian lưu</li>
                             <li>Khu vực cần phân phối</li>
                         </ul>
-                    </div><img className='hinh' src='img/logistics.webp' alt='Dịch vụ Logistics' />
+                    </div><img className='hinh' src='img/logistics.webp' alt='Giải pháp logistics' />
                 </div>
             </div>
         </section>

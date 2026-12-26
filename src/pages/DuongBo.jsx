@@ -1,9 +1,9 @@
 export default function DuongBo() {
-  return (<>
+    return (<>
         <div className='bia'
-            style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/duong-bo.webp')"}}>
-            <div className='khung'><a href='#/'>Trang chủ</a>
-                <h1>Vận tải đường bộ</h1>
+            style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/duong-bo.webp')" }}>
+            <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/noi-dia'>Vận tải nội địa</a>
+                <h1>Vận tải nội địa</h1>
                 <p>Giao hàng bằng xe tải trên toàn quốc.</p>
             </div>
         </div>
@@ -23,7 +23,7 @@ export default function DuongBo() {
                             <li>Địa chỉ lấy và giao hàng</li>
                             <li>Thời gian cần lấy hàng</li>
                         </ul>
-                    </div><img className='hinh' src='img/duong-bo.webp' alt='Vận tải đường bộ' />
+                    </div><img className='hinh' src='img/duong-bo.webp' alt='Vận tải nội địa' />
                 </div>
             </div>
         </section>

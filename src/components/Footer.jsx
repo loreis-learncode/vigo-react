@@ -9,8 +9,8 @@ export default function Footer() {
                 </p>
             </div>
             <div>
-                <h4>Dịch vụ</h4><a href='#/duong-bo'>Vận tải đường bộ</a><a href='#/hang-khong'>Vận tải hàng
-                    không</a><a href='#/duong-bien'>Vận tải đường biển</a><a href='#/logistics'>Dịch vụ
+                <h4>Dịch vụ</h4><a href='#/duong-bo'>Vận tải nội địa</a><a href='#/hang-khong'>Vận tải hàng
+                    không</a><a href='#/duong-bien'>Giao nhận hàng hóa</a><a href='#/logistics'>Dịch vụ
                         Logistics</a>
             </div>
             <div>
