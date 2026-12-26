@@ -11,7 +11,7 @@ export default function DoiTac() {
       <div className="doitac-khung">
         <div className="doitac-bang">
           {/* Lặp 2 lần để chạy liền mạch */}
-          {[...doiTac, ...doiTac].map(([file, ten], i) => (
+          {[...doiTac, ...doiTac, ...doiTac, ...doiTac].map(([file, ten], i) => (
             <img key={i} src={`img/${file}.png`} alt={i < doiTac.length ? ten : ''} />
           ))}
         </div>
