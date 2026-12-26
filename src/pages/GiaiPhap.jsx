@@ -4,7 +4,7 @@ export default function Logistics() {
             style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/logistics.webp')"}}>
             <div className='khung'><a href='#/'>Trang chủ</a>
                 <h1>Giải pháp logistics</h1>
-                <p>Lưu kho, đóng gói và phân phối.</p>
+                <p>Tư vấn giải pháp theo đặc thù hàng hóa và nhu cầu khách hàng.</p>
             </div>
         </div>
         <section>

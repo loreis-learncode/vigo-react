@@ -1,10 +1,10 @@
-export default function HangKhong() {
+export default function DuongBien() {
   return (<>
         <div className='bia'
-            style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/hang-khong.webp')"}}>
+            style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/kho.webp')"}}>
             <div className='khung'><a href='#/'>Trang chủ</a>
-                <h1>Vận tải đường bộ</h1>
-                <p>Gửi hàng nhanh đi quốc tế.</p>
+                <h1>Giao nhận hàng hóa</h1>
+                <p>Phối hợp tiếp nhận, giao nhận và theo dõi tiến độ.</p>
             </div>
         </div>
         <section>
@@ -13,17 +13,17 @@ export default function HangKhong() {
                     <div>
                         <h2>Phù hợp với</h2>
                         <ul className='tick'>
-                            <li>Chứng từ, hàng mẫu cần gấp</li>
-                            <li>Hàng giá trị cao</li>
-                            <li>Hàng có thời hạn giao ngắn</li>
+                            <li>Đơn cần theo dõi tiến độ</li>
+                            <li>Giao nhận tại kho, cửa hàng</li>
+                            <li>Hàng gửi theo đợt</li>
                         </ul>
                         <h2>Thông tin cần chuẩn bị</h2>
                         <ul className='tick'>
-                            <li>Mô tả hàng và giá trị khai báo</li>
-                            <li>Nước đến</li>
-                            <li>Kích thước và khối lượng từng kiện</li>
+                            <li>Danh sách hàng</li>
+                            <li>Người gửi, người nhận</li>
+                            <li>Thời gian giao mong muốn</li>
                         </ul>
-                    </div><img className='hinh' src='img/hang-khong.webp' alt='Vận tải đường bộ' />
+                    </div><img className='hinh' src='img/kho.webp' alt='Giao nhận hàng hóa' />
                 </div>
             </div>
         </section>

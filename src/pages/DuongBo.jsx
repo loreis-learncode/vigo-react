@@ -1,10 +1,10 @@
-export default function DuongBo() {
-    return (<>
+export default function HangKhong() {
+  return (<>
         <div className='bia'
-            style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/duong-bo.webp')" }}>
-            <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/noi-dia'>Vận tải nội địa</a>
-                <h1>Vận tải nội địa</h1>
-                <p>Giao hàng bằng xe tải trên toàn quốc.</p>
+            style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/duong-bo.webp')"}}>
+            <div className='khung'><a href='#/'>Trang chủ</a>
+                <h1>Vận tải đường bộ</h1>
+                <p>Tổ chức vận chuyển hàng hóa qua mạng lưới đối tác vận tải.</p>
             </div>
         </div>
         <section>
@@ -13,17 +13,17 @@ export default function DuongBo() {
                     <div>
                         <h2>Phù hợp với</h2>
                         <ul className='tick'>
-                            <li>Hàng lẻ và hàng nguyên chuyến</li>
-                            <li>Giao nhận tận nơi</li>
-                            <li>Chuyển kho, chuyển văn phòng</li>
+                            <li>Hàng nguyên chuyến</li>
+                            <li>Hàng ghép liên tỉnh</li>
+                            <li>Tuyến Bắc - Trung - Nam</li>
                         </ul>
                         <h2>Thông tin cần chuẩn bị</h2>
                         <ul className='tick'>
-                            <li>Loại hàng, khối lượng, kích thước</li>
-                            <li>Địa chỉ lấy và giao hàng</li>
-                            <li>Thời gian cần lấy hàng</li>
+                            <li>Loại hàng, khối lượng</li>
+                            <li>Nơi lấy và nơi giao</li>
+                            <li>Thời gian lấy hàng</li>
                         </ul>
-                    </div><img className='hinh' src='img/duong-bo.webp' alt='Vận tải nội địa' />
+                    </div><img className='hinh' src='img/duong-bo.webp' alt='Vận tải đường bộ' />
                 </div>
             </div>
         </section>

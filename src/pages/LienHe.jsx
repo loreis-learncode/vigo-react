@@ -1,7 +1,7 @@
 export default function LienHe() {
   return (<>
         <div className='bia'
-            style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/hang-khong.webp')"}}>
+            style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/duong-bo.webp')"}}>
             <div className='khung'><a href='#/'>Trang chủ</a>
                 <h1>Nhận báo giá</h1>
                 <p>Hotline 0367 959 616 · Vigo.logistics2027@gmail.com</p>

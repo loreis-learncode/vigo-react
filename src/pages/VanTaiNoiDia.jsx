@@ -1,10 +1,10 @@
-export default function DuongBien() {
-  return (<>
+export default function DuongBo() {
+    return (<>
         <div className='bia'
-            style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/duong-bien.webp')"}}>
-            <div className='khung'><a href='#/'>Trang chủ</a>
-                <h1>Giao nhận hàng hóa</h1>
-                <p>Vận chuyển container, hàng số lượng lớn.</p>
+            style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/xe-van.webp')" }}>
+            <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/noi-dia'>Vận tải nội địa</a>
+                <h1>Vận tải nội địa</h1>
+                <p>Kết nối và điều phối phương tiện phù hợp với nhu cầu giao nhận.</p>
             </div>
         </div>
         <section>
@@ -13,17 +13,17 @@ export default function DuongBien() {
                     <div>
                         <h2>Phù hợp với</h2>
                         <ul className='tick'>
-                            <li>Hàng nguyên container (FCL)</li>
-                            <li>Hàng lẻ ghép container (LCL)</li>
-                            <li>Hàng nặng, không gấp</li>
+                            <li>Hàng lẻ và hàng nguyên chuyến</li>
+                            <li>Giao nhận tận nơi</li>
+                            <li>Chuyển kho, chuyển văn phòng</li>
                         </ul>
                         <h2>Thông tin cần chuẩn bị</h2>
                         <ul className='tick'>
-                            <li>Loại hàng và tổng thể tích</li>
-                            <li>Cảng đi, cảng đến</li>
-                            <li>Thời gian dự kiến xuất hàng</li>
+                            <li>Loại hàng, khối lượng, kích thước</li>
+                            <li>Địa chỉ lấy và giao hàng</li>
+                            <li>Thời gian cần lấy hàng</li>
                         </ul>
-                    </div><img className='hinh' src='img/duong-bien.webp' alt='Giao nhận hàng hóa' />
+                    </div><img className='hinh' src='img/xe-van.webp' alt='Vận tải nội địa' />
                 </div>
             </div>
         </section>

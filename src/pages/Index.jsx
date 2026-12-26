@@ -8,7 +8,7 @@ export default function Index() {
                 <div className='chu'>
                     <small>VIGO Logistics</small>
                     <h1>Kết nối <em>mọi hành trình</em></h1>
-                    <p>Đường bộ, hàng không, đường biển và logistics cho cá nhân lẫn doanh nghiệp.</p>
+                    <p>Vận tải, giao nhận và giải pháp logistics cho cá nhân lẫn doanh nghiệp.</p>
                     <ul className='tick'>
                         <li>Vận chuyển trong nước và quốc tế</li>
                         <li>Lưu kho, đóng gói, phân phối</li>
@@ -38,25 +38,25 @@ export default function Index() {
                     <p>Giải pháp logistics trọn vẹn, từ vận tải đến giao nhận và tư vấn.</p>
                 </div>
                 <div className='luoi bon'>
-                    <a className='the' href='#/duong-bo'><img src='img/xe-van.webp' alt='' loading='lazy' />
+                    <a className='the' href='#/noi-dia'><img src='img/xe-van.webp' alt='' loading='lazy' />
                         <div>
                             <h3>Vận tải nội địa</h3>
                             <p>Kết nối và điều phối phương tiện vận tải phù hợp với nhu cầu giao nhận hàng hóa.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a>
-                    <a className='the' href='#/duong-bo'><img src='img/duong-bo.webp' alt='' loading='lazy' />
+                    <a className='the' href='#/duong-bo'><img src='img/xe-van.webp' alt='' loading='lazy' />
                         <div>
                             <h3>Vận tải đường bộ</h3>
                             <p>Tổ chức vận chuyển hàng hóa thông qua mạng lưới đối tác vận tải.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a>
-                    <a className='the' href='#/lien-he'><img src='img/kho.webp' alt='' loading='lazy' />
+                    <a className='the' href='#/giao-nhan'><img src='img/kho.webp' alt='' loading='lazy' />
                         <div>
                             <h3>Giao nhận hàng hóa</h3>
                             <p>Phối hợp tiếp nhận, giao nhận và theo dõi tiến độ vận chuyển.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a>
-                    <a className='the' href='#/logistics'><img src='img/logistics.webp' alt='' loading='lazy' />
+                    <a className='the' href='#/giai-phap'><img src='img/logistics.webp' alt='' loading='lazy' />
                         <div>
                             <h3>Giải pháp logistics</h3>
                             <p>Tư vấn và phối hợp giải pháp vận chuyển theo đặc thù hàng hóa và nhu cầu khách hàng.</p><span>Tìm hiểu thêm →</span>
@@ -99,7 +99,7 @@ export default function Index() {
                 <div className='luoi ba'>
                     <div className='loi'><b>🧭</b>
                         <h3>Đủ loại hình</h3>
-                        <p>Kết hợp bộ, biển, hàng không theo nhu cầu.</p>
+                        <p>Vận tải, giao nhận và giải pháp logistics theo nhu cầu.</p>
                     </div>
                     <div className='loi'><b>📦</b>
                         <h3>Trọn gói</h3>
@@ -146,13 +146,13 @@ export default function Index() {
                         <p>Chọn thùng vừa kích thước và chèn kín khoảng trống.</p><span>Tìm hiểu thêm →</span>
                     </div>
                 </a><a className='the' href='#/tin-bien-hay-bay'>
-                        <img src='img/duong-bien.webp' alt='Tàu chở container' loading='lazy' />
+                        <img src='img/kho.webp' alt='Tàu chở container' loading='lazy' />
                         <div>
                             <h3>Đường biển hay hàng không?</h3>
                             <p>Chọn theo khối lượng, thời gian và ngân sách.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a><a className='the' href='#/tin-quoc-te'>
-                        <img src='img/hang-khong.webp' alt='Máy bay chở hàng' loading='lazy' />
+                        <img src='img/duong-bo.webp' alt='Máy bay chở hàng' loading='lazy' />
                         <div>
                             <h3>Gửi hàng quốc tế</h3>
                             <p>Hỏi trước về giấy tờ và mặt hàng bị cấm.</p><span>Tìm hiểu thêm →</span>

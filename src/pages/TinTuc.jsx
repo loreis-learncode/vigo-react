@@ -16,13 +16,13 @@ export default function TinTuc() {
                             <p>Chọn thùng vừa kích thước và chèn kín khoảng trống.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a><a className='the' href='#/tin-bien-hay-bay'>
-    <img src='img/duong-bien.webp' alt='Tàu chở container' loading='lazy' />
+    <img src='img/kho.webp' alt='Tàu chở container' loading='lazy' />
                         <div>
                             <h3>Đường biển hay hàng không?</h3>
                             <p>Chọn theo khối lượng, thời gian và ngân sách.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a><a className='the' href='#/tin-quoc-te'>
-    <img src='img/hang-khong.webp' alt='Máy bay chở hàng' loading='lazy' />
+    <img src='img/duong-bo.webp' alt='Máy bay chở hàng' loading='lazy' />
                         <div>
                             <h3>Gửi hàng quốc tế</h3>
                             <p>Hỏi trước về giấy tờ và mặt hàng bị cấm.</p><span>Tìm hiểu thêm →</span>

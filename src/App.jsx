@@ -5,13 +5,13 @@ import NutNoi from './components/NutNoi.jsx'
 import Index from './pages/Index.jsx'
 import CaNhan from './pages/CaNhan.jsx'
 import DoanhNghiep from './pages/DoanhNghiep.jsx'
-import DuongBien from './pages/DuongBien.jsx'
+import VanTaiNoiDia from './pages/VanTaiNoiDia.jsx'
 import DuongBo from './pages/DuongBo.jsx'
+import GiaoNhan from './pages/GiaoNhan.jsx'
+import GiaiPhap from './pages/GiaiPhap.jsx'
 import GioiThieu from './pages/GioiThieu.jsx'
-import HangKhong from './pages/HangKhong.jsx'
 import HoiDap from './pages/HoiDap.jsx'
 import LienHe from './pages/LienHe.jsx'
-import Logistics from './pages/Logistics.jsx'
 import TinBienHayBay from './pages/TinBienHayBay.jsx'
 import TinDongGoi from './pages/TinDongGoi.jsx'
 import TinQuocTe from './pages/TinQuocTe.jsx'
@@ -19,15 +19,15 @@ import TinTuc from './pages/TinTuc.jsx'
 
 const trang = {
   'index': [Index, 'Kết nối mọi hành trình | VIGO Logistics'],
+  'noi-dia': [VanTaiNoiDia, 'Vận tải nội địa | VIGO Logistics'],
+  'duong-bo': [DuongBo, 'Vận tải đường bộ | VIGO Logistics'],
+  'giao-nhan': [GiaoNhan, 'Giao nhận hàng hóa | VIGO Logistics'],
+  'giai-phap': [GiaiPhap, 'Giải pháp logistics | VIGO Logistics'],
   'ca-nhan': [CaNhan, 'Cá nhân & Shop online | VIGO Logistics'],
   'doanh-nghiep': [DoanhNghiep, 'Khách hàng doanh nghiệp | VIGO Logistics'],
-  'duong-bien': [DuongBien, 'Giao nhận hàng hóa | VIGO Logistics'],
-  'duong-bo': [DuongBo, 'Vận tải nội địa | VIGO Logistics'],
   'gioi-thieu': [GioiThieu, 'Giới thiệu | VIGO Logistics'],
-  'hang-khong': [HangKhong, 'Vận tải đường bộ | VIGO Logistics'],
   'hoi-dap': [HoiDap, 'Câu hỏi thường gặp | VIGO Logistics'],
   'lien-he': [LienHe, 'Liên hệ & Báo giá | VIGO Logistics'],
-  'logistics': [Logistics, 'Giải pháp logistics | VIGO Logistics'],
   'tin-bien-hay-bay': [TinBienHayBay, 'Đường biển hay hàng không? | VIGO Logistics'],
   'tin-dong-goi': [TinDongGoi, 'Đóng gói hàng an toàn | VIGO Logistics'],
   'tin-quoc-te': [TinQuocTe, 'Gửi hàng quốc tế | VIGO Logistics'],

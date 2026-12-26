@@ -15,7 +15,7 @@ export default function DoanhNghiep() {
                         <ul className='tick'>
                             <li>Vận chuyển định kỳ theo tuyến</li>
                             <li>Lưu kho và phân phối</li>
-                            <li>Xuất nhập hàng đường biển, hàng không</li>
+                            <li>Giao nhận hàng hóa theo kế hoạch</li>
                         </ul><a className='nut' href='#/lien-he'>Nhận báo giá</a>
                     </div><img className='hinh' src='img/banner3.webp' alt='Dịch vụ VIGO Logistics' />
                 </div>

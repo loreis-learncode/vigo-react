@@ -10,7 +10,7 @@ export default function HoiDap() {
                 </details>
                 <details>
                     <summary>VIGO vận chuyển bằng những hình thức nào?</summary>
-                    <p>Đường bộ, hàng không, đường biển và Giải pháp logistics gồm lưu kho, đóng gói, phân phối.</p>
+                    <p>Vận tải nội địa, vận tải đường bộ, giao nhận hàng hóa và giải pháp logistics.</p>
                 </details>
                 <details>
                     <summary>Tôi tra cứu đơn hàng bằng cách nào?</summary>

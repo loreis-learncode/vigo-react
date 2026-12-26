@@ -35,10 +35,10 @@ export default function Header() {
           <div className={mo === 'dv' ? 'muc mo' : 'muc'}>
             <a href="#" onClick={e => bam(e, 'dv')}>Dịch vụ {mo === 'dv' ? '▴' : '▾'}</a>
             <div className="con">
-              <a href="#/duong-bo">Vận tải nội địa</a>
-              <a href="#/hang-khong">Vận tải đường bộ</a>
-              <a href="#/duong-bien">Giao nhận hàng hóa</a>
-              <a href="#/logistics">Giải pháp logistics</a>
+              <a href="#/noi-dia">Vận tải nội địa</a>
+              <a href="#/duong-bo">Vận tải đường bộ</a>
+              <a href="#/giao-nhan">Giao nhận hàng hóa</a>
+              <a href="#/giai-phap">Giải pháp logistics</a>
             </div>
           </div>
           <div className={mo === 'kh' ? 'muc mo' : 'muc'}>
