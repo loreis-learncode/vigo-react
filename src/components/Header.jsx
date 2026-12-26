@@ -55,7 +55,11 @@ export default function Header() {
     <header>
       <div className="khung thanh">
         <a href="#/" onClick={logo}><img className="logo" src="img/logo-chan.webp" alt="VIGO Logistics" /></a>
+        {menu && <div className="menu-nen"></div>}
         <nav id="menu" className={menu ? 'mo' : ''} onClick={chonMuc}>
+          <div className="menu-dau">DANH MỤC
+            <button type="button" onClick={() => setMenu(false)} aria-label="Đóng menu">✕</button>
+          </div>
           <a href="#/" onClick={logo}>Trang chủ</a>
           <a href="#/gioi-thieu">Giới thiệu</a>
           <div className={mo === 'dv' ? 'muc mo' : 'muc'} onPointerEnter={e => re(e, 'dv')} onPointerLeave={e => re(e, '')}>
@@ -77,9 +81,7 @@ export default function Header() {
           </div>
           <a href="#/tin-tuc">Tin tức</a>
           <a href="#/lien-he">Liên hệ</a>
-          <a className="nut nut-trong" href="#/lien-he">Nhận báo giá</a>
         </nav>
-        <a className="nut nut-ngoai" href="#/lien-he">Nhận báo giá</a>
         <button id="nutmenu" aria-label="Menu" aria-expanded={menu} onClick={moMenu}>{menu ? '✕' : '☰'}</button>
       </div>
     </header>
