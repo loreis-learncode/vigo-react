@@ -22,7 +22,7 @@ export default function Index() {
         <section className='noibat'>
             <div className='khung'>
                 <div className='solieu'>
-                    <div><b>4</b>Loại hình dịch vụ</div>
+                    <div><b>5</b>Loại hình dịch vụ</div>
                     <div><b>2027</b>Năm thành lập</div>
                     <div><b>📦</b>Trọn gói từ kho đến tay</div>
                     <div><b>🌏</b>Trong nước và quốc tế</div>
@@ -63,11 +63,11 @@ export default function Index() {
                         </div>
                     </a>
                     <a className='the' href='#/kho-bai'><img src='img/kho.webp' alt='' loading='lazy' />
-  <div>
-    <h3>Dịch vụ kho bãi</h3>
-    <p>Lưu trữ, quản lý và đóng gói hàng hóa theo nhu cầu.</p><span>Tìm hiểu thêm →</span>
-  </div>
-</a>
+                        <div>
+                            <h3>Dịch vụ kho bãi</h3>
+                            <p>Lưu trữ, quản lý và đóng gói hàng hóa theo nhu cầu.</p><span>Tìm hiểu thêm →</span>
+                        </div>
+                    </a>
                 </div>
             </div>
         </section>

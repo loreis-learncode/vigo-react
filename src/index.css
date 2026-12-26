@@ -1055,7 +1055,8 @@ footer .lienhe-chan a:hover { color:var(--cam); text-decoration:underline; }
 .the h3 { text-align:center; }
 
 /* Tốc độ dải đối tác */
-.doitac-bang { animation-duration:60s; }
-
+.doitac-bang { animation-duration:60s; }  
+/* Không cho kéo đổi kích thước ô nhập nội dung */
+textarea { resize:none; }
 
 
