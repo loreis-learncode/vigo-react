@@ -26,12 +26,14 @@ export default function Header() {
   }
   // Đánh dấu mục menu của trang đang xem
   useEffect(() => {
+   
     const danhDau = () => {
       const trang = location.hash.split('/')[1] || 'index'
       const href = trang === 'index' ? '#/' : '#/' + trang
       document.querySelectorAll('#menu a:not(.nut)').forEach(a => a.classList.toggle('dang', a.getAttribute('href') === href))
       // Đang ở trang con thì tô cả mục cha (Dịch vụ, Khách hàng)
       document.querySelectorAll('#menu .muc').forEach(m => m.firstElementChild.classList.toggle('dang', !!m.querySelector('.con a.dang')))
+    
     }
     // Đang ở trang con thì tô cả mục cha (Dịch vụ, Khách hàng)
     document.querySelectorAll('#menu .muc').forEach(m => m.firstElementChild.classList.toggle('dang', !!m.querySelector('.con a.dang')))

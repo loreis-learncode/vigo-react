@@ -1098,3 +1098,25 @@ header #menu a.dang { background:#0a3d91; color:var(--cam); font-weight:800; fon
 /* Tiêu đề thẻ luôn chiếm 2 dòng để mô tả thẳng hàng */
 .bon .the h3, #dichvu .the h3 { min-height:2.5em; }
 
+/* Menu: tô nổi mục đang xem */
+header #menu a.dang { background:none; color:var(--xanh); box-shadow:inset 0 -4px 0 var(--cam); border-radius:0; }/* Máy tính: khung cao bằng header */
+@media (min-width:1100px) {
+  header #menu { gap:4px; align-self:stretch; }
+  header #menu > a:not(.nut), header #menu > .muc, header #menu .muc > a { align-self:stretch; display:flex; align-items:center; }
+  header #menu > a:not(.nut), header #menu .muc > a { padding:0 12px; }
+}
+
+/* Điện thoại: khung sát 2 cạnh menu */
+@media (max-width:1099px) {
+  header #menu { padding:0; gap:0; align-items:stretch; }
+  header #menu > a:not(.nut), header #menu .muc > a, header #menu .con a { display:block; width:100%; margin:0; padding:12px 20px; border-radius:0; transform:none; }
+  header #menu .muc, header #menu .con { width:100%; margin:0; padding:0; }
+  header #menu .con a { padding-left:36px; }
+  header #menu a.nut-trong { margin:12px 20px; text-align:center; }
+}
+
+
+/* Điện thoại: chỉ gạch dưới mục con, mục cha để bình thường */
+@media (max-width:1099px) {
+  header #menu .muc > a.dang { box-shadow:none; color:var(--xanh); font-weight:600; font-size:inherit; }
+}
