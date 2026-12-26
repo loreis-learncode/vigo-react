@@ -33,38 +33,43 @@ export default function Index() {
         <TraCuu />
         <section className='nen' id='dichvu'>
             <div className='khung'>
-                <div className='dau'><small>Dịch vụ</small>
-                    <h2>Giải pháp vận tải cho mọi nhu cầu</h2>
-                    <p>Từ một bưu kiện đến chuyến hàng quốc tế.</p>
+                <div className='dau'>
+                    <h2>Lĩnh vực hoạt động</h2>
+                    <p>Giải pháp logistics trọn vẹn, từ vận tải đến giao nhận và tư vấn.</p>
                 </div>
-                <div className='luoi bon'><a className='the' href='#/duong-bo'><img src='img/duong-bo.webp' alt=''
-                    loading='lazy' />
-                    <div>
-                        <h3>Vận tải đường bộ</h3>
-                        <p>Giao hàng bằng xe tải trên toàn quốc.</p><span>Tìm hiểu thêm →</span>
-                    </div>
-                </a><a className='the' href='#/hang-khong'><img src='img/hang-khong.webp' alt='' loading='lazy' />
+                <div className='luoi bon'>
+                    <a className='the' href='#/duong-bo'><img src='img/xe-van.webp' alt='' loading='lazy' />
                         <div>
-                            <h3>Vận tải hàng không</h3>
-                            <p>Gửi hàng nhanh đi quốc tế.</p><span>Tìm hiểu thêm →</span>
+                            <h3>Vận tải nội địa</h3>
+                            <p>Kết nối và điều phối phương tiện vận tải phù hợp với nhu cầu giao nhận hàng hóa.</p><span>Tìm hiểu thêm →</span>
                         </div>
-                    </a><a className='the' href='#/duong-bien'><img src='img/duong-bien.webp' alt='' loading='lazy' />
+                    </a>
+                    <a className='the' href='#/duong-bo'><img src='img/duong-bo.webp' alt='' loading='lazy' />
                         <div>
-                            <h3>Vận tải đường biển</h3>
-                            <p>Vận chuyển container, hàng số lượng lớn.</p><span>Tìm hiểu thêm →</span>
+                            <h3>Vận tải đường bộ</h3>
+                            <p>Tổ chức vận chuyển hàng hóa thông qua mạng lưới đối tác vận tải.</p><span>Tìm hiểu thêm →</span>
                         </div>
-                    </a><a className='the' href='#/logistics'><img src='img/logistics.webp' alt='' loading='lazy' />
+                    </a>
+                    <a className='the' href='#/lien-he'><img src='img/kho.webp' alt='' loading='lazy' />
                         <div>
-                            <h3>Dịch vụ Logistics</h3>
-                            <p>Lưu kho, đóng gói và phân phối.</p><span>Tìm hiểu thêm →</span>
+                            <h3>Giao nhận hàng hóa</h3>
+                            <p>Phối hợp tiếp nhận, giao nhận và theo dõi tiến độ vận chuyển.</p><span>Tìm hiểu thêm →</span>
                         </div>
-                    </a></div>
+                    </a>
+                    <a className='the' href='#/logistics'><img src='img/logistics.webp' alt='' loading='lazy' />
+                        <div>
+                            <h3>Giải pháp logistics</h3>
+                            <p>Tư vấn và phối hợp giải pháp vận chuyển theo đặc thù hàng hóa và nhu cầu khách hàng.</p><span>Tìm hiểu thêm →</span>
+                        </div>
+                    </a>
+                </div>
             </div>
         </section>
         <section>
             <div className='khung'>
-                <div className='dau'><small>Đội xe</small>
-                    <h2>Phương tiện của VIGO</h2>
+                <div className='dau'>
+                    <h2>Năng lực vận tải</h2>
+                    <p>Cung cấp đa dạng phương tiện, đáp ứng linh hoạt từng loại hàng và quãng đường.</p>
                 </div>
                 <div className='luoi ba'>
                     <div className='xe'><img src='img/xevan.webp' alt='Xe van' loading='lazy' />
