@@ -1120,3 +1120,19 @@ header #menu a.dang { background:none; color:var(--xanh); box-shadow:inset 0 -4p
 @media (max-width:1099px) {
   header #menu .muc > a.dang { box-shadow:none; color:var(--xanh); font-weight:600; font-size:inherit; }
 }
+/* Hiệu ứng bong bóng khi rê chuột */
+@media (hover:hover) {
+  .nut, header #menu a:not(.nut) { position:relative; overflow:hidden; isolation:isolate; }
+  .nut::before, header #menu a:not(.nut)::before { content:""; position:absolute; z-index:-1; width:250%; aspect-ratio:1; border-radius:50%;
+    left:var(--x,50%); top:var(--y,50%); background:rgba(155, 155, 155, 0.18); transform:translate(-50%,-50%) scale(0); transition:transform .45s ease-out; pointer-events:none; }
+  .nut::before { background:rgba(255,255,255,.4); }
+  .nut:hover::before, header #menu a:not(.nut):hover::before { transform:translate(-50%,-50%) scale(1); }
+  .nut:hover, header #menu a:not(.nut):hover { transform:scale(1.08); }
+  header #menu a:not(.nut):hover { border-radius:12px; }
+}
+/* Rê chuột: chữ menu vẫn màu xanh */
+header #menu a:not(.nut):hover { color:var(--xanh); }
+/* Căn giữa tên xe */
+.xe h3 { text-align:center; }
+
+

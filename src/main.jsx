@@ -9,3 +9,11 @@ import { createRoot } from 'react-dom/client'
 import App from './App.jsx'
 import './index.css'
 createRoot(document.getElementById('root')).render(<App />)
+// Ghi vị trí chuột để bong bóng loang ra từ đó
+document.addEventListener('pointerover', e => {
+  const n = e.target.closest('.nut, #menu a')
+  if (!n || n.contains(e.relatedTarget)) return
+  const r = n.getBoundingClientRect()
+  n.style.setProperty('--x', e.clientX - r.left + 'px')
+  n.style.setProperty('--y', e.clientY - r.top + 'px')
+})

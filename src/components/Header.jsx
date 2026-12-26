@@ -26,14 +26,14 @@ export default function Header() {
   }
   // Đánh dấu mục menu của trang đang xem
   useEffect(() => {
-   
+
     const danhDau = () => {
       const trang = location.hash.split('/')[1] || 'index'
       const href = trang === 'index' ? '#/' : '#/' + trang
       document.querySelectorAll('#menu a:not(.nut)').forEach(a => a.classList.toggle('dang', a.getAttribute('href') === href))
       // Đang ở trang con thì tô cả mục cha (Dịch vụ, Khách hàng)
       document.querySelectorAll('#menu .muc').forEach(m => m.firstElementChild.classList.toggle('dang', !!m.querySelector('.con a.dang')))
-    
+
     }
     // Đang ở trang con thì tô cả mục cha (Dịch vụ, Khách hàng)
     document.querySelectorAll('#menu .muc').forEach(m => m.firstElementChild.classList.toggle('dang', !!m.querySelector('.con a.dang')))
@@ -55,7 +55,7 @@ export default function Header() {
         <nav id="menu" className={menu ? 'mo' : ''} onClick={chonMuc}>
           <a href="#/" onClick={logo}>Trang chủ</a>
           <a href="#/gioi-thieu">Giới thiệu</a>
-          <div className={mo === 'dv' ? 'muc mo' : 'muc'}>
+          <div className={mo === 'dv' ? 'muc mo' : 'muc'} onPointerLeave={e => e.pointerType === 'mouse' && setMo('')}>
             <a href="#" onClick={e => bam(e, 'dv')}>Dịch vụ {mo === 'dv' ? '▴' : '▾'}</a>
             <div className="con">
               <a href="#/noi-dia">Vận tải nội địa</a>
@@ -65,7 +65,7 @@ export default function Header() {
               <a href="#/kho-bai">Dịch vụ kho bãi</a>
             </div>
           </div>
-          <div className={mo === 'kh' ? 'muc mo' : 'muc'}>
+          <div className={mo === 'kh' ? 'muc mo' : 'muc'} onPointerLeave={e => e.pointerType === 'mouse' && setMo('')}>
             <a href="#" onClick={e => bam(e, 'kh')}>Khách hàng {mo === 'kh' ? '▴' : '▾'}</a>
             <div className="con">
               <a href="#/ca-nhan">Cá nhân & Shop online</a>
