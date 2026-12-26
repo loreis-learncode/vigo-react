@@ -52,7 +52,6 @@ const ngonNgu = [
 ]
 
 export default function CongCu() {
-  const [theme, setTheme] = useState(document.documentElement.dataset.theme)
   const [lang, setLang] = useState(ngu)
   const [mo, setMo] = useState(false)
   const dangChon = ngonNgu.find(n => n.ma === lang)
@@ -64,11 +63,7 @@ export default function CongCu() {
     return () => window.removeEventListener('pointerdown', bamNgoai, true)
   }, [mo])
 
-  const doiTheme = () => {
-    const moi = theme === 'toi' ? 'sang' : 'toi'
-    document.documentElement.dataset.theme = moi
-    setTheme(moi)
-  }
+ 
   const chon = ma => {
     ngu = ma
     document.documentElement.lang = ma
@@ -79,7 +74,6 @@ export default function CongCu() {
 
   return (
     <div className="cong-cu">
-      <button onClick={doiTheme} aria-label="Chế độ sáng tối">{theme === 'toi' ? '🌙' : '☀️'}</button>
       <div className="chon-ngu">
         <button className="ngu-nut" onClick={() => setMo(!mo)} aria-expanded={mo}>
           <dangChon.Co />{lang.toUpperCase()} <span>{mo ? '▴' : '▾'}</span>

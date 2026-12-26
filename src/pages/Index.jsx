@@ -1,3 +1,4 @@
+import DoiTac from '../components/DoiTac.jsx'
 import Banner from '../components/Banner.jsx'
 import TraCuu from '../components/TraCuu.jsx'
 export default function Index() {
@@ -126,7 +127,7 @@ export default function Index() {
                     </a></div>
             </div>
         </section>
-
+        <DoiTac />
         <section className='nen'>
             <div className='khung'>
                 <div className='dau'><small>Tin tức</small>

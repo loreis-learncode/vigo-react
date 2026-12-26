@@ -1011,3 +1011,19 @@ body { background: #fff; }
 /* Số điện thoại và email bấm được */
 footer .lienhe-chan a { display:inline; margin:0; }
 footer .lienhe-chan a:hover { color:var(--cam); text-decoration:underline; }
+/* ===== ĐỐI TÁC ===== */
+.doitac { background:var(--nen); overflow:hidden; }
+.doitac-ten { font-style:italic; text-transform:uppercase; }
+.doitac-ten::after { content:""; display:block; width:80px; height:4px; margin:12px auto 0; border-radius:4px; background:var(--cam); }
+.doitac-khung { overflow:hidden; padding:12px 0;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+          mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent); }
+.doitac-bang { display:flex; width:max-content; animation:chay 30s linear infinite; }
+.doitac-khung:hover .doitac-bang { animation-play-state:paused; }
+.doitac-bang img { width:170px; height:80px; object-fit:contain; padding:12px; margin-right:16px; background:#fff;
+  border:1px solid #dbe5f3; border-bottom:3px solid var(--cam); border-radius:14px; transition:transform .2s; }
+.doitac-bang img:hover { transform:translateY(-6px); }
+@keyframes chay { to { transform:translateX(-50%); } }
+@media (max-width:700px) { .doitac-bang img { width:130px; height:64px; } }
+
+

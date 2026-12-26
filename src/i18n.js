@@ -1,5 +1,6 @@
 // Bảng dịch: 'tiếng Việt': 'English'. Thêm chữ mới thì thêm một dòng ở đây.
 export default {
+  'Đối tác đồng hành cùng VIGO': 'Partners on the journey with VIGO',
   'Xe tải thùng kín': 'Box truck', 'Xe container': 'Container truck',
   '500 - 950kg': '500 - 950 kg', '2,5 - 20 tấn': '2.5 - 20 tonnes', "20'/40' và cont lạnh": "20'/40' and reefer",
   'Giao hàng nhanh chóng. Phù hợp cho hàng hóa nhỏ, linh hoạt trong đô thị.': 'Fast delivery. Ideal for small goods and flexible in the city.',
@@ -17,7 +18,7 @@ export default {
   'Đội xe': 'Fleet', 'Phương tiện của VIGO': 'VIGO vehicles', 'Xe đầu kéo container': 'Container tractor-trailer', 'Xe van': 'Van', 'Tải trọng:': 'Payload:', '10 tấn': '10 tonnes', 'Thể tích thùng': 'Cargo box size', 'Phù hợp': 'Best for', 'Hàng số lượng lớn, đường dài': 'Bulk, long-haul cargo', 'Giao hàng nội thành': 'City delivery',
   'Vì sao chọn VIGO': 'Why VIGO', 'Một đầu mối cho cả hành trình': 'One partner for the whole journey', 'Đủ loại hình': 'All transport modes', 'Kết hợp bộ, biển, hàng không theo nhu cầu.': 'Road, sea and air combined as needed.', 'Trọn gói': 'All-inclusive', 'Từ đóng gói, lưu kho đến giao hàng.': 'From packing and storage to delivery.', 'Dễ theo dõi': 'Easy tracking', 'Tra cứu tình trạng đơn bằng mã vận đơn.': 'Check status with your tracking code.',
   'Đồng hành cùng cá nhân và doanh nghiệp': 'Serving individuals and businesses', 'Gửi hàng, chuyển nhà, giao đơn bán online.': 'Shipping, moving, online order delivery.', 'Vận chuyển định kỳ, kho và phân phối.': 'Scheduled transport, storage and distribution.',
-  'Kinh nghiệm gửi hàng': 'Shipping tips','Liên hệ trực tiếp':'Contact us directly', 'Đóng gói hàng an toàn': 'Safe packing', 'Đường biển hay hàng không?': 'Sea or air?', 'Gửi hàng quốc tế': 'International shipping',
+  'Kinh nghiệm gửi hàng': 'Shipping tips', 'Liên hệ trực tiếp': 'Contact us directly', 'Đóng gói hàng an toàn': 'Safe packing', 'Đường biển hay hàng không?': 'Sea or air?', 'Gửi hàng quốc tế': 'International shipping',
   'Chọn thùng vừa kích thước và chèn kín khoảng trống.': 'Use a right-sized box and fill all gaps.', 'Chọn theo khối lượng, thời gian và ngân sách.': 'Choose by weight, time and budget.', 'Hỏi trước về giấy tờ và mặt hàng bị cấm.': 'Ask about documents and banned items first.',
   'Gửi một món quà hay hàng trăm đơn.': 'One gift or hundreds of orders.', 'VIGO hỗ trợ': 'How VIGO helps', 'Gửi hàng trong nước và quốc tế': 'Domestic and international shipping', 'Chuyển nhà, chuyển đồ': 'House and item moving', 'Giao đơn cho shop online': 'Order delivery for online shops',
   'Khách hàng doanh nghiệp': 'Business customers', 'Vận chuyển và kho vận cho hoạt động thường xuyên.': 'Transport and warehousing for daily operations.', 'Vận chuyển định kỳ theo tuyến': 'Scheduled routes', 'Lưu kho và phân phối': 'Storage and distribution', 'Xuất nhập hàng đường biển, hàng không': 'Import and export by sea and air',
