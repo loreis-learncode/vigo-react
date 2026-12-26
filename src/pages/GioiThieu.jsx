@@ -23,7 +23,8 @@ export default function GioiThieu() {
         <div className='bia'
             style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')" }}>
             <div className='khung'>
-                <div className='duongdan'><a href='#/'>Trang chủ</a> / <a href='#/gioi-thieu'>Giới thiệu</a></div>                <h1>Giới thiệu chung về VIGO</h1>
+                <div className='duongdan'><a href='#/'>Trang chủ</a> / <a href='#/gioi-thieu'>Giới thiệu</a></div>                
+                <h1>Giới thiệu chung về VIGO</h1>
             </div>
         </div>
         <section>

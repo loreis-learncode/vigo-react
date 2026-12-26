@@ -1059,4 +1059,28 @@ footer .lienhe-chan a:hover { color:var(--cam); text-decoration:underline; }
 /* Không cho kéo đổi kích thước ô nhập nội dung */
 textarea { resize:none; }
 
+/* Menu: tô nổi mục đang xem */
+header #menu a.dang { color:var(--cam); font-weight:800; }
+@media (max-width:1099px) {
+  header #menu a.dang { background:#fff3e8; border-radius:8px; padding:6px 10px; }
+}
+/* Đường dẫn: chỉ gạch chân trang đang xem */
+.bia .khung > a { text-decoration:none !important; }
+.bia .khung > a:last-of-type:not(:first-of-type) {
+  text-decoration:underline !important;
+  text-underline-offset:4px;
+  font-weight:800;
+}
+.bia .khung > a:hover { color:var(--cam); }
+/* Đường dẫn nằm trong khối .duongdan */
+.bia .duongdan a { text-decoration:none; }
+.bia .duongdan a:last-of-type:not(:first-of-type) {
+  text-decoration:underline;
+  text-underline-offset:4px;
+  font-weight:800;
+}
+.bia .duongdan a:hover { color:var(--cam); }
+
+/* Tiêu đề thẻ luôn chiếm 2 dòng để mô tả thẳng hàng */
+.bon .the h3, #dichvu .the h3 { min-height:2.5em; }
 
