@@ -14,7 +14,7 @@ export default function Footer() {
                         Logistics</a>
             </div>
             <div>
-                <h4>Công ty</h4><a href='#/gioi-thieu'>Về VIGO</a><a href='#/tin-tuc'>Tin tức</a>
+                <h4>Công ty</h4><a href='#/gioi-thieu'>Giới thiệu</a><a href='#/tin-tuc'>Tin tức</a>
             </div>
             <div>
                 <h4>Hỗ trợ</h4><a href='#/hoi-dap'>Câu hỏi thường gặp</a><a href='#/index/tracuu'>Tra cứu vận đơn</a><a href='#/lien-he'>Liên hệ</a>

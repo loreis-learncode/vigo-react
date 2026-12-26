@@ -23,7 +23,7 @@ const trang = {
   'doanh-nghiep': [DoanhNghiep, 'Khách hàng doanh nghiệp | VIGO Logistics'],
   'duong-bien': [DuongBien, 'Vận tải đường biển | VIGO Logistics'],
   'duong-bo': [DuongBo, 'Vận tải đường bộ | VIGO Logistics'],
-  'gioi-thieu': [GioiThieu, 'Về VIGO | VIGO Logistics'],
+  'gioi-thieu': [GioiThieu, 'Giới thiệu | VIGO Logistics'],
   'hang-khong': [HangKhong, 'Vận tải hàng không | VIGO Logistics'],
   'hoi-dap': [HoiDap, 'Câu hỏi thường gặp | VIGO Logistics'],
   'lien-he': [LienHe, 'Liên hệ & Báo giá | VIGO Logistics'],
