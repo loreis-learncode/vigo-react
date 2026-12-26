@@ -964,3 +964,19 @@ footer .ban {
 @media (max-width:700px) {
   .hero .chu { padding:24px 20px; max-width:none; }
 }
+/* ===== SỬA TRÀN NGANG TRÊN ĐIỆN THOẠI ===== */
+@media (max-width:700px) {
+  .hero .khung { display:block; width:100%; }
+  .hero .chu { width:100%; max-width:100%; min-width:0; }
+  .hero .chu .nut { margin-bottom:8px; }
+
+  /* Thu gọn header cho vừa một hàng */
+  header .thanh { padding:0 10px; gap:6px; }
+  header .logo { height:38px; }
+  header .thanh > .nut { padding:6px 10px; font-size:13px; margin:0; white-space:nowrap; }
+  header .cong-cu button { padding:5px 6px; font-size:14px; }
+  header #nutmenu { width:36px; flex-shrink:0; }
+}
+/* Kéo quá cuối trang không lộ nền trắng */
+html { background: var(--cam); overscroll-behavior-y: none; }
+body { background: #fff; }
