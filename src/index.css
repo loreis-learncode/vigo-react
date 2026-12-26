@@ -960,3 +960,7 @@ footer .ban {
   object-fit: contain;
   background: #fff;
 }
+/* Khung chữ trên điện thoại: thêm khoảng đệm */
+@media (max-width:700px) {
+  .hero .chu { padding:24px 20px; max-width:none; }
+}

@@ -21,3 +21,26 @@ header .thanh > .cong-cu + .nut { margin-left:12px; }
 [data-theme="toi"] .nut.vien { color:#fff; }
 [data-theme="toi"] .ht-gio { background:#3b2a14; border-color:#7c4a10; }
 [data-theme="toi"] input, [data-theme="toi"] textarea { background:#0f172a; color:#e2e8f0; border-color:#475569; }
+/* Danh sách chọn ngôn ngữ */
+.chon-ngu { position:relative; }
+.cong-cu .ngu-nut { background:#f1f5f9; border-radius:999px; padding:6px 12px; }
+.co { width:28px; height:19px; border-radius:3px; display:block; }
+.ngu-ds { position:absolute; top:calc(100% + 10px); right:0; min-width:190px; z-index:40;
+  background:#fff; border-radius:12px; padding:6px 0; box-shadow:0 10px 30px rgba(6,38,90,.2); }
+.cong-cu .ngu-ds button { width:100%; gap:14px; padding:12px 20px; border-radius:0; font-weight:400; white-space:nowrap; }
+.cong-cu .ngu-ds button.dang { background:#f1f5f9; }
+[data-theme="toi"] .cong-cu .ngu-nut, [data-theme="toi"] .ngu-ds { background:#1e293b; }
+[data-theme="toi"] .cong-cu .ngu-ds button.dang { background:#334155; }
+@media (max-width:420px) { .co { display:block; width:22px; height:15px; } }
+/* Logo không còn ô trắng trong giao diện tối */
+[data-theme="toi"] header .logo {
+  background: transparent;
+  padding: 0;
+  filter: brightness(1.5) drop-shadow(0 0 2px rgba(255,255,255,.7));
+}
+/* Logo chân trang giống nhau ở cả hai giao diện */
+footer .logo-chan {
+  background: transparent;
+  padding: 0;
+  filter: brightness(1.5) drop-shadow(0 0 2px rgba(255,255,255,.7));
+}
