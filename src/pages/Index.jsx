@@ -145,7 +145,7 @@ export default function Index() {
                     <h2>Kinh nghiệm gửi hàng</h2>
                     <p></p>
                 </div>
-                <div className='luoi ba'><a className='the' href='#/tin-dong-goi'>
+                <div className='luoi ba'><a className='the' href='#/dong-goi'>
                     <img src='img/kho.webp' alt='Kho đóng gói hàng' loading='lazy' />
                     <div>
                         <h3>Đóng gói hàng an toàn</h3>

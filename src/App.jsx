@@ -30,7 +30,7 @@ const trang = {
   'hoi-dap': [HoiDap, 'Câu hỏi thường gặp | VIGO Logistics'],
   'lien-he': [LienHe, 'Liên hệ & Báo giá | VIGO Logistics'],
   'tin-bien-hay-bay': [TinBienHayBay, 'Đường biển hay hàng không? | VIGO Logistics'],
-  'tin-dong-goi': [TinDongGoi, 'Đóng gói hàng an toàn | VIGO Logistics'],
+  'dong-goi': [TinDongGoi, 'Đóng gói hàng an toàn | VIGO Logistics'],
   'tin-quoc-te': [TinQuocTe, 'Gửi hàng quốc tế | VIGO Logistics'],
   'tin-tuc': [TinTuc, 'Tin tức | VIGO Logistics'],
 }

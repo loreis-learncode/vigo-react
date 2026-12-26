@@ -18,7 +18,7 @@ export default function HoiDap() {
                 </details>
                 <details>
                     <summary>Tôi nên đóng gói hàng thế nào?</summary>
-                    <p>Xem hướng dẫn tại bài <a href='#/tin-dong-goi'>Đóng gói hàng an toàn</a>.</p>
+                    <p>Xem hướng dẫn tại bài <a href='#/dong-goi'>Đóng gói hàng an toàn</a>.</p>
                 </details>
             </div>
         </section>
