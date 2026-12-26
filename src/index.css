@@ -1041,3 +1041,18 @@ footer .lienhe-chan a:hover { color:var(--cam); text-decoration:underline; }
 .duongdan { margin-bottom:12px; }
 .duongdan a { text-decoration:none; }
 .duongdan a:hover { text-decoration:underline; }
+
+.hang { display:flex; flex-wrap:wrap; justify-content:center; gap:22px; }
+.hang .loi { width:300px; max-width:100%; }
+.hang .loi b { color:var(--cam); }
+.gt p { background:#fff; padding:20px; border-radius:16px; box-shadow:0 4px 18px rgba(6,38,90,.1); }
+.gt img { box-shadow:0 4px 18px rgba(6,38,90,.18); }
+
+
+
+
+
+
+
+
+

@@ -54,7 +54,7 @@ export default function App() {
     const xem = new IntersectionObserver(ds => ds.forEach(m => {
       if (m.isIntersecting) { m.target.classList.add('hien'); xem.unobserve(m.target) }
     }), { threshold: 0.15 })
-    document.querySelectorAll('.dau, .the, .xe, .loi, .buoc li, .hinh').forEach(el => { el.classList.add('an'); xem.observe(el) })
+    document.querySelectorAll('.dau, .the, .xe, .loi, .buoc li, .hinh, .gt p, .gt img').forEach(el => { el.classList.add('an'); xem.observe(el) })
     return () => xem.disconnect()
   }, [noi])
 
