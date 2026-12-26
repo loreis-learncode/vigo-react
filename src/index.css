@@ -1051,7 +1051,8 @@ footer .lienhe-chan a:hover { color:var(--cam); text-decoration:underline; }
 .doitac-bang img[src$="bach-hoa-xanh.png"] { background:#008848; border-color:#008848; }
 #dichvu .luoi { grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); }
 
-
+/* Căn giữa tiêu đề trong các thẻ */
+.the h3 { text-align:center; }
 
 
 
