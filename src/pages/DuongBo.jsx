@@ -2,7 +2,7 @@ export default function HangKhong() {
   return (<>
         <div className='bia'
             style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/duong-bo.webp')"}}>
-            <div className='khung'><a href='#/'>Trang chủ</a>
+            <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/duong-bo'>Vận tải đường bộ</a>
                 <h1>Vận tải đường bộ</h1>
                 <p>Tổ chức vận chuyển hàng hóa qua mạng lưới đối tác vận tải.</p>
             </div>

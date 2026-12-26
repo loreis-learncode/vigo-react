@@ -2,7 +2,7 @@ export default function DuongBien() {
   return (<>
         <div className='bia'
             style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/kho.webp')"}}>
-            <div className='khung'><a href='#/'>Trang chủ</a>
+            <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/giao-nhan'>Giao nhận hàng hóa</a>
                 <h1>Giao nhận hàng hóa</h1>
                 <p>Phối hợp tiếp nhận, giao nhận và theo dõi tiến độ.</p>
             </div>
