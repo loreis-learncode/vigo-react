@@ -33,10 +33,19 @@ export default function Header() {
       // Đang ở trang con thì tô cả mục cha (Dịch vụ, Khách hàng)
       document.querySelectorAll('#menu .muc').forEach(m => m.firstElementChild.classList.toggle('dang', !!m.querySelector('.con a.dang')))
     }
+    // Đang ở trang con thì tô cả mục cha (Dịch vụ, Khách hàng)
+    document.querySelectorAll('#menu .muc').forEach(m => m.firstElementChild.classList.toggle('dang', !!m.querySelector('.con a.dang')))
     danhDau()
     window.addEventListener('hashchange', danhDau)
     return () => window.removeEventListener('hashchange', danhDau)
   }, [])
+  const moMenu = () => {
+    if (!menu) {
+      const i = [...document.querySelectorAll('#menu .muc')].findIndex(m => m.querySelector('.con a.dang'))
+      setMo(['dv', 'kh'][i] || '')
+    }
+    setMenu(!menu)
+  }
   return (
     <header>
       <div className="khung thanh">
@@ -66,7 +75,7 @@ export default function Header() {
           <a className="nut nut-trong" href="#/lien-he">Nhận báo giá</a>
         </nav>
         <a className="nut nut-ngoai" href="#/lien-he">Nhận báo giá</a>
-        <button id="nutmenu" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)}>{menu ? '✕' : '☰'}</button>
+        <button id="nutmenu" aria-label="Menu" aria-expanded={menu} onClick={moMenu}>{menu ? '✕' : '☰'}</button>
       </div>
     </header>
   )
