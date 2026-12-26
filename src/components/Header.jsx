@@ -30,6 +30,7 @@ export default function Header() {
       <div className="khung thanh">
         <a href="#/" onClick={logo}><img className="logo" src="img/logo.webp" alt="VIGO Logistics" /></a>
         <nav id="menu" className={menu ? 'mo' : ''} onClick={chonMuc}>
+         <a href="#/" onClick={logo}>Trang chủ</a>
           <a href="#/gioi-thieu">Về VIGO</a>
           <div className={mo === 'dv' ? 'muc mo' : 'muc'}>
             <a href="#" onClick={e => bam(e, 'dv')}>Dịch vụ {mo === 'dv' ? '▴' : '▾'}</a>
