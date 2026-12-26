@@ -2,9 +2,9 @@ export default function LienHe() {
   return (<>
         <div className='bia'
             style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/duong-bo.webp')"}}>
-            <div className='khung'><a href='#/'>Trang chủ</a>
+            <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/lien-he'>Nhận báo giá</a>
                 <h1>Nhận báo giá</h1>
-                <p>Hotline 0367 959 616 · Vigo.logistics2027@gmail.com</p>
+                <p>Hotline <a href="tel:0367959616">0367 959 616</a> & <a href="mailto:Vigo.logistics2027@gmail.com">Vigo.logistics2027@gmail.com</a></p>
             </div>
         </div>
         <section>
