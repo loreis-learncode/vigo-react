@@ -1134,5 +1134,8 @@ header #menu a.dang { background:none; color:var(--xanh); box-shadow:inset 0 -4p
 header #menu a:not(.nut):hover { color:var(--xanh); }
 /* Căn giữa tên xe */
 .xe h3 { text-align:center; }
-
+/* Điện thoại: logo và nút menu cách mép xa hơn */
+@media (max-width:1099px) {
+  header .khung.thanh { padding-left:28px; padding-right:28px; }
+}
 
