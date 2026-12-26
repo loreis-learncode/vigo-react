@@ -974,7 +974,6 @@ footer .ban {
   header .thanh { padding:0 10px; gap:6px; }
   header .logo { height:38px; }
   header .thanh > .nut { padding:6px 10px; font-size:13px; margin:0; white-space:nowrap; }
-  header .cong-cu button { padding:5px 6px; font-size:14px; }
   header #nutmenu { width:36px; flex-shrink:0; }
 }
 /* Kéo quá cuối trang không lộ nền trắng */
@@ -992,15 +991,14 @@ body { background: #fff; }
   header #menu .con a { display:block; padding:8px 16px; }
   header #menu .muc:hover .con { display:block; }
   header #menu a:not(.nut):hover { transform:none; }
-  header .thanh > .cong-cu { margin:0 12px 0 20px; }
-  header .thanh > a.nut.nut-ngoai { margin:0; }
-  [data-theme="toi"] header #menu .con { background:#111c33; }
+  header .thanh > a.nut.nut-ngoai { margin-left:20px; }
+    [data-theme="toi"] header #menu .con { background:#111c33; }
 }
 
 /* ===== HEADER: MOBILE ===== */
 @media (max-width:1099px) {
   header .thanh > a.nut.nut-ngoai { display:none; }
-  header .thanh > .cong-cu { margin-left:auto; }
+  header #nutmenu { margin-left:auto !important; }
   header #nutmenu { display:block; margin-left:4px; }
   header #menu { display:none; }
   header #menu.mo { display:flex; }

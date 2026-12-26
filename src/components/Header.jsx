@@ -1,4 +1,3 @@
-import CongCu from './CongCu.jsx'
 import { useEffect, useState } from 'react'
 
 export default function Header() {
@@ -52,7 +51,6 @@ export default function Header() {
           <a href="#/lien-he">Liên hệ</a>
           <a className="nut nut-trong" href="#/lien-he">Nhận báo giá</a>
         </nav>
-        <CongCu />
         <a className="nut nut-ngoai" href="#/lien-he">Nhận báo giá</a>
         <button id="nutmenu" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)}>{menu ? '✕' : '☰'}</button>
       </div>
