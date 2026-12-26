@@ -1047,7 +1047,8 @@ footer .lienhe-chan a:hover { color:var(--cam); text-decoration:underline; }
 .hang .loi b { color:var(--cam); }
 .gt p { background:#fff; padding:20px; border-radius:16px; box-shadow:0 4px 18px rgba(6,38,90,.1); }
 .gt img { box-shadow:0 4px 18px rgba(6,38,90,.18); }
-
+/* Nền xanh cho logo Bách hóa Xanh (chữ vàng) */
+.doitac-bang img[src$="bach-hoa-xanh.png"] { background:#008848; border-color:#008848; }
 
 
 
