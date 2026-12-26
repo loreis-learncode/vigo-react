@@ -978,7 +978,7 @@ footer .ban {
   header #nutmenu { width:36px; flex-shrink:0; }
 }
 /* Kéo quá cuối trang không lộ nền trắng */
-html { background: var(--cam); overscroll-behavior-y: none; }
+html { background: var(--cam); }
 body { background: #fff; }
 /*ẩn lời chào trên điện thoại */
 @media (max-width:700px) { .ht-chao { display:none; } }
