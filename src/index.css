@@ -1192,9 +1192,6 @@ footer .lienhe-chan a:hover {
   animation: chay 30s linear infinite;
 }
 
-.doitac-khung:hover .doitac-bang {
-  animation-play-state: paused;
-}
 
 .doitac-bang img {
   width: 170px;
@@ -1736,3 +1733,68 @@ footer a:hover {
     background: var(--cam) !important;
   }
 }
+
+/* Không cho trang nảy khi kéo quá đầu / cuối */
+html,
+body {
+  overscroll-behavior-y: none;
+}
+
+/* Điện thoại: nút hỗ trợ và nút cuộn cách mép xa hơn */
+@media (max-width:700px) {
+  .ht-nut {
+    right: 22px;
+    bottom: 28px;
+    width: 54px;
+    height: 54px;
+    font-size: 24px;
+  }
+
+  .ht-khung {
+    right: 16px;
+  }
+
+  .ht-chao {
+    right: 86px;
+    bottom: 32px;
+  }
+
+  .nut-cuon {
+    left: 22px;
+    bottom: 32px;
+    width: 46px;
+    height: 46px;
+  }
+}
+
+/* Điện thoại: các dãy thẻ ở trang chủ nằm 1 hàng, vuốt ngang */
+@media (max-width:700px) {
+  .hero~section .luoi {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 16px;
+    scrollbar-width: none;
+  }
+
+  .hero~section .luoi::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hero~section .luoi>* {
+    flex: 0 0 78%;
+    scroll-snap-align: start;
+  }
+
+  .hero~section .luoi>.an {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Mục Khách hàng: hiện trọn ảnh, không cắt */
+#khachhang .the img {
+  height: auto;
+}#khachhang .dau { max-width:800px; }
+#khachhang .luoi { max-width:900px; margin:0 auto; }

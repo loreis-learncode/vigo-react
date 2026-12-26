@@ -38,31 +38,31 @@ export default function Index() {
                     <p>Giải pháp logistics trọn vẹn, từ vận tải đến giao nhận và tư vấn.</p>
                 </div>
                 <div className='luoi bon'>
-                    <a className='the' href='#/noi-dia'><img src='img/xe-van.webp' alt='' loading='lazy' />
+                    <a className='the' href='#/noi-dia'><img src='img/dv-noi-dia.webp' alt='' loading='lazy' />
                         <div>
                             <h3>Vận tải nội địa</h3>
                             <p>Kết nối và điều phối phương tiện vận tải phù hợp với nhu cầu giao nhận hàng hóa.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a>
-                    <a className='the' href='#/duong-bo'><img src='img/xe-van.webp' alt='' loading='lazy' />
+                    <a className='the' href='#/duong-bo'><img src='img/dv-duong-bo.webp' alt='' loading='lazy' />
                         <div>
                             <h3>Vận tải đường bộ</h3>
                             <p>Tổ chức vận chuyển hàng hóa thông qua mạng lưới đối tác vận tải.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a>
-                    <a className='the' href='#/giao-nhan'><img src='img/kho.webp' alt='' loading='lazy' />
+                    <a className='the' href='#/giao-nhan'><img src='img/dv-giao-nhan.webp' alt='' loading='lazy' />
                         <div>
                             <h3>Giao nhận hàng hóa</h3>
                             <p>Phối hợp tiếp nhận, giao nhận và theo dõi tiến độ vận chuyển.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a>
-                    <a className='the' href='#/giai-phap'><img src='img/logistics.webp' alt='' loading='lazy' />
+                    <a className='the' href='#/giai-phap'><img src='img/dv-giai-phap.webp' alt='' loading='lazy' />
                         <div>
                             <h3>Giải pháp logistics</h3>
                             <p>Tư vấn và phối hợp giải pháp vận chuyển theo đặc thù hàng hóa và nhu cầu khách hàng.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a>
-                    <a className='the' href='#/kho-bai'><img src='img/kho.webp' alt='' loading='lazy' />
+                    <a className='the' href='#/kho-bai'><img src='img/dv-kho-bai.webp' alt='' loading='lazy' />
                         <div>
                             <h3>Dịch vụ kho bãi</h3>
                             <p>Lưu trữ, quản lý và đóng gói hàng hóa theo nhu cầu.</p><span>Tìm hiểu thêm →</span>
@@ -121,18 +121,18 @@ export default function Index() {
         <section id='khachhang'>
             <div className='khung'>
                 <div className='dau'><small>Khách hàng</small>
-                    <h2>Đồng hành cùng cá nhân và doanh nghiệp</h2>
+                    <h2>Đồng hành cùng đối tác cá nhân và doanh nghiệp</h2>
                     <p></p>
                 </div>
-                <div className='luoi hai'><a className='the' href='#/ca-nhan'><img src='img/xe-van.webp' alt=''
+                <div className='luoi hai'><a className='the' href='#/ca-nhan'><img src='img/kh-ca-nhan.webp' alt=''
                     loading='lazy' />
                     <div>
-                        <h3>Cá nhân & Shop online</h3>
+                        <h3>Khách hàng cá nhân & Shop online</h3>
                         <p>Gửi hàng, chuyển nhà, giao đơn bán online.</p><span>Tìm hiểu thêm →</span>
                     </div>
-                </a><a className='the' href='#/doanh-nghiep'><img src='img/kho.webp' alt='' loading='lazy' />
+                </a><a className='the' href='#/doanh-nghiep'><img src='img/kh-doanh-nghiep.webp' alt='' loading='lazy' />
                         <div>
-                            <h3>Doanh nghiệp</h3>
+                            <h3>Khách hàng doanh nghiệp</h3>
                             <p>Vận chuyển định kỳ, kho và phân phối.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a></div>

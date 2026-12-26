@@ -80,7 +80,7 @@ export default function NutNoi() {
 
     <button className="ht-nut" onClick={batTat} aria-label="Hỗ trợ" aria-expanded={mo}>{mo ? '✕' : '🎧'}</button>
 
-    <button className="nut-cuon" aria-label={xuong ? 'Xuqqống cuối trang' : 'Lên đầu trang'}
+    <button className="nut-cuon" aria-label={xuong ? 'Xuống cuối trang' : 'Lên đầu trang'}
       onClick={() => window.scrollTo({ top: xuong ? document.documentElement.scrollHeight : 0, behavior: 'smooth' })}>
       {xuong ? '↓' : '↑'}
     </button>

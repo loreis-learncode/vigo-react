@@ -25,6 +25,11 @@ export default function GioiThieu() {
             <div className='khung'>
                 <div className='duongdan'><a href='#/'>Trang chủ</a> / <a href='#/gioi-thieu'>Giới thiệu</a></div>
                 <h1>Giới thiệu chung về VIGO</h1>
+                <p> 
+                    <p>
+
+                    </p>
+                </p>
             </div>
         </div>
         <section>

@@ -1,6 +1,6 @@
 export default function KhoBai() {
     return (<>
-        <div className='bia' style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/kho.webp')" }}>
+        <div className='bia' style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')" }}>
             <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/kho-bai'>Dịch vụ kho bãi</a>
                 <h1>Dịch vụ kho bãi</h1>
                 <p>Lưu trữ, quản lý và đóng gói hàng hóa theo nhu cầu.</p>
@@ -23,7 +23,7 @@ export default function KhoBai() {
                             <li>Yêu cầu bảo quản</li>
                         </ul>
                     </div>
-                    <img className='hinh' src='img/kho.webp' alt='Dịch vụ kho bãi' />
+                    <img className='hinh' src='img/dv-kho-bai.webp' alt='Dịch vụ kho bãi' />
                 </div>
             </div>
         </section>

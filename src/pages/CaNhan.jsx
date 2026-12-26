@@ -1,9 +1,9 @@
 export default function CaNhan() {
   return (<>
         <div className='bia'
-            style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/xe-van.webp')"}}>
+            style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/kh-ca-nhan.webp')"}}>
             <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/ca-nhan'>Cá nhân & Shop online</a>
-                <h1>Cá nhân & Shop online</h1>
+                <h1>Khách hàng cá nhân & Shop online</h1>
                 <p>Gửi một món quà hay hàng trăm đơn.</p>
             </div>
         </div>
