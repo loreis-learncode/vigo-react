@@ -1054,7 +1054,8 @@ footer .lienhe-chan a:hover { color:var(--cam); text-decoration:underline; }
 /* Căn giữa tiêu đề trong các thẻ */
 .the h3 { text-align:center; }
 
-
+/* Tốc độ dải đối tác */
+.doitac-bang { animation-duration:60s; }
 
 
 
