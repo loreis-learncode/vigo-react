@@ -62,6 +62,12 @@ export default function Index() {
                             <p>Tư vấn và phối hợp giải pháp vận chuyển theo đặc thù hàng hóa và nhu cầu khách hàng.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a>
+                    <a className='the' href='#/kho-bai'><img src='img/kho.webp' alt='' loading='lazy' />
+  <div>
+    <h3>Dịch vụ kho bãi</h3>
+    <p>Lưu trữ, quản lý và đóng gói hàng hóa theo nhu cầu.</p><span>Tìm hiểu thêm →</span>
+  </div>
+</a>
                 </div>
             </div>
         </section>

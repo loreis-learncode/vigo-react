@@ -2,7 +2,7 @@ export default function TinBienHayBay() {
   return (<>
         <div className='bia'
             style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')"}}>
-            <div className='khung'><a href='#/'>Trang chủ</a>
+            <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/tin-tuc'>Tin tức</a> / <a href='#/tin-bien-hay-bay'>Đường biển hay hàng không?</a>
                 <h1>Đường biển hay hàng không?</h1>
                 <p>Chọn theo khối lượng, thời gian và ngân sách.</p>
             </div>

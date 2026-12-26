@@ -2,7 +2,7 @@ export default function TinDongGoi() {
   return (<>
         <div className='bia'
             style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')"}}>
-            <div className='khung'><a href='#/'>Trang chủ</a>
+            <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/tin-tuc'>Tin tức</a> / <a href='#/tin-dong-goi'>Tin đóng gói</a>
                 <h1>Đóng gói hàng an toàn</h1>
                 <p>Chọn thùng vừa kích thước và chèn kín khoảng trống.</p>
             </div>

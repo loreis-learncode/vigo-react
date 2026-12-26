@@ -2,7 +2,7 @@ export default function TinQuocTe() {
   return (<>
         <div className='bia'
             style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')"}}>
-            <div className='khung'><a href='#/'>Trang chủ</a>
+            <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/tin-tuc'>Tin tức</a> / <a href='#/tin-quoc-te'>Gửi hàng quốc tế</a>
                 <h1>Gửi hàng quốc tế</h1>
                 <p>Hỏi trước về giấy tờ và mặt hàng bị cấm.</p>
             </div>

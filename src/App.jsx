@@ -16,8 +16,9 @@ import TinBienHayBay from './pages/TinBienHayBay.jsx'
 import TinDongGoi from './pages/TinDongGoi.jsx'
 import TinQuocTe from './pages/TinQuocTe.jsx'
 import TinTuc from './pages/TinTuc.jsx'
-
+import KhoBai from './pages/KhoBai.jsx'
 const trang = {
+    'kho-bai': [KhoBai, 'Dịch vụ kho bãi | VIGO Logistics'],
   'index': [Index, 'Kết nối mọi hành trình | VIGO Logistics'],
   'noi-dia': [VanTaiNoiDia, 'Vận tải nội địa | VIGO Logistics'],
   'duong-bo': [DuongBo, 'Vận tải đường bộ | VIGO Logistics'],

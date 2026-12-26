@@ -39,6 +39,7 @@ export default function Header() {
               <a href="#/duong-bo">Vận tải đường bộ</a>
               <a href="#/giao-nhan">Giao nhận hàng hóa</a>
               <a href="#/giai-phap">Giải pháp logistics</a>
+              <a href="#/kho-bai">Dịch vụ kho bãi</a>
             </div>
           </div>
           <div className={mo === 'kh' ? 'muc mo' : 'muc'}>
