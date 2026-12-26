@@ -1,7 +1,7 @@
 export default function Footer() {
     return (<footer>
         <div className='khung cot'>
-            <div><img src='img/logo-chan.png' alt='VIGO Logistics' className='logo-chan' />
+            <div><img src='img/logo-chan.webp' alt='VIGO Logistics' className='logo-chan' />
                 <p className="lienhe-chan">
                     Hotline: <a href="tel:0367959616">0367 959 616</a><br />
                     Email: <a href="mailto:Vigo.logistics2027@gmail.com">Vigo.logistics2027@gmail.com</a><br />

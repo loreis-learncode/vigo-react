@@ -54,7 +54,7 @@ export default function Header() {
   return (
     <header>
       <div className="khung thanh">
-        <a href="#/" onClick={logo}><img className="logo" src="img/logo-chan.png" alt="VIGO Logistics" /></a>
+        <a href="#/" onClick={logo}><img className="logo" src="img/logo-chan.webp" alt="VIGO Logistics" /></a>
         <nav id="menu" className={menu ? 'mo' : ''} onClick={chonMuc}>
           <a href="#/" onClick={logo}>Trang chủ</a>
           <a href="#/gioi-thieu">Giới thiệu</a>
