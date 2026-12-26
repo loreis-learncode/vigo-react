@@ -91,7 +91,7 @@ export default function Index() {
                     <div className='xe'><img src='img/xecontainer.webp' alt='Xe container' loading='lazy' />
                         <h3>Xe container</h3>
                         <dl><dt>Tải trọng:</dt><dd>20'/40' và cont lạnh</dd></dl>
-                        <p>Đa dạng tải trọng. Đáp ứng mọi nhu cầu vận chuyển, vận tải hàng ghép liên tỉnh.</p>
+                        <p>Vận chuyển hàng hóa số lượng lớn, hàng nguyên container.</p>
                     </div>
                 </div>
             </div>
