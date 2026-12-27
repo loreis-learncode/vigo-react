@@ -1,8 +1,8 @@
 const suMenh = [
     ['Kết nối', 'Kết nối hiệu quả dòng chảy hàng hóa của khách hàng thông qua dịch vụ tận tâm.'],
-    ['Tin cậy', 'Mang lại trải nghiệm giao nhận an tâm tuyệt đối cho mọi khách hàng.'],
+    ['Tin cậy', 'Hướng đến trải nghiệm giao nhận an tâm cho mỗi khách hàng.'],
     ['Linh hoạt', 'Thiết kế giải pháp phù hợp với nhu cầu và đặc thù hàng hóa.'],
-    ['Hiệu quả', 'Tối ưu thời gian, kiểm soát quy trình theo thời gian thực và chi phí logistics luôn minh bạch.'],
+    ['Hiệu quả', 'Tối ưu thời gian, theo dõi sát tiến độ và trao đổi rõ ràng về chi phí.'],
     ['Đồng hành', 'Phát triển quan hệ bền vững cùng khách hàng và đối tác.'],
 ]
 const tamNhin = [
@@ -25,11 +25,7 @@ export default function GioiThieu() {
             <div className='khung'>
                 <div className='duongdan'><a href='#/'>Trang chủ</a> / <a href='#/gioi-thieu'>Giới thiệu</a></div>
                 <h1>Giới thiệu chung về VIGO</h1>
-                <p> 
-                    <p>
-
-                    </p>
-                </p>
+                <p>Đơn vị vận tải và logistics đồng hành cùng doanh nghiệp lẫn cá nhân.</p>
             </div>
         </div>
         <section>
@@ -46,9 +42,7 @@ export default function GioiThieu() {
                 </div>
                 <div className='gt-cot'>
                     <img src='img/gioithieu1.webp' alt='Kho hàng VIGO Logistics' />
-                    <p>Với lợi thế am hiểu địa bàn trọng điểm TP. Hồ Chí Minh và các khu vực lân cận cùng mạng lưới kết nối
-                        các cảng biển, sân bay và tuyến vận tải Bắc - Trung - Nam, chúng tôi giúp rút ngắn thời gian luân chuyển
-                        hàng hóa, minh bạch toàn bộ chi phí phụ phí và kiểm soát chặt chẽ rủi ro trên từng chuyến hàng.</p>
+                    <p>Với lợi thế am hiểu địa bàn trọng điểm TP. Hồ Chí Minh và các khu vực lân cận, cùng mạng lưới đối tác trên các tuyến Bắc - Trung - Nam, chúng tôi hỗ trợ đưa hàng đến các đầu mối như cảng và sân bay, hướng đến rút ngắn thời gian luân chuyển, rõ ràng về chi phí và hạn chế rủi ro trên từng chuyến hàng.</p>
                     <img src='img/gioithieu3.webp' alt='Cảng container' />
                 </div>
             </div>
@@ -74,7 +68,7 @@ export default function GioiThieu() {
                         </div>
                     ))}
                 </div>
-                <p><b>Kết nối nguồn lực - Tối ưu vận hành - Kiến tạo giá trị bền vững.</b></p>
+                <p className='khauhieu'><b>Kết nối nguồn lực - Tối ưu vận hành - Kiến tạo giá trị bền vững.</b></p>
             </div>
         </section>
         <section className='nen'>

@@ -1864,3 +1864,13 @@ body {
 .luoi.ba .the h3 {
   min-height: 2.6em;
 }
+/* Giới thiệu trên điện thoại: đúng thứ tự đọc */
+@media (max-width:700px) {
+  .gt .gt-cot:nth-child(1) > p:first-child { order:1; }
+  .gt .gt-cot:nth-child(2) > img:first-child { order:2; }
+  .gt .gt-cot:nth-child(2) > p { order:3; }
+  .gt .gt-cot:nth-child(1) > img { order:4; }
+  .gt .gt-cot:nth-child(1) > p:last-child { order:5; }
+  .gt .gt-cot:nth-child(2) > img:last-child { order:6; }
+}
+.khauhieu { text-align:center; font-size:1.25rem; color:var(--xanh); margin-top:28px; }
