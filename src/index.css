@@ -1884,5 +1884,20 @@ body {
   .luoi.hai.trai { align-items:stretch; }
   .luoi.hai.trai > .hinh { height:0; min-height:100%; object-fit:cover; }
 }
+/* ===== Trang trí trang Giới thiệu ===== */
+main:has(.gt) .dau h2::after {
+  content:''; display:block; width:64px; height:4px;
+  margin:10px auto 0; border-radius:4px; background:var(--cam);
+}
 
+.gt p { border-left:4px solid var(--cam); }
+.gt img { transition:transform .3s, box-shadow .3s; }
+.gt img:hover { transform:scale(1.03); box-shadow:0 16px 32px rgba(6,38,90,.25); }
+
+main:has(.gt) .luoi.ba .loi { border-top:4px solid var(--xanh); }
+
+main:has(.gt) .hang .loi { transition:background .3s, transform .3s; }
+main:has(.gt) .hang .loi:hover { background:var(--xanh); transform:translateY(-6px); }
+main:has(.gt) .hang .loi:hover :is(h3,p) { color:#fff; }
+main:has(.gt) .hang .loi:hover b { color:var(--cam); }
 
