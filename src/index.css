@@ -1874,3 +1874,11 @@ body {
   .gt .gt-cot:nth-child(2) > img:last-child { order:6; }
 }
 .khauhieu { text-align:center; font-size:1.25rem; color:var(--xanh); margin-top:28px; }
+/* Giới thiệu: ảnh tự cao bằng thẻ chữ bên cạnh */
+@media (min-width:701px) {
+  .khung.gt { align-items:stretch; }
+  .gt img { height:0; min-height:100%; aspect-ratio:auto; }
+}
+
+
+
