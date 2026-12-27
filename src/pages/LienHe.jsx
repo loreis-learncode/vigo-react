@@ -19,11 +19,18 @@ export default function LienHe() {
                 <h3>LIÊN HỆ NGAY VỚI VIGO HOẶC ĐIỀN THÔNG TIN BÊN DƯỚI ĐỂ NHẬN BÁO GIÁ
                 </h3>
                 <form action='https://formspree.io/f/xnpvlqky' method='POST'>
-                    <label>Họ tên<input name='ten' required /></label>
-                    <label>Email<input name='email' type='email' /></label>
-                    <label>Số điện thoại<input name='sdt' type='tel' required /></label>
-                    <label>Nội dung<textarea name='noidung' rows='5' placeholder='Ghi rõ thông tin cần hỗ trợ (kích thước hàng, khối lượng hàng, địa điểm giao nhận hàng,...)' required></textarea></label>
-                    <button className='nut'>Gửi yêu cầu</button>
+                    <label>Họ tên<input name='ten' required pattern='.*\S.*' title='Vui lòng nhập họ tên' /></label>
+                    <label>Email<input name='email' type='email' required
+                        placeholder='abcd@gmail.com'
+                        pattern='[^@\s]+@[^@\s]+\.[^@\s]+'
+                        title='Email phải có dạng xxxx@gmail.com' /></label>
+                    <label>Số điện thoại<input name='sdt' type='tel' required
+                        inputMode='numeric'
+                        pattern='0[0-9]{9}'
+                        title='Số điện thoại gồm 10 số, bắt đầu bằng số 0'
+                        onInput={e => e.target.value = e.target.value.replace(/\D/g, '').slice(0, 10)} /></label>
+                    <label>Nội dung<textarea name='noidung' rows='5' placeholder='Ghi rõ thông tin cần hỗ trợ (kích thước hàng, khối lượng hàng, địa điểm giao nhận hàng,...)' required
+                        onInput={e => e.target.setCustomValidity(e.target.value.trim() ? '' : 'Vui lòng nhập nội dung')}></textarea></label>                    <button className='nut'>Gửi yêu cầu</button>
                 </form>
             </div>
         </section>
