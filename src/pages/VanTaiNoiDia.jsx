@@ -9,19 +9,25 @@ export default function DuongBo() {
         </div>
         <section>
             <div className='khung'>
+                <div className='dau'>
+                    <h2>Đúng xe, đúng hàng, đúng hẹn</h2>
+                    <p>Mỗi lô hàng có khối lượng, kích thước và yêu cầu riêng. VIGO lắng nghe nhu cầu trước, rồi mới điều phối phương tiện, để bạn không phải trả cho một chiếc xe quá lớn hay lo hàng không đủ chỗ.</p>
+                </div>
                 <div className='luoi hai trai'>
                     <div>
                         <h2>Phù hợp với</h2>
                         <ul className='tick'>
-                            <li>Hàng lẻ và hàng nguyên chuyến</li>
-                            <li>Giao nhận tận nơi</li>
-                            <li>Chuyển kho, chuyển văn phòng</li>
+                            <li><b>Hàng lẻ:</b> đi ghép để tiết kiệm chi phí.</li>
+                            <li><b>Hàng nguyên chuyến:</b> xe chỉ chở hàng của bạn, hạn chế bốc xếp.</li>
+                            <li><b>Giao nhận tận nơi:</b> lấy và giao theo địa chỉ đã thống nhất.</li>
+                            <li><b>Chuyển kho, chuyển văn phòng:</b> sắp xếp xe theo khối lượng đồ.</li>
                         </ul>
                         <h2>Thông tin cần chuẩn bị</h2>
                         <ul className='tick'>
-                            <li>Loại hàng, khối lượng, kích thước</li>
-                            <li>Địa chỉ lấy và giao hàng</li>
-                            <li>Thời gian cần lấy hàng</li>
+                            <li>Loại hàng, số kiện, khối lượng, kích thước.</li>
+                            <li>Địa chỉ lấy và giao hàng, lối xe ra vào.</li>
+                            <li>Thời gian cần lấy và hạn cần giao.</li>
+                            <li>Lưu ý riêng: dễ vỡ, sợ ẩm, không xếp chồng.</li>
                         </ul>
                     </div><img className='hinh' src='img/dv-noi-dia.webp' alt='Vận tải nội địa' />
                 </div>

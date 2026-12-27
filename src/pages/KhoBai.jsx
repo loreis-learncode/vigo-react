@@ -8,22 +8,27 @@ export default function KhoBai() {
         </div>
         <section>
             <div className='khung'>
+                <div className='dau'>
+                    <h2>Gửi hàng vào kho, yên tâm kinh doanh</h2>
+                    <p>Không cần tự thuê mặt bằng hay thêm người trông coi. Hàng được sắp xếp, ghi nhận số lượng và xuất theo yêu cầu, để bạn tập trung vào việc bán hàng.</p>
+                </div>
                 <div className='luoi hai trai'>
                     <div>
                         <h2>Phù hợp với</h2>
                         <ul className='tick'>
-                            <li>Hàng cần lưu kho ngắn hoặc dài hạn</li>
-                            <li>Shop online cần đóng gói, chia đơn</li>
-                            <li>Doanh nghiệp cần điểm trung chuyển</li>
+                            <li><b>Lưu kho linh hoạt:</b> ngắn hạn theo mùa hoặc dài hạn.</li>
+                            <li><b>Shop online:</b> đóng gói, chia đơn trước khi giao.</li>
+                            <li><b>Doanh nghiệp:</b> làm điểm trung chuyển, phân phối.</li>
+                            <li><b>Quản lý xuất nhập:</b> đối chiếu số lượng khi nhận và giao.</li>
                         </ul>
                         <h2>Thông tin cần chuẩn bị</h2>
                         <ul className='tick'>
-                            <li>Loại hàng và số lượng</li>
-                            <li>Thời gian lưu kho</li>
-                            <li>Yêu cầu bảo quản</li>
+                            <li>Loại hàng, số lượng, kích thước.</li>
+                            <li>Thời gian dự kiến lưu kho.</li>
+                            <li>Yêu cầu bảo quản.</li>
+                            <li>Tần suất xuất, nhập hàng.</li>
                         </ul>
-                    </div>
-                    <img className='hinh' src='img/dv-kho-bai.webp' alt='Dịch vụ kho bãi' />
+                    </div><img className='hinh' src='img/dv-kho-bai.webp' alt='Dịch vụ kho bãi' />
                 </div>
             </div>
         </section>
