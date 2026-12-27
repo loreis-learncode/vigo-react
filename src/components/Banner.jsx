@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 // Thêm, bớt, đổi thứ tự ảnh ở đây
-const anh = ['img/banner2.webp', 'img/banner.webp', 'img/banner3.webp']
+const anh = ['img/banner2.webp', 'img/banner.webp', 'img/banner3.webp', 'img/banner1.webp']
 
 export default function Banner() {
   const day = useRef(null)
