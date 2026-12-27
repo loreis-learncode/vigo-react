@@ -19,7 +19,9 @@ export default function LienHe() {
                 <h3>LIÊN HỆ NGAY VỚI VIGO HOẶC ĐIỀN THÔNG TIN BÊN DƯỚI ĐỂ NHẬN BÁO GIÁ
                 </h3>
                 <form action='https://formspree.io/f/xnpvlqky' method='POST'>
-                    <label>Họ tên<input name='ten' required pattern='.*\S.*' title='Vui lòng nhập họ tên' /></label>
+                    <label>Họ tên<input name='ten' required 
+                        placeholder='Vui lòng nhập tên'
+                        pattern='.*\S.*' title='Vui lòng nhập họ tên' /></label>
                     <label>Email<input name='email' type='email' required
                         placeholder='abcd@gmail.com'
                         pattern='[^@\s]+@[^@\s]+\.[^@\s]+'
