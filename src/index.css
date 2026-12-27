@@ -1806,23 +1806,59 @@ body {
   max-width: 900px;
   margin: 0 auto;
 }
+
 /* Điện thoại: footer gọn 2 cột */
 @media (max-width:700px) {
-  footer { padding-top:24px; }
-  footer .cot { grid-template-columns:1fr 1fr; gap:14px 16px; font-size:14px; }
-  footer .cot > div:first-child { grid-column:1 / -1; }
-  footer .cot > div:nth-child(2) { grid-row:span 2; }
-  footer h4 { margin:0 0 6px; }
-  footer .cot a { margin:4px 0; }
-  footer .lienhe-chan { margin:6px 0 0; line-height:1.6; }
-  footer .logo-chan { height:44px; }
-  footer .ban { margin-top:16px; }
+  footer {
+    padding-top: 24px;
+  }
+
+  footer .cot {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 16px;
+    font-size: 14px;
+  }
+
+  footer .cot>div:first-child {
+    grid-column: 1 / -1;
+  }
+
+  footer .cot>div:nth-child(2) {
+    grid-row: span 2;
+  }
+
+  footer h4 {
+    margin: 0 0 6px;
+  }
+
+  footer .cot a {
+    margin: 4px 0;
+  }
+
+  footer .lienhe-chan {
+    margin: 6px 0 0;
+    line-height: 1.6;
+  }
+
+  footer .logo-chan {
+    height: 44px;
+  }
+
+  footer .ban {
+    margin-top: 16px;
+  }
 }
+
 /* Điện thoại: đưa hotline, email, địa chỉ xuống dưới */
 @media (max-width:700px) {
-  footer .cot > div:first-child {
-    order:1;
-    border-top:1px solid rgba(6,38,90,.2);
-    padding-top:14px;
+  footer .cot>div:first-child {
+    order: 1;
+    border-top: 1px solid rgba(6, 38, 90, .2);
+    padding-top: 14px;
   }
+}
+
+/* Thẻ tin tức: tiêu đề luôn chiếm 2 dòng để mô tả thẳng hàng */
+.luoi.ba .the h3 {
+  min-height: 2.6em;
 }
