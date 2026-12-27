@@ -2092,3 +2092,10 @@ main:has(.hero) .loi > b {
 footer { background:linear-gradient(180deg, #fff, #eaf1fc); border-top:4px solid var(--cam); }
 footer h4 { color:var(--xanh); }
 footer .ban { background:var(--xanh); color:#fff; }
+/* Ảnh trang Liên hệ: chỉ hiện trên màn hình rộng */
+.anh-lh { display:none; }
+@media (min-width:900px) {
+  .lh .khung { grid-template-rows:auto auto 1fr; }
+  .lh form { grid-row:2 / span 2; }
+  .lh .anh-lh { display:block; grid-column:1; grid-row:3; width:100%; aspect-ratio:1; object-fit:cover; border-radius:16px; margin-top:20px; }
+}

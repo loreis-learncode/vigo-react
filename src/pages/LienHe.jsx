@@ -16,6 +16,7 @@ export default function LienHe() {
                     <b>Hotline:</b> <a href='tel:0367959616'>0367 959 616</a><br />
                     <b>Email:</b> <a href='mailto:Vigo.logistics68@gmail.com'>Vigo.logistics68@gmail.com</a>
                 </p>
+                <img src='img/lienhe.webp' alt='Nhân viên VIGO tư vấn khách hàng' className='anh-lh' loading='lazy' />
                 <h3>LIÊN HỆ NGAY VỚI VIGO HOẶC ĐIỀN THÔNG TIN BÊN DƯỚI ĐỂ NHẬN BÁO GIÁ
                 </h3>
                 <form action='https://formspree.io/f/xnpvlqky' method='POST'>
