@@ -4,7 +4,7 @@ export default function Footer() {
             <div><img src='img/logo-chan.webp' alt='VIGO Logistics' className='logo-chan' />
                 <p className="lienhe-chan">
                     Hotline: <a href="tel:0367959616">0367 959 616</a><br />
-                    Email: <a href="mailto:Vigo.logistics2027@gmail.com">Vigo.logistics2027@gmail.com</a><br />
+                    Email: <a href="mailto:Vigo.logistics68@gmail.com">Vigo.logistics68@gmail.com</a><br />
                     Địa chỉ: <a href={'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('24 Đường 329, Ấp Nhân Thuận, Xã Xuyên Mộc, TP.HCM, Việt Nam')} target="_blank" rel="noopener">24 Đường 329, Ấp Nhân Thuận, Xã Xuyên Mộc, TP.HCM, VN</a>                </p>
             </div>
             <div>

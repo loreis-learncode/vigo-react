@@ -14,7 +14,7 @@ export default function LienHe() {
                 <p>
                     <b>Địa chỉ:</b> <a href={'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(diaChi)} target='_blank' rel='noopener'>{diaChi}</a><br />
                     <b>Hotline:</b> <a href='tel:0367959616'>0367 959 616</a><br />
-                    <b>Email:</b> <a href='mailto:Vigo.logistics2027@gmail.com'>Vigo.logistics2027@gmail.com</a>
+                    <b>Email:</b> <a href='mailto:Vigo.logistics68@gmail.com'>Vigo.logistics68@gmail.com</a>
                 </p>
                 <h3>LIÊN HỆ NGAY VỚI VIGO HOẶC ĐIỀN THÔNG TIN BÊN DƯỚI ĐỂ NHẬN BÁO GIÁ
                 </h3>
