@@ -12,9 +12,9 @@ import GiaiPhap from './pages/GiaiPhap.jsx'
 import GioiThieu from './pages/GioiThieu.jsx'
 import HoiDap from './pages/HoiDap.jsx'
 import LienHe from './pages/LienHe.jsx'
-import TinBienHayBay from './pages/TinBienHayBay.jsx'
 import TinDongGoi from './pages/TinDongGoi.jsx'
-import TinQuocTe from './pages/TinQuocTe.jsx'
+import TinHangGhep from './pages/TinHangGhep.jsx'
+import TinChuanBi from './pages/TinChuanBi.jsx'
 import TinTuc from './pages/TinTuc.jsx'
 import KhoBai from './pages/KhoBai.jsx'
 const trang = {
@@ -29,9 +29,9 @@ const trang = {
   'gioi-thieu': [GioiThieu, 'Giới thiệu | VIGO Logistics'],
   'hoi-dap': [HoiDap, 'Câu hỏi thường gặp | VIGO Logistics'],
   'lien-he': [LienHe, 'Liên hệ & Báo giá | VIGO Logistics'],
-  'tin-bien-hay-bay': [TinBienHayBay, 'Đường biển hay hàng không? | VIGO Logistics'],
+  'tin-hang-ghep': [TinHangGhep, 'Hàng ghép hay nguyên chuyến? | VIGO Logistics'],
   'dong-goi': [TinDongGoi, 'Đóng gói hàng an toàn | VIGO Logistics'],
-  'tin-quoc-te': [TinQuocTe, 'Gửi hàng quốc tế | VIGO Logistics'],
+  'tin-chuan-bi': [TinChuanBi, 'Chuẩn bị gửi hàng | VIGO Logistics'],
   'tin-tuc': [TinTuc, 'Tin tức | VIGO Logistics'],
 }
 // Địa chỉ dạng #/ten-trang/muc-can-cuon-toi

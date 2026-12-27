@@ -1796,5 +1796,13 @@ body {
 /* Mục Khách hàng: hiện trọn ảnh, không cắt */
 #khachhang .the img {
   height: auto;
-}#khachhang .dau { max-width:800px; }
-#khachhang .luoi { max-width:900px; margin:0 auto; }
+}
+
+#khachhang .dau {
+  max-width: 800px;
+}
+
+#khachhang .luoi {
+  max-width: 900px;
+  margin: 0 auto;
+}
