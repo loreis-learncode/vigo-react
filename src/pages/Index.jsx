@@ -151,13 +151,13 @@ export default function Index() {
                         <h3>Đóng gói hàng an toàn</h3>
                         <p>Chọn thùng vừa kích thước và chèn kín khoảng trống.</p><span>Tìm hiểu thêm →</span>
                     </div>
-                </a><a className='the' href='#/tin-hang-ghep'>
+                </a><a className='the' href='#/hang-ghep'>
                         <img src='img/hang-ghep.webp' alt='Hàng ghép và hàng nguyên chuyến' loading='lazy' />
                         <div>
                             <h3>Hàng ghép hay nguyên chuyến?</h3>
                             <p>Chọn theo khối lượng hàng, thời gian và chi phí.</p><span>Tìm hiểu thêm →</span>
                         </div>
-                    </a><a className='the' href='#/tin-chuan-bi'>
+                    </a><a className='the' href='#/chuan-bi'>
                         <img src='img/dong-goi.webp' alt='Chuẩn bị hàng trước khi gửi' loading='lazy' />
                         <div>
                             <h3>Chuẩn bị gì trước khi gửi hàng?</h3>

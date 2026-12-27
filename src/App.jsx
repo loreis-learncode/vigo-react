@@ -29,9 +29,9 @@ const trang = {
   'gioi-thieu': [GioiThieu, 'Giới thiệu | VIGO Logistics'],
   'hoi-dap': [HoiDap, 'Câu hỏi thường gặp | VIGO Logistics'],
   'lien-he': [LienHe, 'Liên hệ & Báo giá | VIGO Logistics'],
-  'tin-hang-ghep': [TinHangGhep, 'Hàng ghép hay nguyên chuyến? | VIGO Logistics'],
+  'hang-ghep': [TinHangGhep, 'Hàng ghép hay nguyên chuyến? | VIGO Logistics'],
   'dong-goi': [TinDongGoi, 'Đóng gói hàng an toàn | VIGO Logistics'],
-  'tin-chuan-bi': [TinChuanBi, 'Chuẩn bị gửi hàng | VIGO Logistics'],
+  'chuan-bi': [TinChuanBi, 'Chuẩn bị gửi hàng | VIGO Logistics'],
   'tin-tuc': [TinTuc, 'Tin tức | VIGO Logistics'],
 }
 // Địa chỉ dạng #/ten-trang/muc-can-cuon-toi
@@ -51,12 +51,7 @@ export default function App() {
     const dich = noi.muc && document.getElementById(noi.muc)
     if (dich) dich.scrollIntoView()
     else window.scrollTo({ top: 0, behavior: 'instant' })
-    // Hiện dần khi cuộn tới
-    const xem = new IntersectionObserver(ds => ds.forEach(m => {
-      if (m.isIntersecting) { m.target.classList.add('hien'); xem.unobserve(m.target) }
-    }), { threshold: 0.15 })
-    document.querySelectorAll('.dau, .the, .xe, .loi, .buoc li, .hinh, .gt p, .gt img').forEach(el => { el.classList.add('an'); xem.observe(el) })
-    return () => xem.disconnect()
+  
   }, [noi])
 
   return (<>

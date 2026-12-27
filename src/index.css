@@ -1241,7 +1241,8 @@ footer .lienhe-chan a:hover {
 .gt p {
   margin: 0;
   text-align: justify;
-  text-indent: 2em;
+  text-indent: 0;
+  text-wrap: pretty;
 }
 
 .gt img {

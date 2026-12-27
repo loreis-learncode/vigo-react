@@ -1,7 +1,7 @@
 export default function DoanhNghiep() {
   return (<>
         <div className='bia'
-            style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/kh-doanh-nghiep.webp')"}}>
+            style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')"}}>
             <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/doanh-nghiep'>Khách hàng doanh nghiệp</a>
                 <h1>Khách hàng doanh nghiệp</h1>
                 <p>Vận chuyển và kho vận cho hoạt động thường xuyên.</p>
@@ -17,7 +17,7 @@ export default function DoanhNghiep() {
                             <li>Lưu kho và phân phối</li>
                             <li>Giao nhận hàng hóa theo kế hoạch</li>
                         </ul><a className='nut' href='#/lien-he'>Nhận báo giá</a>
-                    </div><img className='hinh' src='img/banner3.webp' alt='Dịch vụ VIGO Logistics' />
+                    </div><img className='hinh' src='img/kh-doanh-nghiep.webp' alt='Dịch vụ VIGO Logistics' />
                 </div>
             </div>
         </section>
