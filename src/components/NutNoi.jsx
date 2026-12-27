@@ -39,8 +39,8 @@ export default function NutNoi() {
   useEffect(() => {
     const capNhat = () => {
       const toiDa = document.documentElement.scrollHeight - window.innerHeight
-      if (window.scrollY < 100) setXuong(true)
-      else if (window.scrollY > toiDa - 100) setXuong(false)
+      // Chỉ hiện mũi tên khi đang ở cuối trang
+      setXuong(!(window.scrollY > 100 && window.scrollY >= toiDa - 100))
     }
     window.addEventListener('scroll', capNhat)
     return () => window.removeEventListener('scroll', capNhat)

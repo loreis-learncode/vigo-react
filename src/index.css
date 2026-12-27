@@ -2020,3 +2020,72 @@ main { display: flex; flex-direction: column; }
 main > * { flex-shrink: 0; width: 100%; }
 main > section:last-child { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; }
 main > section:last-child > .khung { width: 100%; }
+
+/* ===== Trang trí Trang chủ ===== */
+/* Gạch cam dưới tiêu đề mục */
+main:has(.hero) .dau h2::after {
+  content:''; display:block; width:64px; height:4px;
+  margin:10px auto 0; border-radius:4px; background:var(--cam);
+}
+
+/* Số liệu: thẻ nổi */
+.noibat .solieu > div {
+  background:#fff; color:var(--xanh); border-radius:14px; padding:18px 12px;
+  border-bottom:4px solid var(--cam); box-shadow:0 10px 26px rgba(6,38,90,.14);
+  transition:transform .25s;
+}
+.noibat .solieu > div:hover { transform:translateY(-6px); }
+.noibat .solieu b { color:var(--cam); }
+
+/* Thẻ dịch vụ: đánh số 01-05, ảnh phóng khi rê chuột */
+#dichvu .luoi { counter-reset:dv; }
+#dichvu .the { counter-increment:dv; position:relative; overflow:hidden; }
+#dichvu .the::after {
+  content:'0' counter(dv); position:absolute; top:10px; left:10px;
+  background:var(--cam); color:#fff; font-weight:700; border-radius:8px; padding:2px 10px;
+}
+#dichvu .the img { transition:transform .4s; }
+#dichvu .the:hover img { transform:scale(1.08); }
+
+/* Con đường có xe chạy giữa 2 mục */
+#dichvu + section { position:relative; overflow:hidden; padding-top:100px; }
+#dichvu + section::before {
+  content:''; position:absolute; left:0; right:0; top:60px; border-top:3px dashed #b9c9e8;
+}
+#dichvu + section::after {
+  content:'🚚'; position:absolute; top:22px; left:0; font-size:34px; line-height:1;
+  transform:scaleX(-1); animation:xechay 20s linear infinite;
+}
+@keyframes xechay {
+  from { left:-50px; }
+  to { left:100%; }
+}
+
+/* Vì sao chọn VIGO: nền xanh đậm */
+main:has(.hero) section:has(.loi) { background:linear-gradient(135deg,#06265a,#0a3d91); }
+main:has(.hero) section:has(.loi) .dau h2 { color:#fff; }
+main:has(.hero) .loi {
+  background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.2);
+  transition:background .25s, transform .25s;
+}
+main:has(.hero) .loi :is(h3,p) { color:#fff; }
+main:has(.hero) .loi:hover { background:rgba(255,255,255,.18); transform:translateY(-6px); }
+main:has(.hero) .loi > b {
+  display:grid; place-items:center; width:68px; height:68px; margin:0 auto 10px;
+  border-radius:50%; background:var(--cam);
+}
+
+
+/* Ảnh tin tức cao hơn, 3 ảnh bằng nhau */
+.luoi.ba .the img { height:auto; aspect-ratio:3/2; max-height:320px; }
+
+/* Tải trọng xe nằm trên 1 dòng */
+.xe dl { margin:14px 12px; column-gap:8px; white-space:nowrap; }
+@media (max-width:700px) { .xe dl { font-size:14px; } }
+@media (max-width:340px) { .xe dl { font-size:12.5px; } }
+/* Tải trọng xe: 1 dòng, căn giữa cùng mô tả */
+.xe dl { display:flex; justify-content:center; column-gap:8px; margin:14px 12px; white-space:nowrap; }
+.xe p { margin:0 12px; text-align:center; }
+@media (max-width:700px) { .xe dl { font-size:14px; } }
+@media (max-width:340px) { .xe dl { font-size:12.5px; } }
+
