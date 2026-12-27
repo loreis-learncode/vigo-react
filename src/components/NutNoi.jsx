@@ -15,7 +15,7 @@ export default function NutNoi() {
   // Lời chào: thời gian hiện và ẩn (mili giây, 1000 = 1 giây)
   useEffect(() => {
     if (mo || tat) return
-    const hen = setTimeout(() => setChao(!chao), chao ? 2000 :10000)
+    const hen = setTimeout(() => setChao(!chao), chao ? 2000 : 10000)
     return () => clearTimeout(hen)
   }, [chao, mo, tat])
 
@@ -80,9 +80,11 @@ export default function NutNoi() {
 
     <button className="ht-nut" onClick={batTat} aria-label="Hỗ trợ" aria-expanded={mo}>{mo ? '✕' : '🎧'}</button>
 
-    <button className="nut-cuon" aria-label={xuong ? 'Xuống cuối trang' : 'Lên đầu trang'}
-      onClick={() => window.scrollTo({ top: xuong ? document.documentElement.scrollHeight : 0, behavior: 'smooth' })}>
-      {xuong ? '↓' : '↑'}
-    </button>
+    {!xuong && (
+      <button className="nut-cuon" aria-label="Lên đầu trang"
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+        ↑
+      </button>
+    )}
   </>)
 }
