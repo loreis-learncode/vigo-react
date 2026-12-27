@@ -340,7 +340,6 @@ dd {
 }
 
 .bai .khung {
-  max-width: 720px;
   text-align: left;
 }
 
@@ -350,13 +349,6 @@ textarea {
   padding: 12px 16px;
   border: 1px solid #b9c8de;
   border-radius: 10px;
-}
-
-.tim {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-  flex-wrap: wrap;
 }
 
 form {
@@ -599,14 +591,12 @@ nav a:not(.nut):hover {
   cursor: pointer;
   pointer-events: auto;
   box-shadow: 0 4px 14px rgba(0, 0, 0, .25);
-}
-
-/* Ẩn 2 lựa chọn, chờ 0.3 giây mới đóng để kịp rê chuột lên */
-.noi a {
   opacity: 0;
   visibility: hidden;
   transition: .25s .3s;
 }
+
+/* Ẩn 2 lựa chọn, chờ 0.3 giây mới đóng để kịp rê chuột lên */
 
 .noi a[href^="https"] {
   background: #0068ff;
@@ -743,23 +733,6 @@ nav a:not(.nut):hover {
 }
 
 /* ===== HIỆN DẦN KHI CUỘN ===== */
-.an {
-  opacity: 0;
-  translate: 0 40px;
-}
-
-.an.hien {
-  opacity: 1;
-  translate: 0 0;
-  transition: opacity .7s, translate .7s, transform .2s, box-shadow .2s;
-}
-
-@media (prefers-reduced-motion:reduce) {
-  .an {
-    opacity: 1;
-    translate: 0 0;
-  }
-}
 
 /* ===== CÂU HỎI THƯỜNG GẶP ===== */
 .hoidap details {
@@ -1011,11 +984,6 @@ footer .ban {
 }
 
 /* Khung chữ trên điện thoại: thêm khoảng đệm */
-@media (max-width:700px) {
-  .hero .chu {
-    padding: 24px 20px;
-  }
-}
 
 /* ===== SỬA TRÀN NGANG TRÊN ĐIỆN THOẠI ===== */
 @media (max-width:700px) {
@@ -1025,6 +993,7 @@ footer .ban {
   }
 
   .hero .chu {
+  padding: 24px 20px;
     width: 100%;
     max-width: 100%;
     min-width: 0;
@@ -1072,8 +1041,7 @@ body {
 /* ===== HEADER: MÀN HÌNH RỘNG ===== */
 @media (min-width:1100px) {
 
-  header #nutmenu,
-  header #menu a.nut-trong {
+  header #nutmenu {
     display: none;
   }
 
@@ -1113,25 +1081,14 @@ body {
   header #menu a:not(.nut):hover {
     transform: none;
   }
-
-  header .thanh>a.nut.nut-ngoai {
-    margin-left: 20px;
-  }
 }
 
 /* ===== HEADER: MOBILE ===== */
 @media (max-width:1099px) {
-  header .thanh>a.nut.nut-ngoai {
-    display: none;
-  }
 
   header #nutmenu {
     margin-left: auto !important;
-  }
-
-  header #nutmenu {
-    display: block;
-    margin-left: 4px;
+  display: block;
   }
 
   header #menu {
@@ -1190,8 +1147,8 @@ footer .lienhe-chan a:hover {
   display: flex;
   width: max-content;
   animation: chay 30s linear infinite;
+  animation-duration: 60s;
 }
-
 
 .doitac-bang img {
   width: 170px;
@@ -1320,9 +1277,6 @@ footer .lienhe-chan a:hover {
 }
 
 /* Tốc độ dải đối tác */
-.doitac-bang {
-  animation-duration: 60s;
-}
 
 /* Không cho kéo đổi kích thước ô nhập nội dung */
 textarea {
@@ -1429,11 +1383,6 @@ header #menu a.dang {
   header #menu .con a {
     padding-left: 36px;
   }
-
-  header #menu a.nut-trong {
-    margin: 12px 20px;
-    text-align: center;
-  }
 }
 
 /* Điện thoại: chỉ gạch dưới mục con, mục cha để bình thường */
@@ -1538,6 +1487,8 @@ footer {
 
 footer a {
   color: #1b2a41;
+  width: fit-content;
+  transition: transform .2s, color .2s, text-shadow .2s;
 }
 
 footer h4 {
@@ -1552,10 +1503,6 @@ footer h4 {
 }
 
 /* Chữ chân trang nổi lên khi rê chuột */
-footer a {
-  width: fit-content;
-  transition: transform .2s, color .2s, text-shadow .2s;
-}
 
 footer .lienhe-chan a {
   display: inline;
@@ -1788,11 +1735,6 @@ body {
     flex: 0 0 78%;
     scroll-snap-align: start;
   }
-
-  .hero~section .luoi>.an {
-    opacity: 1;
-    transform: none;
-  }
 }
 
 /* Mục Khách hàng: hiện trọn ảnh, không cắt */
@@ -1823,6 +1765,9 @@ body {
 
   footer .cot>div:first-child {
     grid-column: 1 / -1;
+  order: 1;
+  border-top: 1px solid rgba(6, 38, 90, .2);
+  padding-top: 14px;
   }
 
   footer .cot>div:nth-child(2) {
@@ -1852,13 +1797,6 @@ body {
 }
 
 /* Điện thoại: đưa hotline, email, địa chỉ xuống dưới */
-@media (max-width:700px) {
-  footer .cot>div:first-child {
-    order: 1;
-    border-top: 1px solid rgba(6, 38, 90, .2);
-    padding-top: 14px;
-  }
-}
 
 /* Thẻ tin tức: tiêu đề luôn chiếm 2 dòng để mô tả thẳng hàng */
 .luoi.ba .the h3 {
@@ -2041,8 +1979,6 @@ main:has(.dau + .trai) .buoc li:hover::before {
   background: var(--cam);
 }
 
-
-
 /* ===== Trang Khách hàng ===== */
 main:has(.trai):not(:has(.dau)) .trai h2::after {
   content:''; display:block; width:64px; height:4px;
@@ -2079,3 +2015,8 @@ main:has(> .bia) .luoi.ba .the:hover { border-bottom-color:var(--cam); }
   .lh label { grid-template-columns:1fr; gap:6px; }
   .lh button { margin-left:0; justify-self:stretch; align-self:stretch; }
 }
+/* Trang ngắn: khối cuối giãn ra lấp khoảng trắng trên chân trang */
+main { display: flex; flex-direction: column; }
+main > * { flex-shrink: 0; width: 100%; }
+main > section:last-child { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; }
+main > section:last-child > .khung { width: 100%; }
