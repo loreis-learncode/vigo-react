@@ -4,14 +4,12 @@ export default function TinTuc() {
             style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')" }}>
             <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/tin-tuc'>Tin tức</a>
                 <h1>Tin tức</h1>
-                <p>Kinh nghiệm gửi hàng</p>
+                <p>Kinh nghiệm & Tin tức</p>
             </div>
         </div>
-       <section className='nen'>
+        <section className='nen'>
             <div className='khung'>
-                <div className='dau'><small>Tin tức</small>
-                    <h2>Kinh nghiệm gửi hàng</h2>
-                    <p></p>
+                <div className='dau'><small>Kinh nghiệm</small>
                 </div>
                 <div className='luoi ba'><a className='the' href='#/dong-goi'>
                     <img src='img/kho.webp' alt='Kho đóng gói hàng' loading='lazy' />
@@ -32,6 +30,11 @@ export default function TinTuc() {
                             <p>Thông tin người nhận, kích thước, cân nặng và chứng từ cần có.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a></div>
+            </div>
+            <div className='khung'>
+                <div className='dau'><small>Tin tức</small>
+                </div>
+
             </div>
         </section>
     </>)
