@@ -31,11 +31,7 @@ export default function TinTuc() {
                         </div>
                     </a></div>
             </div>
-            <div className='khung'>
-                <div className='dau'><small>Tin tức</small>
-                </div>
-
-            </div>
+          
         </section>
     </>)
 }
