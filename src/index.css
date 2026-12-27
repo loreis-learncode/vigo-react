@@ -1864,40 +1864,218 @@ body {
 .luoi.ba .the h3 {
   min-height: 2.6em;
 }
+
 /* Giới thiệu trên điện thoại: đúng thứ tự đọc */
 @media (max-width:700px) {
-  .gt .gt-cot:nth-child(1) > p:first-child { order:1; }
-  .gt .gt-cot:nth-child(2) > img:first-child { order:2; }
-  .gt .gt-cot:nth-child(2) > p { order:3; }
-  .gt .gt-cot:nth-child(1) > img { order:4; }
-  .gt .gt-cot:nth-child(1) > p:last-child { order:5; }
-  .gt .gt-cot:nth-child(2) > img:last-child { order:6; }
+  .gt .gt-cot:nth-child(1)>p:first-child {
+    order: 1;
+  }
+
+  .gt .gt-cot:nth-child(2)>img:first-child {
+    order: 2;
+  }
+
+  .gt .gt-cot:nth-child(2)>p {
+    order: 3;
+  }
+
+  .gt .gt-cot:nth-child(1)>img {
+    order: 4;
+  }
+
+  .gt .gt-cot:nth-child(1)>p:last-child {
+    order: 5;
+  }
+
+  .gt .gt-cot:nth-child(2)>img:last-child {
+    order: 6;
+  }
 }
-.khauhieu { text-align:center; font-size:1.25rem; color:var(--xanh); margin-top:28px; }
+
+.khauhieu {
+  text-align: center;
+  font-size: 1.25rem;
+  color: var(--xanh);
+  margin-top: 28px;
+}
+
 /* Giới thiệu: ảnh tự cao bằng thẻ chữ bên cạnh */
 @media (min-width:701px) {
-  .khung.gt { align-items:stretch; }
-  .gt img { height:0; min-height:100%; aspect-ratio:auto; }
+  .khung.gt {
+    align-items: stretch;
+  }
+
+  .gt img {
+    height: 0;
+    min-height: 100%;
+    aspect-ratio: auto;
+  }
 }
+
 /* Trang dịch vụ, khách hàng: ảnh cao bằng cột chữ */
 @media (min-width:701px) {
-  .luoi.hai.trai { align-items:stretch; }
-  .luoi.hai.trai > .hinh { height:0; min-height:100%; object-fit:cover; }
+  .luoi.hai.trai {
+    align-items: stretch;
+  }
+
+  .luoi.hai.trai>.hinh {
+    height: 0;
+    min-height: 100%;
+    object-fit: cover;
+  }
 }
+
 /* ===== Trang trí trang Giới thiệu ===== */
 main:has(.gt) .dau h2::after {
-  content:''; display:block; width:64px; height:4px;
-  margin:10px auto 0; border-radius:4px; background:var(--cam);
+  content: '';
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin: 10px auto 0;
+  border-radius: 4px;
+  background: var(--cam);
 }
 
-.gt p { border-left:4px solid var(--cam); }
-.gt img { transition:transform .3s, box-shadow .3s; }
-.gt img:hover { transform:scale(1.03); box-shadow:0 16px 32px rgba(6,38,90,.25); }
+.gt p {
+  border-left: 4px solid var(--cam);
+}
 
-main:has(.gt) .luoi.ba .loi { border-top:4px solid var(--xanh); }
+.gt img {
+  transition: transform .3s, box-shadow .3s;
+}
 
-main:has(.gt) .hang .loi { transition:background .3s, transform .3s; }
-main:has(.gt) .hang .loi:hover { background:var(--xanh); transform:translateY(-6px); }
-main:has(.gt) .hang .loi:hover :is(h3,p) { color:#fff; }
-main:has(.gt) .hang .loi:hover b { color:var(--cam); }
+.gt img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 16px 32px rgba(6, 38, 90, .25);
+}
 
+main:has(.gt) .luoi.ba .loi {
+  border-top: 4px solid var(--xanh);
+}
+
+main:has(.gt) .hang .loi {
+  transition: background .3s, transform .3s;
+}
+
+main:has(.gt) .hang .loi:hover {
+  background: var(--xanh);
+  transform: translateY(-6px);
+}
+
+main:has(.gt) .hang .loi:hover :is(h3, p) {
+  color: #fff;
+}
+
+main:has(.gt) .hang .loi:hover b {
+  color: var(--cam);
+}
+
+/* ===== Trang trí trang Dịch vụ ===== */
+main:has(.dau + .trai) .dau h2::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin: 10px auto 0;
+  border-radius: 4px;
+  background: var(--cam);
+}
+
+/* Mỗi gạch đầu dòng thành một thẻ nhỏ */
+main:has(.dau + .trai) .trai .tick li {
+  background: #f3f7ff;
+  border-left: 4px solid var(--cam);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  transition: transform .25s, box-shadow .25s;
+}
+
+main:has(.dau + .trai) .trai .tick li:hover {
+  transform: translateX(6px);
+  box-shadow: 0 8px 18px rgba(6, 38, 90, .14);
+}
+
+main:has(.dau + .trai) .hinh {
+  transition: transform .3s, box-shadow .3s;
+}
+
+main:has(.dau + .trai) .hinh:hover {
+  transform: scale(1.02);
+  box-shadow: 0 18px 36px rgba(6, 38, 90, .25);
+}
+
+@media (min-width:701px) {
+  main:has(.dau + .trai) .trai>.hinh {
+    height: auto;
+    min-height: 0;
+    align-self: center;
+  }
+}
+
+/* 4 bước: số tròn lớn */
+main:has(.dau + .trai) .buoc {
+  list-style: none;
+  counter-reset: b;
+  text-align: center;
+}
+
+main:has(.dau + .trai) .buoc li {
+  counter-increment: b;
+}
+
+main:has(.dau + .trai) .buoc li::before {
+  content: counter(b);
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background: var(--xanh);
+  color: #fff;
+  font-size: 20px;
+}
+
+main:has(.dau + .trai) .buoc li:hover::before {
+  background: var(--cam);
+}
+
+
+
+/* ===== Trang Khách hàng ===== */
+main:has(.trai):not(:has(.dau)) .trai h2::after {
+  content:''; display:block; width:64px; height:4px;
+  margin-top:10px; border-radius:4px; background:var(--cam);
+}
+main:has(.trai):not(:has(.dau)) .trai .tick li {
+  background:#f3f7ff; border-left:4px solid var(--cam); border-radius:10px;
+  padding:10px 14px; margin-bottom:10px; transition:transform .25s, box-shadow .25s;
+}
+main:has(.trai):not(:has(.dau)) .trai .tick li:hover {
+  transform:translateX(6px); box-shadow:0 8px 18px rgba(6,38,90,.14);
+}
+@media (min-width:701px) {
+  main:has(.trai):not(:has(.dau)) .trai > .hinh { height:auto; min-height:0; align-self:center; }
+}
+
+/* ===== Trang Tin tức và bài viết ===== */
+main:has(> .bia) .luoi.ba .the { border-bottom:4px solid transparent; transition:border-color .25s, transform .25s; }
+main:has(> .bia) .luoi.ba .the:hover { border-bottom-color:var(--cam); }
+.bai .khung { max-width:760px; }
+.bai h3 { margin-top:28px; padding-left:12px; border-left:5px solid var(--cam); color:var(--xanh); }
+
+/* ===== Trang Liên hệ ===== */
+.lh form {
+  background:#fff; padding:24px; border-radius:16px;
+  border-top:5px solid var(--cam); box-shadow:0 12px 32px rgba(6,38,90,.12);
+}
+@media (min-width:900px) {
+  .lh .khung { max-width:1060px; display:grid; grid-template-columns:1fr 1.3fr; column-gap:36px; align-items:start; align-content:start; }
+  .lh h2 { grid-column:1; grid-row:1; margin-top:0; }
+  .lh p { grid-column:1; grid-row:2; background:#f3f7ff; border-radius:16px; padding:22px; line-height:2.1; margin:0; }
+  .lh h3 { grid-column:2; grid-row:1; margin-top:0; }
+  .lh form { grid-column:2; grid-row:2; margin:0; gap:18px; }
+  .lh label { grid-template-columns:1fr; gap:6px; }
+  .lh button { margin-left:0; justify-self:stretch; align-self:stretch; }
+}
