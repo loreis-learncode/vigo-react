@@ -2088,4 +2088,7 @@ main:has(.hero) .loi > b {
 .xe p { margin:0 12px; text-align:center; }
 @media (max-width:700px) { .xe dl { font-size:14px; } }
 @media (max-width:340px) { .xe dl { font-size:12.5px; } }
-
+/* Footer đúng tông thương hiệu, logo giữ nền trong suốt */
+footer { background:linear-gradient(180deg, #fff, #eaf1fc); border-top:4px solid var(--cam); }
+footer h4 { color:var(--xanh); }
+footer .ban { background:var(--xanh); color:#fff; }
