@@ -1730,7 +1730,7 @@ footer a:hover {
     text-shadow: none !important;
   }
 
-    header #menu.mo .muc>a.dang {
+  header #menu.mo .muc>a.dang {
     background: transparent !important;
     box-shadow: none !important;
   }
@@ -1770,7 +1770,7 @@ body {
 }
 
 /* Điện thoại: các dãy thẻ ở trang chủ nằm 1 hàng, vuốt ngang */
-@media (max-width:700px) {
+@media (max-width:700px) and (pointer:coarse) {
   .hero~section .luoi {
     display: flex;
     gap: 14px;

@@ -19,20 +19,27 @@ export default function LienHe() {
                 <h3>LIÊN HỆ NGAY VỚI VIGO HOẶC ĐIỀN THÔNG TIN BÊN DƯỚI ĐỂ NHẬN BÁO GIÁ
                 </h3>
                 <form action='https://formspree.io/f/xnpvlqky' method='POST'>
-                    <label>Họ tên<input name='ten' required 
+                    <label><b>Họ tên</b><input name='ten' required
                         placeholder='Vui lòng nhập tên'
                         pattern='.*\S.*' title='Vui lòng nhập họ tên' /></label>
-                    <label>Email<input name='email' type='email' required
-                        placeholder='abcd@gmail.com'
-                        pattern='[^@\s]+@[^@\s]+\.[^@\s]+'
-                        title='Email phải có dạng xxxx@gmail.com' /></label>
-                    <label>Số điện thoại<input name='sdt' type='tel' required
-                        placeholder='0987654321'
+                    <label><b>Email</b><input name='email' type='email' required
+                        placeholder='Ví dụ: abcd@gmail.com'
+                        onInput={e => {
+                            const o = e.target, v = o.value
+                            const coDau = /[^\x00-\x7F]/.test(v) || v.includes('xn--')
+                            let loi = ''
+                            if (coDau) loi = 'Email không được có dấu'
+                            else if (v && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) loi = 'Vui lòng nhập email đầy đủ, ví dụ: abc@gmail.com'
+                            o.setCustomValidity(loi)
+                            if (coDau) o.reportValidity()
+                        }} /></label>
+                    <label><b>Số điện thoại</b><input name='sdt' type='tel' required
+                        placeholder='Ví dụ: 0987654321'
                         inputMode='numeric'
                         pattern='0[0-9]{9}'
                         title='Số điện thoại gồm 10 số, bắt đầu bằng số 0'
                         onInput={e => e.target.value = e.target.value.replace(/\D/g, '').slice(0, 10)} /></label>
-                    <label>Nội dung<textarea name='noidung' rows='5' placeholder='Ghi rõ thông tin cần hỗ trợ (kích thước hàng, khối lượng hàng, địa điểm giao nhận hàng,...)' required
+                    <label><b>Nội dung</b><textarea name='noidung' rows='5' placeholder='Ghi rõ thông tin cần hỗ trợ (kích thước hàng, khối lượng hàng, địa điểm giao nhận hàng,...)' required
                         onInput={e => e.target.setCustomValidity(e.target.value.trim() ? '' : 'Vui lòng nhập nội dung')}></textarea></label>                    <button className='nut'>Gửi yêu cầu</button>
                 </form>
             </div>

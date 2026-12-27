@@ -9,7 +9,7 @@ export default function Index() {
                     <h1>Kết nối <em>mọi hành trình</em></h1>
                     <p>Vận tải, giao nhận và giải pháp logistics cho cá nhân lẫn doanh nghiệp.</p>
                     <ul className='tick'>
-                        <li>Vận chuyển trong nước và quốc tế</li>
+                        <li>Phương tiện linh hoạt theo từng lô hàng</li>
                         <li>Lưu kho, đóng gói, phân phối</li>
                     </ul>
                     <a className='nut' href='#/lien-he'>Nhận báo giá</a> <a className='nut vien' href='#/index/dichvu'>Xem dịch
@@ -23,7 +23,7 @@ export default function Index() {
                     <div><b>5</b>Loại hình dịch vụ</div>
                     <div><b>2027</b>Năm thành lập</div>
                     <div><b>📦</b>Trọn gói từ kho đến tay</div>
-                    <div><b>🌏</b>Trong nước và quốc tế</div>
+                    <div><b>🤝</b>Một đầu mối, hỗ trợ tận tình</div>
                 </div>
             </div>
 
