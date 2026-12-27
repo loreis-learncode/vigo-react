@@ -25,6 +25,7 @@ export default function LienHe() {
                         pattern='[^@\s]+@[^@\s]+\.[^@\s]+'
                         title='Email phải có dạng xxxx@gmail.com' /></label>
                     <label>Số điện thoại<input name='sdt' type='tel' required
+                        placeholder='0987654321'
                         inputMode='numeric'
                         pattern='0[0-9]{9}'
                         title='Số điện thoại gồm 10 số, bắt đầu bằng số 0'
