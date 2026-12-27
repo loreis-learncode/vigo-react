@@ -1,7 +1,7 @@
 export default function TinChuanBi() {
   return (<>
     <div className='bia'
-      style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')"}}>
+      style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/bia.webp')"}}>
       <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/tin-tuc'>Tin tức</a> / <a href='#/chuan-bi'>Chuẩn bị gửi hàng</a>
         <h1>Chuẩn bị gì trước khi gửi hàng?</h1>
         <p>Chuẩn bị đủ thông tin ngay từ đầu giúp báo giá nhanh, sát thực tế và hạn chế giao nhầm, giao trễ.</p>

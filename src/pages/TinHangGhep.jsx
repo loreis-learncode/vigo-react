@@ -1,7 +1,7 @@
 export default function TinHangGhep() {
   return (<>
     <div className='bia'
-      style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')"}}>
+      style={{backgroundImage:"linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/bia.webp')"}}>
       <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/tin-tuc'>Tin tức</a> / <a href='#/hang-ghep'>Hàng ghép hay nguyên chuyến?</a>
         <h1>Hàng ghép hay nguyên chuyến?</h1>
         <p>Cùng một lô hàng, chọn đúng hình thức vận chuyển giúp bạn tiết kiệm chi phí mà vẫn kịp thời gian. Hai lựa chọn phổ biến là hàng ghép và nguyên chuyến.</p>

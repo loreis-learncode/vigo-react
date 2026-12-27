@@ -21,7 +21,7 @@ const giaTri = [
 export default function GioiThieu() {
     return (<>
         <div className='bia'
-            style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')" }}>
+            style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/bia.webp')" }}>
             <div className='khung'>
                 <div className='duongdan'><a href='#/'>Trang chủ</a> / <a href='#/gioi-thieu'>Giới thiệu</a></div>
                 <h1>Giới thiệu chung về VIGO</h1>

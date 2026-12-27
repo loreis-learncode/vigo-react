@@ -2,7 +2,7 @@ const diaChi = '24 Đường 329, Ấp Nhân Thuận, Xã Xuyên Mộc, TP.HCM, 
 
 export default function LienHe() {
     return (<>
-        <div className='bia' style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')" }}>
+        <div className='bia' style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/bia.webp')" }}>
             <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/lien-he'>Liên hệ</a>
                 <h1>Liên hệ và nhận báo giá</h1>
                 <p>Điền thông tin bên dưới hoặc liên hệ qua Hotline/Email để được hỗ trợ!</p>

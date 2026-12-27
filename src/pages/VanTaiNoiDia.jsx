@@ -1,7 +1,7 @@
 export default function DuongBo() {
     return (<>
         <div className='bia'
-            style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')" }}>
+            style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/bia.webp')" }}>
             <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/noi-dia'>Vận tải nội địa</a>
                 <h1>Vận tải nội địa</h1>
                 <p>Kết nối và điều phối phương tiện phù hợp với nhu cầu giao nhận.</p>

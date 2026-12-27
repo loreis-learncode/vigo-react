@@ -1,6 +1,6 @@
 export default function HoiDap() {
     return (<>
-        <div className='bia' style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/banner2.webp')" }}>
+        <div className='bia' style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/bia.webp')" }}>
             <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/hoi-dap'>Các câu hỏi thường gặp</a>
                 <h1>Các câu hỏi thường gặp</h1>
                 <p>Giải thích các vấn đề liên quan đến vận chuyển hàng hóa</p>
