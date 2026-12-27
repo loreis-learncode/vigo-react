@@ -1730,8 +1730,9 @@ footer a:hover {
     text-shadow: none !important;
   }
 
-  header #menu.mo .muc>a.dang {
-    background: var(--cam) !important;
+    header #menu.mo .muc>a.dang {
+    background: transparent !important;
+    box-shadow: none !important;
   }
 }
 

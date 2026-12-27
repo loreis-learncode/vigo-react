@@ -18,10 +18,7 @@ export default function HoiDap() {
                     <summary>VIGO vận chuyển bằng những hình thức nào?</summary>
                     <p>Vận tải nội địa, vận tải đường bộ, giao nhận hàng hóa và giải pháp logistics.</p>
                 </details>
-                <details>
-                    <summary>Tôi tra cứu đơn hàng bằng cách nào?</summary>
-                    <p>Nhập mã vận đơn vào ô <a href='#/index/tracuu'>Tra cứu vận đơn</a> trên trang chủ.</p>
-                </details>
+
                 <details>
                     <summary>Tôi nên đóng gói hàng thế nào?</summary>
                     <p>Xem hướng dẫn tại bài <a href='#/dong-goi'>Đóng gói hàng an toàn</a>.</p>

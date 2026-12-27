@@ -1,6 +1,5 @@
 import DoiTac from '../components/DoiTac.jsx'
 import Banner from '../components/Banner.jsx'
-import TraCuu from '../components/TraCuu.jsx'
 export default function Index() {
     return (<>
         <div className='hero'><Banner />
@@ -12,7 +11,6 @@ export default function Index() {
                     <ul className='tick'>
                         <li>Vận chuyển trong nước và quốc tế</li>
                         <li>Lưu kho, đóng gói, phân phối</li>
-                        <li>Tra cứu vận đơn trực tuyến</li>
                     </ul>
                     <a className='nut' href='#/lien-he'>Nhận báo giá</a> <a className='nut vien' href='#/index/dichvu'>Xem dịch
                         vụ</a>
@@ -30,7 +28,6 @@ export default function Index() {
             </div>
 
         </section>
-        <TraCuu />
         <section className='nen' id='dichvu'>
             <div className='khung'>
                 <div className='dau'>
@@ -111,9 +108,9 @@ export default function Index() {
                         <h3>Trọn gói</h3>
                         <p>Từ đóng gói, lưu kho đến giao hàng.</p>
                     </div>
-                    <div className='loi'><b>🔎</b>
-                        <h3>Dễ theo dõi</h3>
-                        <p>Tra cứu tình trạng đơn bằng mã vận đơn.</p>
+                    <div className='loi'><b>🤝</b>
+                        <h3>Hỗ trợ tận tình</h3>
+                        <p>Liên hệ qua hotline hoặc email để được tư vấn.</p>
                     </div>
                 </div>
             </div>
