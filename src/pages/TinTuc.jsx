@@ -7,25 +7,29 @@ export default function TinTuc() {
                 <p>Kinh nghiệm gửi hàng</p>
             </div>
         </div>
-        <section>
+       <section className='nen'>
             <div className='khung'>
+                <div className='dau'><small>Tin tức</small>
+                    <h2>Kinh nghiệm gửi hàng</h2>
+                    <p></p>
+                </div>
                 <div className='luoi ba'><a className='the' href='#/dong-goi'>
                     <img src='img/kho.webp' alt='Kho đóng gói hàng' loading='lazy' />
                     <div>
                         <h3>Đóng gói hàng an toàn</h3>
                         <p>Chọn thùng vừa kích thước và chèn kín khoảng trống.</p><span>Tìm hiểu thêm →</span>
                     </div>
-                </a><a className='the' href='#/tin-bien-hay-bay'>
-                        <img src='img/kho.webp' alt='Tàu chở container' loading='lazy' />
+                </a><a className='the' href='#/tin-hang-ghep'>
+                        <img src='img/kho.webp' alt='Hàng ghép và hàng nguyên chuyến' loading='lazy' />
                         <div>
-                            <h3>Đường biển hay hàng không?</h3>
-                            <p>Chọn theo khối lượng, thời gian và ngân sách.</p><span>Tìm hiểu thêm →</span>
+                            <h3>Hàng ghép hay nguyên chuyến?</h3>
+                            <p>Chọn theo khối lượng hàng, thời gian và chi phí.</p><span>Tìm hiểu thêm →</span>
                         </div>
-                    </a><a className='the' href='#/tin-quoc-te'>
-                        <img src='img/duong-bo.webp' alt='Máy bay chở hàng' loading='lazy' />
+                    </a><a className='the' href='#/tin-chuan-bi'>
+                        <img src='img/duong-bo.webp' alt='Chuẩn bị hàng trước khi gửi' loading='lazy' />
                         <div>
-                            <h3>Gửi hàng quốc tế</h3>
-                            <p>Hỏi trước về giấy tờ và mặt hàng bị cấm.</p><span>Tìm hiểu thêm →</span>
+                            <h3>Chuẩn bị gì trước khi gửi hàng?</h3>
+                            <p>Thông tin người nhận, kích thước, cân nặng và chứng từ cần có.</p><span>Tìm hiểu thêm →</span>
                         </div>
                     </a></div>
             </div>
