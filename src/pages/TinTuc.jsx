@@ -1,4 +1,21 @@
+import { useState } from 'react'
+
+// [đường dẫn, ảnh, tiêu đề, mô tả] - bài mới thêm vào ĐẦU danh sách
+const dsBai = [
+    ['dong-goi', 'chuan-bi', 'Đóng gói hàng an toàn', 'Chọn thùng vừa kích thước và chèn kín khoảng trống.'],
+    ['hang-ghep', 'hang-ghep', 'Hàng ghép hay nguyên chuyến?', 'Chọn theo khối lượng hàng, thời gian và chi phí.'],
+    ['chuan-bi', 'dong-goi', 'Chuẩn bị gì trước khi gửi hàng?', 'Thông tin người nhận, kích thước, cân nặng và chứng từ cần có.'],
+]
+const moiTrang = 6
+
 export default function TinTuc() {
+    const [trang, setTrang] = useState(1)
+    const soTrang = Math.ceil(dsBai.length / moiTrang)
+    const doiTrang = so => {
+        setTrang(so)
+        document.getElementById('ds-tin').scrollIntoView({ behavior: 'smooth' })
+    }
+
     return (<>
         <div className='bia'
             style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/bia.webp')" }}>
@@ -7,31 +24,25 @@ export default function TinTuc() {
                 <p>Kinh nghiệm & Tin tức</p>
             </div>
         </div>
-        <section className='nen'>
-            <div className='khung'>
-                <div className='dau'><small>Kinh nghiệm</small>
+        <section className='nen' id='ds-tin'>
+            <div className='khung tin'>
+                <div className='dau'><small>Kinh nghiệm</small></div>
+                <div className='luoi ba'>
+                    {dsBai.slice((trang - 1) * moiTrang, trang * moiTrang).map(([duongDan, anh, tieuDe, moTa]) => (
+                        <a className='the' key={duongDan} href={'#/' + duongDan}>
+                            <img src={'img/' + anh + '.webp'} alt={tieuDe} loading='lazy' />
+                            <div><h3>{tieuDe}</h3><p>{moTa}</p><span>Tìm hiểu thêm →</span></div>
+                        </a>
+                    ))}
                 </div>
-                <div className='luoi ba'><a className='the' href='#/dong-goi'>
-                    <img src='img/chuan-bi.webp' alt='Kho đóng gói hàng' loading='lazy' />
-                    <div>
-                        <h3>Đóng gói hàng an toàn</h3>
-                        <p>Chọn thùng vừa kích thước và chèn kín khoảng trống.</p><span>Tìm hiểu thêm →</span>
+                {soTrang > 1 && (
+                    <div className='so-trang'>
+                        {Array.from({ length: soTrang }, (_, i) => (
+                            <button key={i} className={trang === i + 1 ? 'chon' : ''} onClick={() => doiTrang(i + 1)}>{i + 1}</button>
+                        ))}
                     </div>
-                </a><a className='the' href='#/hang-ghep'>
-                        <img src='img/hang-ghep.webp' alt='Hàng ghép và hàng nguyên chuyến' loading='lazy' />
-                        <div>
-                            <h3>Hàng ghép hay nguyên chuyến?</h3>
-                            <p>Chọn theo khối lượng hàng, thời gian và chi phí.</p><span>Tìm hiểu thêm →</span>
-                        </div>
-                    </a><a className='the' href='#/chuan-bi'>
-                        <img src='img/dong-goi.webp' alt='Chuẩn bị hàng trước khi gửi' loading='lazy' />
-                        <div>
-                            <h3>Chuẩn bị gì trước khi gửi hàng?</h3>
-                            <p>Thông tin người nhận, kích thước, cân nặng và chứng từ cần có.</p><span>Tìm hiểu thêm →</span>
-                        </div>
-                    </a></div>
+                )}
             </div>
-          
         </section>
     </>)
 }

@@ -160,7 +160,10 @@ export default function Index() {
                             <h3>Chuẩn bị gì trước khi gửi hàng?</h3>
                             <p>Thông tin người nhận, kích thước, cân nặng và chứng từ cần có.</p><span>Tìm hiểu thêm →</span>
                         </div>
-                    </a></div>
+                    </a>
+                                        <a className='nut the-them' href='#/tin-tuc'>Xem thêm →</a>
+
+                    </div>
             </div>
         </section>
     </>)
