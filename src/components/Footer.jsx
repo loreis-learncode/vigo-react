@@ -15,6 +15,7 @@ export default function Footer() {
             </div>
             <div>
                 <h4>Hỗ trợ</h4><a href='#/hoi-dap'>Câu hỏi thường gặp</a><a href='#/lien-he'>Liên hệ</a>
+                <a href='#/bao-mat'>Chính sách bảo mật</a>
             </div>
 
         </div>

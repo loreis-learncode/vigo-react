@@ -19,7 +19,9 @@ import TinTuc from './pages/TinTuc.jsx'
 import BaiViet from './pages/BaiViet.jsx'
 import dsTin from './data/docTin.js'
 import KhoBai from './pages/KhoBai.jsx'
+import BaoMat from './pages/BaoMat.jsx'
 const trang = {
+  'bao-mat': [BaoMat, 'Chính sách bảo mật | VIGO Logistics'],
   'kho-bai': [KhoBai, 'Dịch vụ kho bãi | VIGO Logistics'],
   'index': [Index, 'VIGO Logistics | Kết nối mọi hành trình'],
   'noi-dia': [VanTaiNoiDia, 'Vận tải nội địa | VIGO Logistics'],
@@ -54,7 +56,7 @@ export default function App() {
     const dich = noi.muc && document.getElementById(noi.muc)
     if (dich) dich.scrollIntoView()
     else window.scrollTo({ top: 0, behavior: 'instant' })
-  
+
   }, [noi])
 
   return (<>

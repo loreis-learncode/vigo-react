@@ -58,6 +58,11 @@ export default function LienHe() {
                         onInput={e => e.target.value = e.target.value.replace(/\D/g, '').slice(0, 10)} /></label>
                     <label><b>Nội dung</b><textarea name='noidung' rows='5' placeholder='Ghi rõ thông tin cần hỗ trợ (kích thước hàng, khối lượng hàng, địa điểm giao nhận hàng,...)' required
                         onInput={e => e.target.setCustomValidity(e.target.value.trim() ? '' : 'Vui lòng nhập nội dung')}></textarea></label>
+                    <label style={{ display: 'flex', flexDirection: 'row', alignItems: 'flex-start', gap: 8, textAlign: 'left' }}>
+                        <input type='checkbox' name='dong_y' required style={{ width: 18, height: 18, margin: '3px 0 0', flexShrink: 0 }} />
+                        <span>Tôi đồng ý để VIGO sử dụng thông tin này để liên hệ tư vấn, theo <a href='#/bao-mat' target='_blank' rel='noopener'>Chính sách bảo mật</a>.</span>
+                    </label>
+                    <input type='text' name='_gotcha' tabIndex='-1' autoComplete='off' style={{ display: 'none' }} />
                     <button className='nut' disabled={trangThai === 'dang'}>{trangThai === 'dang' ? 'Đang gửi...' : 'Gửi yêu cầu'}</button>
                     <p role='status'>
                         {trangThai === 'ok' && '✅ Gửi thành công! VIGO sẽ liên hệ với bạn sớm.'}
