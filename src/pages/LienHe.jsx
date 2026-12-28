@@ -1,6 +1,22 @@
+import { useState } from 'react'
+
 const diaChi = '24 Đường 329, Ấp Nhân Thuận, Xã Xuyên Mộc, TP.HCM, Việt Nam'
 
 export default function LienHe() {
+    const [trangThai, setTrangThai] = useState('')
+    const gui = async e => {
+        e.preventDefault()
+        const form = e.target
+        setTrangThai('dang')
+        try {
+            const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+            if (!res.ok) throw new Error()
+            form.reset()
+            setTrangThai('ok')
+        } catch {
+            setTrangThai('loi')
+        }
+    }
     return (<>
         <div className='bia' style={{ backgroundImage: "linear-gradient(90deg,rgba(6,38,90,.9),rgba(6,38,90,.35)),url('img/bia.webp')" }}>
             <div className='khung'><a href='#/'>Trang chủ</a> / <a href='#/lien-he'>Liên hệ</a>
@@ -19,7 +35,7 @@ export default function LienHe() {
                 <img src='img/lienhe.webp' alt='Nhân viên VIGO tư vấn khách hàng' className='anh-lh' loading='lazy' />
                 <h3>LIÊN HỆ NGAY VỚI VIGO HOẶC ĐIỀN THÔNG TIN BÊN DƯỚI ĐỂ NHẬN BÁO GIÁ
                 </h3>
-                <form action='https://formspree.io/f/xnpvlqky' method='POST'>
+                <form action='https://formspree.io/f/xnpvlqky' method='POST' onSubmit={gui}>
                     <label><b>Họ tên</b><input name='ten' required
                         placeholder='Vui lòng nhập tên'
                         pattern='.*\S.*' title='Vui lòng nhập họ tên' /></label>
@@ -41,7 +57,12 @@ export default function LienHe() {
                         title='Số điện thoại gồm 10 số, bắt đầu bằng số 0'
                         onInput={e => e.target.value = e.target.value.replace(/\D/g, '').slice(0, 10)} /></label>
                     <label><b>Nội dung</b><textarea name='noidung' rows='5' placeholder='Ghi rõ thông tin cần hỗ trợ (kích thước hàng, khối lượng hàng, địa điểm giao nhận hàng,...)' required
-                        onInput={e => e.target.setCustomValidity(e.target.value.trim() ? '' : 'Vui lòng nhập nội dung')}></textarea></label>                    <button className='nut'>Gửi yêu cầu</button>
+                        onInput={e => e.target.setCustomValidity(e.target.value.trim() ? '' : 'Vui lòng nhập nội dung')}></textarea></label>
+                    <button className='nut' disabled={trangThai === 'dang'}>{trangThai === 'dang' ? 'Đang gửi...' : 'Gửi yêu cầu'}</button>
+                    <p role='status'>
+                        {trangThai === 'ok' && '✅ Gửi thành công! VIGO sẽ liên hệ với bạn sớm.'}
+                        {trangThai === 'loi' && 'Chưa gửi được. Vui lòng thử lại hoặc gọi 0367 959 616.'}
+                    </p>
                 </form>
             </div>
         </section>

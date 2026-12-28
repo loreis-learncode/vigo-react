@@ -1,5 +1,6 @@
 import DoiTac from '../components/DoiTac.jsx'
 import Banner from '../components/Banner.jsx'
+import { useState } from 'react'
 export default function Index() {
     return (<>
         <div className='hero'><Banner />
