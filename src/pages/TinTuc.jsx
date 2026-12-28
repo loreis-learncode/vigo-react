@@ -1,7 +1,9 @@
 import { useState } from 'react'
+import dsTin from '../data/docTin.js'
 
 // [đường dẫn, ảnh, tiêu đề, mô tả] - bài mới thêm vào ĐẦU danh sách
 const dsBai = [
+    ...dsTin.map(b => [b.ma, b.anh, b.ten, b.tom]),
     ['dong-goi', 'chuan-bi', 'Đóng gói hàng an toàn', 'Chọn thùng vừa kích thước và chèn kín khoảng trống.'],
     ['hang-ghep', 'hang-ghep', 'Hàng ghép hay nguyên chuyến?', 'Chọn theo khối lượng hàng, thời gian và chi phí.'],
     ['chuan-bi', 'dong-goi', 'Chuẩn bị gì trước khi gửi hàng?', 'Thông tin người nhận, kích thước, cân nặng và chứng từ cần có.'],

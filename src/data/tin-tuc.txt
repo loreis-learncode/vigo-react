@@ -1,0 +1,116 @@
+HƯỚNG DẪN: mỗi bài cách nhau một dòng ===
+===
+
+Bài mới dán lên ĐẦU (ngay dưới phần hướng dẫn này). "Ảnh" là tên file trong public/img, không cần đuôi .webp.
+Dòng bắt đầu bằng ## là tiêu đề nhỏ, các dòng khác là đoạn văn.
+
+===
+
+Tiêu đề: 5 lỗi làm phát sinh chi phí khi gửi hàng
+Ảnh: loi-phat-sinh
+Mô tả: Khai sai kích thước, sai địa chỉ, xe không vào được và chờ bốc xếp.
+
+## 1. Khai sai kích thước, cân nặng
+Hàng thực tế lớn hoặc nặng hơn khai báo có thể phải đổi xe và tính lại cước. Hãy đo kiện sau khi đã đóng gói.
+
+## 2. Sai hoặc thiếu địa chỉ
+Ghi đủ số nhà, đường, phường xã và số điện thoại người nhận. Địa chỉ khó tìm nên gửi kèm định vị.
+
+## 3. Xe không vào được
+Báo trước hẻm nhỏ, giờ cấm tải hoặc giới hạn chiều cao để chọn đúng xe.
+
+## 4. Chờ bốc xếp
+Soạn sẵn hàng và bố trí người trước giờ xe đến, tránh phát sinh phí chờ.
+
+## 5. Không nói rõ yêu cầu bốc xếp
+Cần khuân lên lầu, xe nâng hay người phụ thì thống nhất ngay khi nhận báo giá.
+
+===
+
+Tiêu đề: Gửi hàng mùa mưa
+Ảnh: gui-hang-mua-mua
+Mô tả: Chống ẩm, bọc màng và kê pallet để hàng luôn khô.
+
+## Chống ẩm bên trong
+Cho gói hút ẩm vào thùng, dùng túi kín cho giấy tờ, đồ điện và vải.
+
+## Bọc màng bên ngoài
+Quấn màng nhiều lớp, phủ kín cả đáy thùng và các góc.
+
+## Kê pallet
+Không đặt hàng trực tiếp xuống nền. Pallet giữ hàng cách mặt nước và dễ nâng chuyển.
+
+===
+
+Tiêu đề: Gửi đồ nội thất, máy móc cồng kềnh
+Ảnh: gui-hang-cong-kenh
+Mô tả: Tháo rời, bọc góc, chuẩn bị người và xe nâng.
+
+## Tháo rời khi có thể
+Tách chân bàn, cánh tủ và để ốc vít vào túi dán nhãn riêng.
+
+## Bọc góc và bề mặt
+Dùng xốp, bìa cứng cho góc cạnh, phủ chăn hoặc màng cho mặt dễ xước.
+
+## Chuẩn bị người và xe nâng
+Báo trước kích thước, cân nặng, lối đi và thang máy để bố trí đủ người, thiết bị.
+
+===
+
+Tiêu đề: Chuyển nhà, chuyển văn phòng
+Ảnh: chuyen-nha-vp
+Mô tả: Lên danh sách đồ, đánh số thùng và chọn xe phù hợp.
+
+## Lên danh sách đồ
+Ghi các món lớn, đồ dễ vỡ và đồ cần tự mang theo như giấy tờ, tiền, thiết bị quan trọng.
+
+## Đánh số thùng
+Ghi số và tên phòng lên từng thùng, đối chiếu khi nhận.
+
+## Chọn xe phù hợp
+Gửi danh sách và hình ảnh để được tư vấn loại xe, tránh thiếu chỗ hoặc thừa xe.
+
+===
+
+Tiêu đề: Gửi nông sản, hàng tươi
+Ảnh: gui-nong-san-tuoi
+Mô tả: Khi nào cần xe lạnh và cách đóng thùng thoáng khí.
+
+## Khi nào cần xe lạnh
+Thịt, hải sản, sữa và rau quả dễ héo đi đường xa thường cần kiểm soát nhiệt độ. Hãy hỏi trước mức nhiệt phù hợp.
+
+## Đóng thùng thoáng khí
+Rau quả nên dùng sọt hoặc thùng có lỗ thông hơi, không xếp quá đầy gây dập.
+
+## Canh thời gian
+Thu hoạch, đóng hàng sát giờ xe chạy và báo người nhận chuẩn bị nhận ngay.
+
+===
+
+Tiêu đề: Mẹo giảm hoàn hàng cho shop online
+Ảnh: meo-giam-hoan-hang
+Mô tả: Xác nhận đơn, đóng gói chắc và hẹn giờ giao.
+
+## Xác nhận đơn
+Gọi hoặc nhắn lại sản phẩm, số tiền và địa chỉ trước khi gửi.
+
+## Đóng gói chắc
+Chèn kín, dán đủ mép, ghi rõ hàng dễ vỡ.
+
+## Hẹn giờ giao
+Hỏi khung giờ khách tiện nhận và báo khi hàng sắp đến.
+
+===
+
+Tiêu đề: Khi nào doanh nghiệp nên thuê kho
+Ảnh: khi-nao-nen-thue-kho
+Mô tả: Những dấu hiệu cho thấy kho hiện tại đã quá tải.
+
+## Hàng tràn lối đi
+Hàng chất ngoài khu vực kho, lấy hàng mất nhiều thời gian và dễ hư hỏng.
+
+## Sai lệch tồn kho
+Thường xuyên tìm không thấy hàng, giao nhầm hoặc kiểm kê không khớp.
+
+## Đơn tăng theo mùa
+Thuê kho theo thời gian cao điểm giúp không phải đầu tư cố định.

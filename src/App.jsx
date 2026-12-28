@@ -16,6 +16,8 @@ import TinDongGoi from './pages/TinDongGoi.jsx'
 import TinHangGhep from './pages/TinHangGhep.jsx'
 import TinChuanBi from './pages/TinChuanBi.jsx'
 import TinTuc from './pages/TinTuc.jsx'
+import BaiViet from './pages/BaiViet.jsx'
+import dsTin from './data/docTin.js'
 import KhoBai from './pages/KhoBai.jsx'
 const trang = {
   'kho-bai': [KhoBai, 'Dịch vụ kho bãi | VIGO Logistics'],
@@ -35,6 +37,7 @@ const trang = {
   'tin-tuc': [TinTuc, 'Tin tức | VIGO Logistics'],
 }
 // Địa chỉ dạng #/ten-trang/muc-can-cuon-toi
+dsTin.forEach(b => { trang[b.ma] = [BaiViet, b.ten + ' | VIGO Logistics'] })
 const doc = () => { const [, ten, muc] = location.hash.split('/'); return { ten: trang[ten] ? ten : 'index', muc } }
 
 export default function App() {
