@@ -2163,3 +2163,5 @@ footer .ban { background:var(--xanh); color:#fff; }
 main:has(.hero) section:has(.loi) .dau small { color:var(--cam); }
 /* Xem chi tiết màu đen */
 .the span { color:#000 !important; }
+/* Xem thêm: vàng đậm cho dễ đọc */
+.luoi > .the-them, .luoi > .the-them:hover { color:#a16207; }
