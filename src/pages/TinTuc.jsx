@@ -33,7 +33,7 @@ export default function TinTuc() {
                     {dsBai.slice((trang - 1) * moiTrang, trang * moiTrang).map(([duongDan, anh, tieuDe, moTa]) => (
                         <a className='the' key={duongDan} href={'#/' + duongDan}>
                             <img src={'img/' + anh + '.webp'} alt={tieuDe} loading='lazy' />
-                            <div><h3>{tieuDe}</h3><p>{moTa}</p><span>Tìm hiểu thêm →</span></div>
+                            <div><h3>{tieuDe}</h3><p>{moTa}</p><span>Xem chi tiết</span></div>
                         </a>
                     ))}
                 </div>
