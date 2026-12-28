@@ -2144,6 +2144,7 @@ footer .ban { background:var(--xanh); color:#fff; }
   .the h3 { margin-bottom:0; }
   .the p { margin-top:6px; }
 }
-
-
-
+/* Phần mô tả của các thẻ bắt đầu ngang nhau trên điện thoại */
+@media (max-width:700px) {
+  main:has(.hero) .loi h3 { min-height:2lh; }
+}
