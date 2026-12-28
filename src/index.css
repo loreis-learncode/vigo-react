@@ -2148,3 +2148,18 @@ footer .ban { background:var(--xanh); color:#fff; }
 @media (max-width:700px) {
   main:has(.hero) .loi h3 { min-height:2lh; }
 }
+
+/* Chấm banner: nhìn như cũ, vùng bấm 24px */
+.cham { gap:2px; bottom:58px; }
+.cham button, .cham button.chon { width:24px; height:24px; border:0; border-radius:0; background:none; display:grid; place-items:center; }
+.cham button.chon { width:36px; }
+.cham button::before { content:''; box-sizing:border-box; width:12px; height:12px; border:2px solid #fff; border-radius:6px; background:rgba(6,38,90,.4); transition:.25s; }
+.cham button.chon::before { width:30px; background:var(--cam); }
+@media (max-width:700px) { .cham { bottom:4px; } }
+
+/* Chữ cam trên nền trắng: đậm hơn cho dễ đọc */
+.chu small, .chu h1 em, .dau small { color:#c2410c; }
+/* Mục "Vì sao chọn VIGO" nền tối: giữ cam sáng */
+main:has(.hero) section:has(.loi) .dau small { color:var(--cam); }
+/* Xem chi tiết màu đen */
+.the span { color:#000 !important; }
