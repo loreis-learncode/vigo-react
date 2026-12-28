@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 // Thêm, bớt, đổi thứ tự ảnh ở đây
-const anh = [ 'img/banner.webp', 'img/banner3.webp', 'img/banner1.webp']
+const anh = ['img/banner.webp', 'img/banner3.webp', 'img/banner1.webp']
 
 export default function Banner() {
   const day = useRef(null)
@@ -34,7 +34,9 @@ export default function Banner() {
   return (
     <div className="bao-anh">
       <div className="day-anh" ref={day} onScroll={() => setI(viTri())}>
-        {anh.map(a => <img key={a} src={a} alt="VIGO Logistics" draggable="false" />)}
+        {anh.map((a, n) => <img key={a} src={a} alt="VIGO Logistics" draggable="false"
+          srcSet={`${a.replace('.webp', '-nho.webp')} 900w, ${a} 1672w`} sizes="100vw"
+          fetchPriority={n === 0 ? 'high' : 'low'} />)}
       </div>
       <div className="cham">
         {anh.map((a, n) => <button key={a} className={n === i ? 'chon' : ''} onClick={() => chuyen(n)} aria-label={'Ảnh ' + (n + 1)} />)}
